@@ -287,5 +287,811 @@
     "affirmations": [
       "Je bâtis avec sagesse"
     ]
+  },
+  {
+    "planet": "Mercure",
+    "start": "2027-02-10",
+    "end": "2027-03-03",
+    "phases": [
+      {
+        "sign": "Poissons",
+        "start": "2027-02-10",
+        "end": "2027-03-03"
+      },
+      {
+        "sign": "Verseau",
+        "start": "2027-02-10",
+        "end": "2027-03-03"
+      }
+    ],
+    "title": "Mercure rétrograde en Verseau / Poissons",
+    "subtitle": "Révision, communication et recul",
+    "keywords": [
+      "communication",
+      "révision",
+      "discernement",
+      "patience"
+    ],
+    "energy": {
+      "intensity": 4,
+      "emotional": 3,
+      "mental": 5
+    },
+    "effects": {
+      "general": [
+        "Ralentissement des échanges",
+        "Opportunité de relire et ajuster"
+      ],
+      "emotional": [
+        "Besoin de clarifier ses pensées"
+      ],
+      "spiritual": [
+        "Écoute intérieure et réflexion"
+      ]
+    },
+    "advice": {
+      "do": [
+        "Relire avant d'envoyer",
+        "Sauvegarder ses données"
+      ],
+      "avoid": [
+        "Signer dans la précipitation",
+        "Conclusions hâtives"
+      ]
+    },
+    "practicalGuidance": {
+      "pro": [
+        "Vérifier contrats et plannings",
+        "Finaliser les dossiers en cours"
+      ],
+      "relationship": [
+        "Clarifier les malentendus avec calme",
+        "Éviter les suppositions"
+      ],
+      "wellbeing": [
+        "Pauses sans écran",
+        "Respiration et ancrage"
+      ]
+    },
+    "metadata": {
+      "exactTimeUtc": "2027-02-10T00:00:00Z",
+      "referenceTimezone": "UTC",
+      "degree": "5deg Poissons",
+      "source": "astronomy-engine (VSOP87)",
+      "confidence": "high"
+    },
+    "audience": {
+      "sun": [
+        "Poissons"
+      ],
+      "moon": [
+        "Poissons"
+      ],
+      "rising": [
+        "Poissons"
+      ]
+    },
+    "rituals": [
+      "Prendre le temps de relire et d'ajuster",
+      "Tenir un journal de recul"
+    ],
+    "affirmations": [
+      "J'avance avec discernement et patience",
+      "Je réajuste mon cap avec calme"
+    ]
+  },
+  {
+    "planet": "Mercure",
+    "start": "2027-06-11",
+    "end": "2027-07-05",
+    "phases": [
+      {
+        "sign": "Cancer",
+        "start": "2027-06-11",
+        "end": "2027-07-05"
+      },
+      {
+        "sign": "Gémeaux",
+        "start": "2027-06-11",
+        "end": "2027-07-05"
+      }
+    ],
+    "title": "Mercure rétrograde en Gémeaux / Cancer",
+    "subtitle": "Révision, communication et recul",
+    "keywords": [
+      "communication",
+      "révision",
+      "discernement",
+      "patience"
+    ],
+    "energy": {
+      "intensity": 4,
+      "emotional": 3,
+      "mental": 5
+    },
+    "effects": {
+      "general": [
+        "Ralentissement des échanges",
+        "Opportunité de relire et ajuster"
+      ],
+      "emotional": [
+        "Besoin de clarifier ses pensées"
+      ],
+      "spiritual": [
+        "Écoute intérieure et réflexion"
+      ]
+    },
+    "advice": {
+      "do": [
+        "Relire avant d'envoyer",
+        "Sauvegarder ses données"
+      ],
+      "avoid": [
+        "Signer dans la précipitation",
+        "Conclusions hâtives"
+      ]
+    },
+    "practicalGuidance": {
+      "pro": [
+        "Vérifier contrats et plannings",
+        "Finaliser les dossiers en cours"
+      ],
+      "relationship": [
+        "Clarifier les malentendus avec calme",
+        "Éviter les suppositions"
+      ],
+      "wellbeing": [
+        "Pauses sans écran",
+        "Respiration et ancrage"
+      ]
+    },
+    "metadata": {
+      "exactTimeUtc": "2027-06-11T00:00:00Z",
+      "referenceTimezone": "UTC",
+      "degree": "6deg Cancer",
+      "source": "astronomy-engine (VSOP87)",
+      "confidence": "high"
+    },
+    "audience": {
+      "sun": [
+        "Cancer"
+      ],
+      "moon": [
+        "Cancer"
+      ],
+      "rising": [
+        "Cancer"
+      ]
+    },
+    "rituals": [
+      "Prendre le temps de relire et d'ajuster",
+      "Tenir un journal de recul"
+    ],
+    "affirmations": [
+      "J'avance avec discernement et patience",
+      "Je réajuste mon cap avec calme"
+    ]
+  },
+  {
+    "planet": "Mercure",
+    "start": "2027-10-07",
+    "end": "2027-10-28",
+    "phases": [
+      {
+        "sign": "Scorpion",
+        "start": "2027-10-07",
+        "end": "2027-10-28"
+      },
+      {
+        "sign": "Balance",
+        "start": "2027-10-07",
+        "end": "2027-10-28"
+      }
+    ],
+    "title": "Mercure rétrograde en Balance / Scorpion",
+    "subtitle": "Révision, communication et recul",
+    "keywords": [
+      "communication",
+      "révision",
+      "discernement",
+      "patience"
+    ],
+    "energy": {
+      "intensity": 4,
+      "emotional": 3,
+      "mental": 5
+    },
+    "effects": {
+      "general": [
+        "Ralentissement des échanges",
+        "Opportunité de relire et ajuster"
+      ],
+      "emotional": [
+        "Besoin de clarifier ses pensées"
+      ],
+      "spiritual": [
+        "Écoute intérieure et réflexion"
+      ]
+    },
+    "advice": {
+      "do": [
+        "Relire avant d'envoyer",
+        "Sauvegarder ses données"
+      ],
+      "avoid": [
+        "Signer dans la précipitation",
+        "Conclusions hâtives"
+      ]
+    },
+    "practicalGuidance": {
+      "pro": [
+        "Vérifier contrats et plannings",
+        "Finaliser les dossiers en cours"
+      ],
+      "relationship": [
+        "Clarifier les malentendus avec calme",
+        "Éviter les suppositions"
+      ],
+      "wellbeing": [
+        "Pauses sans écran",
+        "Respiration et ancrage"
+      ]
+    },
+    "metadata": {
+      "exactTimeUtc": "2027-10-07T18:00:00Z",
+      "referenceTimezone": "UTC",
+      "degree": "4deg Scorpion",
+      "source": "astronomy-engine (VSOP87)",
+      "confidence": "high"
+    },
+    "audience": {
+      "sun": [
+        "Scorpion"
+      ],
+      "moon": [
+        "Scorpion"
+      ],
+      "rising": [
+        "Scorpion"
+      ]
+    },
+    "rituals": [
+      "Prendre le temps de relire et d'ajuster",
+      "Tenir un journal de recul"
+    ],
+    "affirmations": [
+      "J'avance avec discernement et patience",
+      "Je réajuste mon cap avec calme"
+    ]
+  },
+  {
+    "planet": "Mercure",
+    "start": "2028-01-24",
+    "end": "2028-02-14",
+    "phases": [
+      {
+        "sign": "Verseau",
+        "start": "2028-01-24",
+        "end": "2028-02-14"
+      }
+    ],
+    "title": "Mercure rétrograde en Verseau",
+    "subtitle": "Révision, communication et recul",
+    "keywords": [
+      "communication",
+      "révision",
+      "discernement",
+      "patience"
+    ],
+    "energy": {
+      "intensity": 4,
+      "emotional": 3,
+      "mental": 5
+    },
+    "effects": {
+      "general": [
+        "Ralentissement des échanges",
+        "Opportunité de relire et ajuster"
+      ],
+      "emotional": [
+        "Besoin de clarifier ses pensées"
+      ],
+      "spiritual": [
+        "Écoute intérieure et réflexion"
+      ]
+    },
+    "advice": {
+      "do": [
+        "Relire avant d'envoyer",
+        "Sauvegarder ses données"
+      ],
+      "avoid": [
+        "Signer dans la précipitation",
+        "Conclusions hâtives"
+      ]
+    },
+    "practicalGuidance": {
+      "pro": [
+        "Vérifier contrats et plannings",
+        "Finaliser les dossiers en cours"
+      ],
+      "relationship": [
+        "Clarifier les malentendus avec calme",
+        "Éviter les suppositions"
+      ],
+      "wellbeing": [
+        "Pauses sans écran",
+        "Respiration et ancrage"
+      ]
+    },
+    "metadata": {
+      "exactTimeUtc": "2028-01-24T18:00:00Z",
+      "referenceTimezone": "UTC",
+      "degree": "19deg Verseau",
+      "source": "astronomy-engine (VSOP87)",
+      "confidence": "high"
+    },
+    "audience": {
+      "sun": [
+        "Verseau"
+      ],
+      "moon": [
+        "Verseau"
+      ],
+      "rising": [
+        "Verseau"
+      ]
+    },
+    "rituals": [
+      "Prendre le temps de relire et d'ajuster",
+      "Tenir un journal de recul"
+    ],
+    "affirmations": [
+      "J'avance avec discernement et patience",
+      "Je réajuste mon cap avec calme"
+    ]
+  },
+  {
+    "planet": "Mercure",
+    "start": "2028-05-21",
+    "end": "2028-06-14",
+    "phases": [
+      {
+        "sign": "Gémeaux",
+        "start": "2028-05-21",
+        "end": "2028-06-14"
+      }
+    ],
+    "title": "Mercure rétrograde en Gémeaux",
+    "subtitle": "Révision, communication et recul",
+    "keywords": [
+      "communication",
+      "révision",
+      "discernement",
+      "patience"
+    ],
+    "energy": {
+      "intensity": 4,
+      "emotional": 3,
+      "mental": 5
+    },
+    "effects": {
+      "general": [
+        "Ralentissement des échanges",
+        "Opportunité de relire et ajuster"
+      ],
+      "emotional": [
+        "Besoin de clarifier ses pensées"
+      ],
+      "spiritual": [
+        "Écoute intérieure et réflexion"
+      ]
+    },
+    "advice": {
+      "do": [
+        "Relire avant d'envoyer",
+        "Sauvegarder ses données"
+      ],
+      "avoid": [
+        "Signer dans la précipitation",
+        "Conclusions hâtives"
+      ]
+    },
+    "practicalGuidance": {
+      "pro": [
+        "Vérifier contrats et plannings",
+        "Finaliser les dossiers en cours"
+      ],
+      "relationship": [
+        "Clarifier les malentendus avec calme",
+        "Éviter les suppositions"
+      ],
+      "wellbeing": [
+        "Pauses sans écran",
+        "Respiration et ancrage"
+      ]
+    },
+    "metadata": {
+      "exactTimeUtc": "2028-05-21T12:00:00Z",
+      "referenceTimezone": "UTC",
+      "degree": "16deg Gémeaux",
+      "source": "astronomy-engine (VSOP87)",
+      "confidence": "high"
+    },
+    "audience": {
+      "sun": [
+        "Gémeaux"
+      ],
+      "moon": [
+        "Gémeaux"
+      ],
+      "rising": [
+        "Gémeaux"
+      ]
+    },
+    "rituals": [
+      "Prendre le temps de relire et d'ajuster",
+      "Tenir un journal de recul"
+    ],
+    "affirmations": [
+      "J'avance avec discernement et patience",
+      "Je réajuste mon cap avec calme"
+    ]
+  },
+  {
+    "planet": "Mercure",
+    "start": "2028-09-20",
+    "end": "2028-10-11",
+    "phases": [
+      {
+        "sign": "Balance",
+        "start": "2028-09-20",
+        "end": "2028-10-11"
+      }
+    ],
+    "title": "Mercure rétrograde en Balance",
+    "subtitle": "Révision, communication et recul",
+    "keywords": [
+      "communication",
+      "révision",
+      "discernement",
+      "patience"
+    ],
+    "energy": {
+      "intensity": 4,
+      "emotional": 3,
+      "mental": 5
+    },
+    "effects": {
+      "general": [
+        "Ralentissement des échanges",
+        "Opportunité de relire et ajuster"
+      ],
+      "emotional": [
+        "Besoin de clarifier ses pensées"
+      ],
+      "spiritual": [
+        "Écoute intérieure et réflexion"
+      ]
+    },
+    "advice": {
+      "do": [
+        "Relire avant d'envoyer",
+        "Sauvegarder ses données"
+      ],
+      "avoid": [
+        "Signer dans la précipitation",
+        "Conclusions hâtives"
+      ]
+    },
+    "practicalGuidance": {
+      "pro": [
+        "Vérifier contrats et plannings",
+        "Finaliser les dossiers en cours"
+      ],
+      "relationship": [
+        "Clarifier les malentendus avec calme",
+        "Éviter les suppositions"
+      ],
+      "wellbeing": [
+        "Pauses sans écran",
+        "Respiration et ancrage"
+      ]
+    },
+    "metadata": {
+      "exactTimeUtc": "2028-09-20T00:00:00Z",
+      "referenceTimezone": "UTC",
+      "degree": "18deg Balance",
+      "source": "astronomy-engine (VSOP87)",
+      "confidence": "high"
+    },
+    "audience": {
+      "sun": [
+        "Balance"
+      ],
+      "moon": [
+        "Balance"
+      ],
+      "rising": [
+        "Balance"
+      ]
+    },
+    "rituals": [
+      "Prendre le temps de relire et d'ajuster",
+      "Tenir un journal de recul"
+    ],
+    "affirmations": [
+      "J'avance avec discernement et patience",
+      "Je réajuste mon cap avec calme"
+    ]
+  },
+  {
+    "planet": "Vénus",
+    "start": "2028-05-11",
+    "end": "2028-06-23",
+    "phases": [
+      {
+        "sign": "Gémeaux",
+        "start": "2028-05-11",
+        "end": "2028-06-23"
+      }
+    ],
+    "title": "Vénus rétrograde en Gémeaux",
+    "subtitle": "Réévaluation des valeurs et des liens",
+    "keywords": [
+      "relations",
+      "valeurs",
+      "cœur",
+      "authenticité"
+    ],
+    "energy": {
+      "intensity": 4,
+      "emotional": 5,
+      "mental": 3
+    },
+    "effects": {
+      "general": [
+        "Bilan affectif et financier",
+        "Retour de thèmes relationnels passés"
+      ],
+      "emotional": [
+        "Sensibilité du cœur",
+        "Besoin d'authenticité"
+      ],
+      "spiritual": [
+        "Amour de soi et justesse"
+      ]
+    },
+    "advice": {
+      "do": [
+        "Clarifier ses priorités affectives",
+        "Revoir son budget"
+      ],
+      "avoid": [
+        "Achats impulsifs",
+        "Décisions sentimentales radicales"
+      ]
+    },
+    "practicalGuidance": {
+      "pro": [
+        "Réévaluer la valeur de son travail",
+        "Soigner les relations clients"
+      ],
+      "relationship": [
+        "Dialoguer avec sincérité",
+        "Prendre du recul avant de trancher"
+      ],
+      "wellbeing": [
+        "Prendre soin de soi",
+        "Douceur et repos"
+      ]
+    },
+    "metadata": {
+      "exactTimeUtc": "2028-05-11T06:00:00Z",
+      "referenceTimezone": "UTC",
+      "degree": "19deg Gémeaux",
+      "source": "astronomy-engine (VSOP87)",
+      "confidence": "high"
+    },
+    "audience": {
+      "sun": [
+        "Gémeaux"
+      ],
+      "moon": [
+        "Gémeaux"
+      ],
+      "rising": [
+        "Gémeaux"
+      ]
+    },
+    "rituals": [
+      "Prendre le temps de relire et d'ajuster",
+      "Tenir un journal de recul"
+    ],
+    "affirmations": [
+      "J'avance avec discernement et patience",
+      "Je réajuste mon cap avec calme"
+    ]
+  },
+  {
+    "planet": "Mars",
+    "start": "2027-01-10",
+    "end": "2027-04-01",
+    "phases": [
+      {
+        "sign": "Vierge",
+        "start": "2027-01-10",
+        "end": "2027-04-01"
+      },
+      {
+        "sign": "Lion",
+        "start": "2027-01-10",
+        "end": "2027-04-01"
+      }
+    ],
+    "title": "Mars rétrograde en Lion / Vierge",
+    "subtitle": "Recentrage de l'énergie et de l'action",
+    "keywords": [
+      "énergie",
+      "patience",
+      "stratégie",
+      "maîtrise"
+    ],
+    "energy": {
+      "intensity": 5,
+      "emotional": 4,
+      "mental": 4
+    },
+    "effects": {
+      "general": [
+        "Baisse d'élan direct",
+        "Réorientation des efforts"
+      ],
+      "emotional": [
+        "Frustration possible si on force",
+        "Besoin de canaliser"
+      ],
+      "spiritual": [
+        "Force maîtrisée"
+      ]
+    },
+    "advice": {
+      "do": [
+        "Ajuster sa stratégie",
+        "Terminer ce qui est commencé"
+      ],
+      "avoid": [
+        "Conflits frontaux",
+        "Surmenage physique"
+      ]
+    },
+    "practicalGuidance": {
+      "pro": [
+        "Revoir les priorités d'action",
+        "Éviter les bras de fer inutiles"
+      ],
+      "relationship": [
+        "Exprimer sa colère posément",
+        "Respecter le rythme de chacun"
+      ],
+      "wellbeing": [
+        "Sport modéré et récupération",
+        "Sommeil suffisant"
+      ]
+    },
+    "metadata": {
+      "exactTimeUtc": "2027-01-10T18:00:00Z",
+      "referenceTimezone": "UTC",
+      "degree": "10deg Vierge",
+      "source": "astronomy-engine (VSOP87)",
+      "confidence": "high"
+    },
+    "audience": {
+      "sun": [
+        "Vierge"
+      ],
+      "moon": [
+        "Vierge"
+      ],
+      "rising": [
+        "Vierge"
+      ]
+    },
+    "rituals": [
+      "Prendre le temps de relire et d'ajuster",
+      "Tenir un journal de recul"
+    ],
+    "affirmations": [
+      "J'avance avec discernement et patience",
+      "Je réajuste mon cap avec calme"
+    ]
+  },
+  {
+    "planet": "Saturne",
+    "start": "2027-08-10",
+    "end": "2027-12-24",
+    "phases": [
+      {
+        "sign": "Bélier",
+        "start": "2027-08-10",
+        "end": "2027-12-24"
+      }
+    ],
+    "title": "Saturne rétrograde en Bélier",
+    "subtitle": "Consolidation des structures et responsabilités",
+    "keywords": [
+      "structure",
+      "maturité",
+      "responsabilité",
+      "patience"
+    ],
+    "energy": {
+      "intensity": 3,
+      "emotional": 3,
+      "mental": 4
+    },
+    "effects": {
+      "general": [
+        "Révision des engagements à long terme",
+        "Test de solidité"
+      ],
+      "emotional": [
+        "Gravité constructive",
+        "Besoin de repères"
+      ],
+      "spiritual": [
+        "Patience et persévérance"
+      ]
+    },
+    "advice": {
+      "do": [
+        "Consolider les bases",
+        "Tenir ses engagements"
+      ],
+      "avoid": [
+        "Rigidité excessive",
+        "Découragement"
+      ]
+    },
+    "practicalGuidance": {
+      "pro": [
+        "Auditer la charge de travail",
+        "Renforcer les fondations"
+      ],
+      "relationship": [
+        "Clarifier les limites durables",
+        "Fiabilité avant tout"
+      ],
+      "wellbeing": [
+        "Rythme régulier",
+        "Soin du dos et des articulations"
+      ]
+    },
+    "metadata": {
+      "exactTimeUtc": "2027-08-10T00:00:00Z",
+      "referenceTimezone": "UTC",
+      "degree": "27deg Bélier",
+      "source": "astronomy-engine (VSOP87)",
+      "confidence": "high"
+    },
+    "audience": {
+      "sun": [
+        "Bélier"
+      ],
+      "moon": [
+        "Bélier"
+      ],
+      "rising": [
+        "Bélier"
+      ]
+    },
+    "rituals": [
+      "Prendre le temps de relire et d'ajuster",
+      "Tenir un journal de recul"
+    ],
+    "affirmations": [
+      "J'avance avec discernement et patience",
+      "Je réajuste mon cap avec calme"
+    ]
   }
 ]

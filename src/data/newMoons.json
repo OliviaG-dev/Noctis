@@ -1095,5 +1095,2007 @@
       "Rituel de vision",
       "Écriture d’intentions à long terme"
     ]
+  },
+  {
+    "date": "2027-01-07",
+    "sign": "Capricorne",
+    "title": "Nouvelle lune en Capricorne",
+    "subtitle": "Bâtir sur des bases solides",
+    "keywords": [
+      "structure",
+      "ambition",
+      "discipline",
+      "durée"
+    ],
+    "energy": {
+      "intensity": 3,
+      "emotional": 3,
+      "mental": 4
+    },
+    "intentions": [
+      "Fixer un cap réaliste",
+      "S'engager dans la durée"
+    ],
+    "effects": {
+      "general": [
+        "Sérieux et pragmatisme",
+        "Sens des responsabilités"
+      ],
+      "emotional": [
+        "Pudeur émotionnelle",
+        "Besoin de contrôle"
+      ],
+      "spiritual": [
+        "Maîtrise patiente de soi"
+      ]
+    },
+    "advice": {
+      "do": [
+        "Établir un plan d'action",
+        "Respecter ses engagements"
+      ],
+      "avoid": [
+        "Rigidité",
+        "Surcharge de travail"
+      ]
+    },
+    "practicalGuidance": {
+      "pro": [
+        "Consolider sa position",
+        "Prioriser les objectifs à long terme"
+      ],
+      "relationship": [
+        "Montrer sa fiabilité",
+        "S'autoriser de la douceur"
+      ],
+      "wellbeing": [
+        "Repos structuré",
+        "Prendre soin des articulations et du dos"
+      ]
+    },
+    "metadata": {
+      "exactTimeUtc": "2027-01-07T20:25:05Z",
+      "referenceTimezone": "UTC",
+      "degree": "17deg Capricorne",
+      "source": "astronomy-engine (VSOP87/ELP2000)",
+      "confidence": "high"
+    },
+    "audience": {
+      "sun": [
+        "Capricorne"
+      ],
+      "moon": [
+        "Capricorne"
+      ],
+      "rising": [
+        "Capricorne"
+      ]
+    },
+    "rituals": [
+      "Écrire 3 intentions liées à structure",
+      "Prendre 10 minutes de calme"
+    ]
+  },
+  {
+    "date": "2027-02-06",
+    "sign": "Verseau",
+    "title": "Nouvelle lune en Verseau",
+    "subtitle": "Idées d'avenir et indépendance",
+    "keywords": [
+      "innovation",
+      "liberté",
+      "collectif",
+      "éveil"
+    ],
+    "energy": {
+      "intensity": 3,
+      "emotional": 3,
+      "mental": 5
+    },
+    "intentions": [
+      "Innover dans son quotidien",
+      "S'entourer de personnes alignées"
+    ],
+    "effects": {
+      "general": [
+        "Besoin d'originalité",
+        "Ouverture aux projets collectifs"
+      ],
+      "emotional": [
+        "Détachement analytique",
+        "Besoin d'espace"
+      ],
+      "spiritual": [
+        "Vision fraternelle et conscience"
+      ]
+    },
+    "advice": {
+      "do": [
+        "Tester une approche nouvelle",
+        "Échanger avec un réseau"
+      ],
+      "avoid": [
+        "Rébellion gratuite",
+        "Froideur relationnelle"
+      ]
+    },
+    "practicalGuidance": {
+      "pro": [
+        "Moderniser un outil ou une méthode",
+        "Collaborer en réseau"
+      ],
+      "relationship": [
+        "Respecter l'indépendance mutuelle",
+        "Rester à l'écoute"
+      ],
+      "wellbeing": [
+        "Aérer son esprit",
+        "Pause numérique"
+      ]
+    },
+    "metadata": {
+      "exactTimeUtc": "2027-02-06T15:56:47Z",
+      "referenceTimezone": "UTC",
+      "degree": "17deg Verseau",
+      "source": "astronomy-engine (VSOP87/ELP2000)",
+      "confidence": "high"
+    },
+    "audience": {
+      "sun": [
+        "Verseau"
+      ],
+      "moon": [
+        "Verseau"
+      ],
+      "rising": [
+        "Verseau"
+      ]
+    },
+    "rituals": [
+      "Écrire 3 intentions liées à innovation",
+      "Prendre 10 minutes de calme"
+    ]
+  },
+  {
+    "date": "2027-03-08",
+    "sign": "Poissons",
+    "title": "Nouvelle lune en Poissons",
+    "subtitle": "Inspiration et douceur intérieure",
+    "keywords": [
+      "intuition",
+      "compassion",
+      "rêve",
+      "lâcher-prise"
+    ],
+    "energy": {
+      "intensity": 3,
+      "emotional": 5,
+      "mental": 3
+    },
+    "intentions": [
+      "Écouter son intuition",
+      "Cultiver la paix intérieure"
+    ],
+    "effects": {
+      "general": [
+        "Sensibilité artistique et spirituelle",
+        "Perméabilité à l'ambiance"
+      ],
+      "emotional": [
+        "Empathie forte",
+        "Besoin de calme"
+      ],
+      "spiritual": [
+        "Connexion subtile et confiance"
+      ]
+    },
+    "advice": {
+      "do": [
+        "Méditer ou créer",
+        "Se reposer suffisamment"
+      ],
+      "avoid": [
+        "Fuite de la réalité",
+        "Flou dans les engagements"
+      ]
+    },
+    "practicalGuidance": {
+      "pro": [
+        "Faire confiance à son flair créatif",
+        "Clarifier les délais par écrit"
+      ],
+      "relationship": [
+        "Pratiquer l'écoute compatissante",
+        "Poser des limites saines"
+      ],
+      "wellbeing": [
+        "Sommeil réparateur",
+        "Bain, musique ou nature"
+      ]
+    },
+    "metadata": {
+      "exactTimeUtc": "2027-03-08T09:30:07Z",
+      "referenceTimezone": "UTC",
+      "degree": "17deg Poissons",
+      "source": "astronomy-engine (VSOP87/ELP2000)",
+      "confidence": "high"
+    },
+    "audience": {
+      "sun": [
+        "Poissons"
+      ],
+      "moon": [
+        "Poissons"
+      ],
+      "rising": [
+        "Poissons"
+      ]
+    },
+    "rituals": [
+      "Écrire 3 intentions liées à intuition",
+      "Prendre 10 minutes de calme"
+    ]
+  },
+  {
+    "date": "2027-04-06",
+    "sign": "Bélier",
+    "title": "Nouvelle lune en Bélier",
+    "subtitle": "Impulsion et nouveau départ",
+    "keywords": [
+      "initiative",
+      "courage",
+      "action",
+      "élan"
+    ],
+    "energy": {
+      "intensity": 3,
+      "emotional": 4,
+      "mental": 3
+    },
+    "intentions": [
+      "Lancer un projet avec audace",
+      "Affirmer ses besoins clairement"
+    ],
+    "effects": {
+      "general": [
+        "Énergie directe et entreprenante",
+        "Besoin d'autonomie et de mouvement"
+      ],
+      "emotional": [
+        "Impatience possible",
+        "Franchise émotionnelle"
+      ],
+      "spiritual": [
+        "Alignement avec la volonté intérieure"
+      ]
+    },
+    "advice": {
+      "do": [
+        "Passer à l'action sur une priorité",
+        "Canaliser son énergie par le mouvement"
+      ],
+      "avoid": [
+        "Précipitation",
+        "Réactions impulsives"
+      ]
+    },
+    "practicalGuidance": {
+      "pro": [
+        "Prendre une initiative claire",
+        "Trancher sur un dossier en attente"
+      ],
+      "relationship": [
+        "Exprimer ses attentes sans détour",
+        "Éviter les rapports de force"
+      ],
+      "wellbeing": [
+        "Activité physique dynamique",
+        "Hydratation et repos actif"
+      ]
+    },
+    "metadata": {
+      "exactTimeUtc": "2027-04-06T23:51:45Z",
+      "referenceTimezone": "UTC",
+      "degree": "16deg Bélier",
+      "source": "astronomy-engine (VSOP87/ELP2000)",
+      "confidence": "high"
+    },
+    "audience": {
+      "sun": [
+        "Bélier"
+      ],
+      "moon": [
+        "Bélier"
+      ],
+      "rising": [
+        "Bélier"
+      ]
+    },
+    "rituals": [
+      "Écrire 3 intentions liées à initiative",
+      "Prendre 10 minutes de calme"
+    ]
+  },
+  {
+    "date": "2027-05-06",
+    "sign": "Taureau",
+    "title": "Nouvelle lune en Taureau",
+    "subtitle": "Ancrage matériel et sérénité",
+    "keywords": [
+      "stabilité",
+      "ancrage",
+      "valeurs",
+      "patience"
+    ],
+    "energy": {
+      "intensity": 3,
+      "emotional": 3,
+      "mental": 4
+    },
+    "intentions": [
+      "Consolider ses bases financières",
+      "Cultiver la patience et le bien-être"
+    ],
+    "effects": {
+      "general": [
+        "Besoin de confort et de continuité",
+        "Rythme posé et pragmatique"
+      ],
+      "emotional": [
+        "Recherche de sécurité affective",
+        "Attachement aux repères"
+      ],
+      "spiritual": [
+        "Gratitude pour le présent",
+        "Connexion au corps"
+      ]
+    },
+    "advice": {
+      "do": [
+        "Vérifier son budget",
+        "Prendre du temps au calme"
+      ],
+      "avoid": [
+        "Entêtement",
+        "Dépenses impulsives"
+      ]
+    },
+    "practicalGuidance": {
+      "pro": [
+        "Sécuriser un engagement durable",
+        "Structurer les ressources"
+      ],
+      "relationship": [
+        "Privilégier la fiabilité et la douceur",
+        "Éviter la possessivité"
+      ],
+      "wellbeing": [
+        "Sommeil régulier",
+        "Alimentation simple et nourrissante"
+      ]
+    },
+    "metadata": {
+      "exactTimeUtc": "2027-05-06T10:59:10Z",
+      "referenceTimezone": "UTC",
+      "degree": "15deg Taureau",
+      "source": "astronomy-engine (VSOP87/ELP2000)",
+      "confidence": "high"
+    },
+    "audience": {
+      "sun": [
+        "Taureau"
+      ],
+      "moon": [
+        "Taureau"
+      ],
+      "rising": [
+        "Taureau"
+      ]
+    },
+    "rituals": [
+      "Écrire 3 intentions liées à stabilité",
+      "Prendre 10 minutes de calme"
+    ]
+  },
+  {
+    "date": "2027-06-04",
+    "sign": "Gémeaux",
+    "title": "Nouvelle lune en Gémeaux",
+    "subtitle": "Idées neuves et dialogue",
+    "keywords": [
+      "communication",
+      "curiosité",
+      "échanges",
+      "clarté"
+    ],
+    "energy": {
+      "intensity": 3,
+      "emotional": 3,
+      "mental": 5
+    },
+    "intentions": [
+      "Clarifier un message important",
+      "Apprendre une nouvelle compétence"
+    ],
+    "effects": {
+      "general": [
+        "Multiplication des échanges",
+        "Esprit vif et adaptable"
+      ],
+      "emotional": [
+        "Besoin de verbaliser",
+        "Dispersion mentale possible"
+      ],
+      "spiritual": [
+        "Écoute active et ouverture d'esprit"
+      ]
+    },
+    "advice": {
+      "do": [
+        "Écrire et structurer ses idées",
+        "Poser des questions précises"
+      ],
+      "avoid": [
+        "Rumeurs et dispersion",
+        "Promesses hâtives"
+      ]
+    },
+    "practicalGuidance": {
+      "pro": [
+        "Rédiger, négocier ou présenter",
+        "Trier ses priorités de communication"
+      ],
+      "relationship": [
+        "Favoriser l'écoute mutuelle",
+        "Éviter les sous-entendus"
+      ],
+      "wellbeing": [
+        "Limiter les écrans le soir",
+        "Respiration lente"
+      ]
+    },
+    "metadata": {
+      "exactTimeUtc": "2027-06-04T19:40:51Z",
+      "referenceTimezone": "UTC",
+      "degree": "13deg Gémeaux",
+      "source": "astronomy-engine (VSOP87/ELP2000)",
+      "confidence": "high"
+    },
+    "audience": {
+      "sun": [
+        "Gémeaux"
+      ],
+      "moon": [
+        "Gémeaux"
+      ],
+      "rising": [
+        "Gémeaux"
+      ]
+    },
+    "rituals": [
+      "Écrire 3 intentions liées à communication",
+      "Prendre 10 minutes de calme"
+    ]
+  },
+  {
+    "date": "2027-07-04",
+    "sign": "Cancer",
+    "title": "Nouvelle lune en Cancer",
+    "subtitle": "Renouveau intérieur et foyer",
+    "keywords": [
+      "émotions",
+      "foyer",
+      "intuition",
+      "protection"
+    ],
+    "energy": {
+      "intensity": 3,
+      "emotional": 5,
+      "mental": 3
+    },
+    "intentions": [
+      "Nourrir son équilibre émotionnel",
+      "Prendre soin de son foyer"
+    ],
+    "effects": {
+      "general": [
+        "Sensibilité accrue",
+        "Importance des proches et des racines"
+      ],
+      "emotional": [
+        "Besoin de réconfort",
+        "Mémoire affective vive"
+      ],
+      "spiritual": [
+        "Écoute de l'intuition profonde"
+      ]
+    },
+    "advice": {
+      "do": [
+        "Créer un espace apaisant",
+        "Écouter ses ressentis"
+      ],
+      "avoid": [
+        "Repli sur soi",
+        "Susceptibilité excessive"
+      ]
+    },
+    "practicalGuidance": {
+      "pro": [
+        "Protéger son énergie et son rythme",
+        "Travailler dans un cadre serein"
+      ],
+      "relationship": [
+        "Exprimer sa vulnérabilité avec confiance",
+        "Prendre soin des liens familiaux"
+      ],
+      "wellbeing": [
+        "Temps calme à la maison",
+        "Hydratation et repos"
+      ]
+    },
+    "metadata": {
+      "exactTimeUtc": "2027-07-04T03:02:32Z",
+      "referenceTimezone": "UTC",
+      "degree": "11deg Cancer",
+      "source": "astronomy-engine (VSOP87/ELP2000)",
+      "confidence": "high"
+    },
+    "audience": {
+      "sun": [
+        "Cancer"
+      ],
+      "moon": [
+        "Cancer"
+      ],
+      "rising": [
+        "Cancer"
+      ]
+    },
+    "rituals": [
+      "Écrire 3 intentions liées à émotions",
+      "Prendre 10 minutes de calme"
+    ]
+  },
+  {
+    "date": "2027-08-02",
+    "sign": "Lion",
+    "title": "Nouvelle lune en Lion",
+    "subtitle": "Élan créatif et authenticité",
+    "keywords": [
+      "créativité",
+      "rayonnement",
+      "cœur",
+      "confiance"
+    ],
+    "energy": {
+      "intensity": 3,
+      "emotional": 4,
+      "mental": 3
+    },
+    "intentions": [
+      "Oser montrer ses talents",
+      "Mettre du cœur dans ses projets"
+    ],
+    "effects": {
+      "general": [
+        "Besoin de reconnaissance et de joie",
+        "Générosité naturelle"
+      ],
+      "emotional": [
+        "Fierté sensible",
+        "Chaleur affective"
+      ],
+      "spiritual": [
+        "Rayonner sans chercher à dominer"
+      ]
+    },
+    "advice": {
+      "do": [
+        "Valoriser ses réussites",
+        "Créer sans autocensure"
+      ],
+      "avoid": [
+        "Orgueil",
+        "Dramatisation"
+      ]
+    },
+    "practicalGuidance": {
+      "pro": [
+        "Présenter un projet avec assurance",
+        "Fédérer autour d'une vision"
+      ],
+      "relationship": [
+        "Montrer son affection",
+        "Éviter les luttes d'ego"
+      ],
+      "wellbeing": [
+        "Activité créative ou ludique",
+        "Soleil et détente"
+      ]
+    },
+    "metadata": {
+      "exactTimeUtc": "2027-08-02T10:05:42Z",
+      "referenceTimezone": "UTC",
+      "degree": "9deg Lion",
+      "source": "astronomy-engine (VSOP87/ELP2000)",
+      "confidence": "high"
+    },
+    "audience": {
+      "sun": [
+        "Lion"
+      ],
+      "moon": [
+        "Lion"
+      ],
+      "rising": [
+        "Lion"
+      ]
+    },
+    "rituals": [
+      "Écrire 3 intentions liées à créativité",
+      "Prendre 10 minutes de calme"
+    ]
+  },
+  {
+    "date": "2027-08-31",
+    "sign": "Vierge",
+    "title": "Nouvelle lune en Vierge",
+    "subtitle": "Ordre, méthode et clarté",
+    "keywords": [
+      "organisation",
+      "discernement",
+      "santé",
+      "précision"
+    ],
+    "energy": {
+      "intensity": 3,
+      "emotional": 3,
+      "mental": 4
+    },
+    "intentions": [
+      "Simplifier son quotidien",
+      "Installer une routine saine"
+    ],
+    "effects": {
+      "general": [
+        "Sens du détail affûté",
+        "Besoin d'efficacité concrète"
+      ],
+      "emotional": [
+        "Tendance à analyser ses émotions",
+        "Besoin de maîtrise"
+      ],
+      "spiritual": [
+        "Service juste et humilité"
+      ]
+    },
+    "advice": {
+      "do": [
+        "Trier et planifier",
+        "Soigner son hygiène de vie"
+      ],
+      "avoid": [
+        "Perfectionnisme bloquant",
+        "Autocritique sévère"
+      ]
+    },
+    "practicalGuidance": {
+      "pro": [
+        "Optimiser un processus",
+        "Corriger les détails critiques"
+      ],
+      "relationship": [
+        "Aider concrètement sans critiquer",
+        "Exprimer ses besoins simplement"
+      ],
+      "wellbeing": [
+        "Routine de sommeil et marche",
+        "Alléger la charge mentale"
+      ]
+    },
+    "metadata": {
+      "exactTimeUtc": "2027-08-31T17:41:40Z",
+      "referenceTimezone": "UTC",
+      "degree": "8deg Vierge",
+      "source": "astronomy-engine (VSOP87/ELP2000)",
+      "confidence": "high"
+    },
+    "audience": {
+      "sun": [
+        "Vierge"
+      ],
+      "moon": [
+        "Vierge"
+      ],
+      "rising": [
+        "Vierge"
+      ]
+    },
+    "rituals": [
+      "Écrire 3 intentions liées à organisation",
+      "Prendre 10 minutes de calme"
+    ]
+  },
+  {
+    "date": "2027-09-30",
+    "sign": "Balance",
+    "title": "Nouvelle lune en Balance",
+    "subtitle": "Nouveaux accords et harmonie",
+    "keywords": [
+      "équilibre",
+      "harmonie",
+      "relations",
+      "justice"
+    ],
+    "energy": {
+      "intensity": 3,
+      "emotional": 3,
+      "mental": 5
+    },
+    "intentions": [
+      "Rétablir l'équilibre dans un lien",
+      "Choisir avec discernement"
+    ],
+    "effects": {
+      "general": [
+        "Recherche de paix et de coopération",
+        "Sens esthétique"
+      ],
+      "emotional": [
+        "Hésitation face aux conflits",
+        "Besoin de réciprocité"
+      ],
+      "spiritual": [
+        "Voie du milieu et justesse"
+      ]
+    },
+    "advice": {
+      "do": [
+        "Dialoguer avec diplomatie",
+        "Clarifier les accords"
+      ],
+      "avoid": [
+        "Indécision prolongée",
+        "Dire oui par peur de déplaire"
+      ]
+    },
+    "practicalGuidance": {
+      "pro": [
+        "Négocier un partenariat gagnant-gagnant",
+        "Soigner la présentation"
+      ],
+      "relationship": [
+        "Écouter l'autre sans s'oublier",
+        "Poser des limites douces"
+      ],
+      "wellbeing": [
+        "Environnement harmonieux",
+        "Moments de calme à deux ou seul"
+      ]
+    },
+    "metadata": {
+      "exactTimeUtc": "2027-09-30T02:36:34Z",
+      "referenceTimezone": "UTC",
+      "degree": "6deg Balance",
+      "source": "astronomy-engine (VSOP87/ELP2000)",
+      "confidence": "high"
+    },
+    "audience": {
+      "sun": [
+        "Balance"
+      ],
+      "moon": [
+        "Balance"
+      ],
+      "rising": [
+        "Balance"
+      ]
+    },
+    "rituals": [
+      "Écrire 3 intentions liées à équilibre",
+      "Prendre 10 minutes de calme"
+    ]
+  },
+  {
+    "date": "2027-10-29",
+    "sign": "Scorpion",
+    "title": "Nouvelle lune en Scorpion",
+    "subtitle": "Régénération et vérité intérieure",
+    "keywords": [
+      "transformation",
+      "vérité",
+      "profondeur",
+      "lucidité"
+    ],
+    "energy": {
+      "intensity": 3,
+      "emotional": 5,
+      "mental": 3
+    },
+    "intentions": [
+      "Laisser partir ce qui est obsolète",
+      "Aller à l'essentiel"
+    ],
+    "effects": {
+      "general": [
+        "Intensité psychologique",
+        "Besoin d'authenticité absolue"
+      ],
+      "emotional": [
+        "Émotions profondes",
+        "Intuition perçante"
+      ],
+      "spiritual": [
+        "Alchimie intérieure et lâcher-prise"
+      ]
+    },
+    "advice": {
+      "do": [
+        "Faire le tri en profondeur",
+        "Honorer sa vérité"
+      ],
+      "avoid": [
+        "Contrôle excessif",
+        "Rancune"
+      ]
+    },
+    "practicalGuidance": {
+      "pro": [
+        "Auditer un projet en profondeur",
+        "Couper les engagements stériles"
+      ],
+      "relationship": [
+        "Parler vrai avec respect",
+        "Éviter les non-dits"
+      ],
+      "wellbeing": [
+        "Déconnexion et introspection",
+        "Évacuer les tensions"
+      ]
+    },
+    "metadata": {
+      "exactTimeUtc": "2027-10-29T13:37:04Z",
+      "referenceTimezone": "UTC",
+      "degree": "5deg Scorpion",
+      "source": "astronomy-engine (VSOP87/ELP2000)",
+      "confidence": "high"
+    },
+    "audience": {
+      "sun": [
+        "Scorpion"
+      ],
+      "moon": [
+        "Scorpion"
+      ],
+      "rising": [
+        "Scorpion"
+      ]
+    },
+    "rituals": [
+      "Écrire 3 intentions liées à transformation",
+      "Prendre 10 minutes de calme"
+    ]
+  },
+  {
+    "date": "2027-11-28",
+    "sign": "Sagittaire",
+    "title": "Nouvelle lune en Sagittaire",
+    "subtitle": "Horizon élargi et optimisme",
+    "keywords": [
+      "vision",
+      "expansion",
+      "sens",
+      "liberté"
+    ],
+    "energy": {
+      "intensity": 3,
+      "emotional": 4,
+      "mental": 3
+    },
+    "intentions": [
+      "Ouvrir un nouveau chapitre",
+      "Clarifier sa vision à long terme"
+    ],
+    "effects": {
+      "general": [
+        "Élan d'exploration",
+        "Besoin de liberté et de cohérence"
+      ],
+      "emotional": [
+        "Enthousiasme communicatif",
+        "Impatience face aux contraintes"
+      ],
+      "spiritual": [
+        "Confiance dans le chemin"
+      ]
+    },
+    "advice": {
+      "do": [
+        "Planifier un apprentissage ou voyage",
+        "Prendre de la hauteur"
+      ],
+      "avoid": [
+        "Promesses excessives",
+        "Négliger les détails pratiques"
+      ]
+    },
+    "practicalGuidance": {
+      "pro": [
+        "Définir une stratégie d'expansion",
+        "Partager une vision inspirante"
+      ],
+      "relationship": [
+        "Rester sincère et bienveillant",
+        "Respecter l'espace de chacun"
+      ],
+      "wellbeing": [
+        "Grand air et mouvement",
+        "Lecture ou inspiration"
+      ]
+    },
+    "metadata": {
+      "exactTimeUtc": "2027-11-28T03:24:59Z",
+      "referenceTimezone": "UTC",
+      "degree": "5deg Sagittaire",
+      "source": "astronomy-engine (VSOP87/ELP2000)",
+      "confidence": "high"
+    },
+    "audience": {
+      "sun": [
+        "Sagittaire"
+      ],
+      "moon": [
+        "Sagittaire"
+      ],
+      "rising": [
+        "Sagittaire"
+      ]
+    },
+    "rituals": [
+      "Écrire 3 intentions liées à vision",
+      "Prendre 10 minutes de calme"
+    ]
+  },
+  {
+    "date": "2027-12-27",
+    "sign": "Capricorne",
+    "title": "Nouvelle lune en Capricorne",
+    "subtitle": "Bâtir sur des bases solides",
+    "keywords": [
+      "structure",
+      "ambition",
+      "discipline",
+      "durée"
+    ],
+    "energy": {
+      "intensity": 3,
+      "emotional": 3,
+      "mental": 4
+    },
+    "intentions": [
+      "Fixer un cap réaliste",
+      "S'engager dans la durée"
+    ],
+    "effects": {
+      "general": [
+        "Sérieux et pragmatisme",
+        "Sens des responsabilités"
+      ],
+      "emotional": [
+        "Pudeur émotionnelle",
+        "Besoin de contrôle"
+      ],
+      "spiritual": [
+        "Maîtrise patiente de soi"
+      ]
+    },
+    "advice": {
+      "do": [
+        "Établir un plan d'action",
+        "Respecter ses engagements"
+      ],
+      "avoid": [
+        "Rigidité",
+        "Surcharge de travail"
+      ]
+    },
+    "practicalGuidance": {
+      "pro": [
+        "Consolider sa position",
+        "Prioriser les objectifs à long terme"
+      ],
+      "relationship": [
+        "Montrer sa fiabilité",
+        "S'autoriser de la douceur"
+      ],
+      "wellbeing": [
+        "Repos structuré",
+        "Prendre soin des articulations et du dos"
+      ]
+    },
+    "metadata": {
+      "exactTimeUtc": "2027-12-27T20:12:56Z",
+      "referenceTimezone": "UTC",
+      "degree": "5deg Capricorne",
+      "source": "astronomy-engine (VSOP87/ELP2000)",
+      "confidence": "high"
+    },
+    "audience": {
+      "sun": [
+        "Capricorne"
+      ],
+      "moon": [
+        "Capricorne"
+      ],
+      "rising": [
+        "Capricorne"
+      ]
+    },
+    "rituals": [
+      "Écrire 3 intentions liées à structure",
+      "Prendre 10 minutes de calme"
+    ]
+  },
+  {
+    "date": "2028-01-26",
+    "sign": "Verseau",
+    "title": "Nouvelle lune en Verseau",
+    "subtitle": "Idées d'avenir et indépendance",
+    "keywords": [
+      "innovation",
+      "liberté",
+      "collectif",
+      "éveil"
+    ],
+    "energy": {
+      "intensity": 3,
+      "emotional": 3,
+      "mental": 5
+    },
+    "intentions": [
+      "Innover dans son quotidien",
+      "S'entourer de personnes alignées"
+    ],
+    "effects": {
+      "general": [
+        "Besoin d'originalité",
+        "Ouverture aux projets collectifs"
+      ],
+      "emotional": [
+        "Détachement analytique",
+        "Besoin d'espace"
+      ],
+      "spiritual": [
+        "Vision fraternelle et conscience"
+      ]
+    },
+    "advice": {
+      "do": [
+        "Tester une approche nouvelle",
+        "Échanger avec un réseau"
+      ],
+      "avoid": [
+        "Rébellion gratuite",
+        "Froideur relationnelle"
+      ]
+    },
+    "practicalGuidance": {
+      "pro": [
+        "Moderniser un outil ou une méthode",
+        "Collaborer en réseau"
+      ],
+      "relationship": [
+        "Respecter l'indépendance mutuelle",
+        "Rester à l'écoute"
+      ],
+      "wellbeing": [
+        "Aérer son esprit",
+        "Pause numérique"
+      ]
+    },
+    "metadata": {
+      "exactTimeUtc": "2028-01-26T15:13:09Z",
+      "referenceTimezone": "UTC",
+      "degree": "6deg Verseau",
+      "source": "astronomy-engine (VSOP87/ELP2000)",
+      "confidence": "high"
+    },
+    "audience": {
+      "sun": [
+        "Verseau"
+      ],
+      "moon": [
+        "Verseau"
+      ],
+      "rising": [
+        "Verseau"
+      ]
+    },
+    "rituals": [
+      "Écrire 3 intentions liées à innovation",
+      "Prendre 10 minutes de calme"
+    ]
+  },
+  {
+    "date": "2028-02-25",
+    "sign": "Poissons",
+    "title": "Nouvelle lune en Poissons",
+    "subtitle": "Inspiration et douceur intérieure",
+    "keywords": [
+      "intuition",
+      "compassion",
+      "rêve",
+      "lâcher-prise"
+    ],
+    "energy": {
+      "intensity": 3,
+      "emotional": 5,
+      "mental": 3
+    },
+    "intentions": [
+      "Écouter son intuition",
+      "Cultiver la paix intérieure"
+    ],
+    "effects": {
+      "general": [
+        "Sensibilité artistique et spirituelle",
+        "Perméabilité à l'ambiance"
+      ],
+      "emotional": [
+        "Empathie forte",
+        "Besoin de calme"
+      ],
+      "spiritual": [
+        "Connexion subtile et confiance"
+      ]
+    },
+    "advice": {
+      "do": [
+        "Méditer ou créer",
+        "Se reposer suffisamment"
+      ],
+      "avoid": [
+        "Fuite de la réalité",
+        "Flou dans les engagements"
+      ]
+    },
+    "practicalGuidance": {
+      "pro": [
+        "Faire confiance à son flair créatif",
+        "Clarifier les délais par écrit"
+      ],
+      "relationship": [
+        "Pratiquer l'écoute compatissante",
+        "Poser des limites saines"
+      ],
+      "wellbeing": [
+        "Sommeil réparateur",
+        "Bain, musique ou nature"
+      ]
+    },
+    "metadata": {
+      "exactTimeUtc": "2028-02-25T10:38:03Z",
+      "referenceTimezone": "UTC",
+      "degree": "6deg Poissons",
+      "source": "astronomy-engine (VSOP87/ELP2000)",
+      "confidence": "high"
+    },
+    "audience": {
+      "sun": [
+        "Poissons"
+      ],
+      "moon": [
+        "Poissons"
+      ],
+      "rising": [
+        "Poissons"
+      ]
+    },
+    "rituals": [
+      "Écrire 3 intentions liées à intuition",
+      "Prendre 10 minutes de calme"
+    ]
+  },
+  {
+    "date": "2028-03-26",
+    "sign": "Bélier",
+    "title": "Nouvelle lune en Bélier",
+    "subtitle": "Impulsion et nouveau départ",
+    "keywords": [
+      "initiative",
+      "courage",
+      "action",
+      "élan"
+    ],
+    "energy": {
+      "intensity": 3,
+      "emotional": 4,
+      "mental": 3
+    },
+    "intentions": [
+      "Lancer un projet avec audace",
+      "Affirmer ses besoins clairement"
+    ],
+    "effects": {
+      "general": [
+        "Énergie directe et entreprenante",
+        "Besoin d'autonomie et de mouvement"
+      ],
+      "emotional": [
+        "Impatience possible",
+        "Franchise émotionnelle"
+      ],
+      "spiritual": [
+        "Alignement avec la volonté intérieure"
+      ]
+    },
+    "advice": {
+      "do": [
+        "Passer à l'action sur une priorité",
+        "Canaliser son énergie par le mouvement"
+      ],
+      "avoid": [
+        "Précipitation",
+        "Réactions impulsives"
+      ]
+    },
+    "practicalGuidance": {
+      "pro": [
+        "Prendre une initiative claire",
+        "Trancher sur un dossier en attente"
+      ],
+      "relationship": [
+        "Exprimer ses attentes sans détour",
+        "Éviter les rapports de force"
+      ],
+      "wellbeing": [
+        "Activité physique dynamique",
+        "Hydratation et repos actif"
+      ]
+    },
+    "metadata": {
+      "exactTimeUtc": "2028-03-26T04:31:58Z",
+      "referenceTimezone": "UTC",
+      "degree": "6deg Bélier",
+      "source": "astronomy-engine (VSOP87/ELP2000)",
+      "confidence": "high"
+    },
+    "audience": {
+      "sun": [
+        "Bélier"
+      ],
+      "moon": [
+        "Bélier"
+      ],
+      "rising": [
+        "Bélier"
+      ]
+    },
+    "rituals": [
+      "Écrire 3 intentions liées à initiative",
+      "Prendre 10 minutes de calme"
+    ]
+  },
+  {
+    "date": "2028-04-24",
+    "sign": "Taureau",
+    "title": "Nouvelle lune en Taureau",
+    "subtitle": "Ancrage matériel et sérénité",
+    "keywords": [
+      "stabilité",
+      "ancrage",
+      "valeurs",
+      "patience"
+    ],
+    "energy": {
+      "intensity": 3,
+      "emotional": 3,
+      "mental": 4
+    },
+    "intentions": [
+      "Consolider ses bases financières",
+      "Cultiver la patience et le bien-être"
+    ],
+    "effects": {
+      "general": [
+        "Besoin de confort et de continuité",
+        "Rythme posé et pragmatique"
+      ],
+      "emotional": [
+        "Recherche de sécurité affective",
+        "Attachement aux repères"
+      ],
+      "spiritual": [
+        "Gratitude pour le présent",
+        "Connexion au corps"
+      ]
+    },
+    "advice": {
+      "do": [
+        "Vérifier son budget",
+        "Prendre du temps au calme"
+      ],
+      "avoid": [
+        "Entêtement",
+        "Dépenses impulsives"
+      ]
+    },
+    "practicalGuidance": {
+      "pro": [
+        "Sécuriser un engagement durable",
+        "Structurer les ressources"
+      ],
+      "relationship": [
+        "Privilégier la fiabilité et la douceur",
+        "Éviter la possessivité"
+      ],
+      "wellbeing": [
+        "Sommeil régulier",
+        "Alimentation simple et nourrissante"
+      ]
+    },
+    "metadata": {
+      "exactTimeUtc": "2028-04-24T19:47:31Z",
+      "referenceTimezone": "UTC",
+      "degree": "5deg Taureau",
+      "source": "astronomy-engine (VSOP87/ELP2000)",
+      "confidence": "high"
+    },
+    "audience": {
+      "sun": [
+        "Taureau"
+      ],
+      "moon": [
+        "Taureau"
+      ],
+      "rising": [
+        "Taureau"
+      ]
+    },
+    "rituals": [
+      "Écrire 3 intentions liées à stabilité",
+      "Prendre 10 minutes de calme"
+    ]
+  },
+  {
+    "date": "2028-05-24",
+    "sign": "Gémeaux",
+    "title": "Nouvelle lune en Gémeaux",
+    "subtitle": "Idées neuves et dialogue",
+    "keywords": [
+      "communication",
+      "curiosité",
+      "échanges",
+      "clarté"
+    ],
+    "energy": {
+      "intensity": 3,
+      "emotional": 3,
+      "mental": 5
+    },
+    "intentions": [
+      "Clarifier un message important",
+      "Apprendre une nouvelle compétence"
+    ],
+    "effects": {
+      "general": [
+        "Multiplication des échanges",
+        "Esprit vif et adaptable"
+      ],
+      "emotional": [
+        "Besoin de verbaliser",
+        "Dispersion mentale possible"
+      ],
+      "spiritual": [
+        "Écoute active et ouverture d'esprit"
+      ]
+    },
+    "advice": {
+      "do": [
+        "Écrire et structurer ses idées",
+        "Poser des questions précises"
+      ],
+      "avoid": [
+        "Rumeurs et dispersion",
+        "Promesses hâtives"
+      ]
+    },
+    "practicalGuidance": {
+      "pro": [
+        "Rédiger, négocier ou présenter",
+        "Trier ses priorités de communication"
+      ],
+      "relationship": [
+        "Favoriser l'écoute mutuelle",
+        "Éviter les sous-entendus"
+      ],
+      "wellbeing": [
+        "Limiter les écrans le soir",
+        "Respiration lente"
+      ]
+    },
+    "metadata": {
+      "exactTimeUtc": "2028-05-24T08:16:51Z",
+      "referenceTimezone": "UTC",
+      "degree": "3deg Gémeaux",
+      "source": "astronomy-engine (VSOP87/ELP2000)",
+      "confidence": "high"
+    },
+    "audience": {
+      "sun": [
+        "Gémeaux"
+      ],
+      "moon": [
+        "Gémeaux"
+      ],
+      "rising": [
+        "Gémeaux"
+      ]
+    },
+    "rituals": [
+      "Écrire 3 intentions liées à communication",
+      "Prendre 10 minutes de calme"
+    ]
+  },
+  {
+    "date": "2028-06-22",
+    "sign": "Cancer",
+    "title": "Nouvelle lune en Cancer",
+    "subtitle": "Renouveau intérieur et foyer",
+    "keywords": [
+      "émotions",
+      "foyer",
+      "intuition",
+      "protection"
+    ],
+    "energy": {
+      "intensity": 3,
+      "emotional": 5,
+      "mental": 3
+    },
+    "intentions": [
+      "Nourrir son équilibre émotionnel",
+      "Prendre soin de son foyer"
+    ],
+    "effects": {
+      "general": [
+        "Sensibilité accrue",
+        "Importance des proches et des racines"
+      ],
+      "emotional": [
+        "Besoin de réconfort",
+        "Mémoire affective vive"
+      ],
+      "spiritual": [
+        "Écoute de l'intuition profonde"
+      ]
+    },
+    "advice": {
+      "do": [
+        "Créer un espace apaisant",
+        "Écouter ses ressentis"
+      ],
+      "avoid": [
+        "Repli sur soi",
+        "Susceptibilité excessive"
+      ]
+    },
+    "practicalGuidance": {
+      "pro": [
+        "Protéger son énergie et son rythme",
+        "Travailler dans un cadre serein"
+      ],
+      "relationship": [
+        "Exprimer sa vulnérabilité avec confiance",
+        "Prendre soin des liens familiaux"
+      ],
+      "wellbeing": [
+        "Temps calme à la maison",
+        "Hydratation et repos"
+      ]
+    },
+    "metadata": {
+      "exactTimeUtc": "2028-06-22T18:28:05Z",
+      "referenceTimezone": "UTC",
+      "degree": "1deg Cancer",
+      "source": "astronomy-engine (VSOP87/ELP2000)",
+      "confidence": "high"
+    },
+    "audience": {
+      "sun": [
+        "Cancer"
+      ],
+      "moon": [
+        "Cancer"
+      ],
+      "rising": [
+        "Cancer"
+      ]
+    },
+    "rituals": [
+      "Écrire 3 intentions liées à émotions",
+      "Prendre 10 minutes de calme"
+    ]
+  },
+  {
+    "date": "2028-07-22",
+    "sign": "Cancer",
+    "title": "Nouvelle lune en Cancer",
+    "subtitle": "Renouveau intérieur et foyer",
+    "keywords": [
+      "émotions",
+      "foyer",
+      "intuition",
+      "protection"
+    ],
+    "energy": {
+      "intensity": 3,
+      "emotional": 5,
+      "mental": 3
+    },
+    "intentions": [
+      "Nourrir son équilibre émotionnel",
+      "Prendre soin de son foyer"
+    ],
+    "effects": {
+      "general": [
+        "Sensibilité accrue",
+        "Importance des proches et des racines"
+      ],
+      "emotional": [
+        "Besoin de réconfort",
+        "Mémoire affective vive"
+      ],
+      "spiritual": [
+        "Écoute de l'intuition profonde"
+      ]
+    },
+    "advice": {
+      "do": [
+        "Créer un espace apaisant",
+        "Écouter ses ressentis"
+      ],
+      "avoid": [
+        "Repli sur soi",
+        "Susceptibilité excessive"
+      ]
+    },
+    "practicalGuidance": {
+      "pro": [
+        "Protéger son énergie et son rythme",
+        "Travailler dans un cadre serein"
+      ],
+      "relationship": [
+        "Exprimer sa vulnérabilité avec confiance",
+        "Prendre soin des liens familiaux"
+      ],
+      "wellbeing": [
+        "Temps calme à la maison",
+        "Hydratation et repos"
+      ]
+    },
+    "metadata": {
+      "exactTimeUtc": "2028-07-22T03:02:12Z",
+      "referenceTimezone": "UTC",
+      "degree": "29deg Cancer",
+      "source": "astronomy-engine (VSOP87/ELP2000)",
+      "confidence": "high"
+    },
+    "audience": {
+      "sun": [
+        "Cancer"
+      ],
+      "moon": [
+        "Cancer"
+      ],
+      "rising": [
+        "Cancer"
+      ]
+    },
+    "rituals": [
+      "Écrire 3 intentions liées à émotions",
+      "Prendre 10 minutes de calme"
+    ]
+  },
+  {
+    "date": "2028-08-20",
+    "sign": "Lion",
+    "title": "Nouvelle lune en Lion",
+    "subtitle": "Élan créatif et authenticité",
+    "keywords": [
+      "créativité",
+      "rayonnement",
+      "cœur",
+      "confiance"
+    ],
+    "energy": {
+      "intensity": 3,
+      "emotional": 4,
+      "mental": 3
+    },
+    "intentions": [
+      "Oser montrer ses talents",
+      "Mettre du cœur dans ses projets"
+    ],
+    "effects": {
+      "general": [
+        "Besoin de reconnaissance et de joie",
+        "Générosité naturelle"
+      ],
+      "emotional": [
+        "Fierté sensible",
+        "Chaleur affective"
+      ],
+      "spiritual": [
+        "Rayonner sans chercher à dominer"
+      ]
+    },
+    "advice": {
+      "do": [
+        "Valoriser ses réussites",
+        "Créer sans autocensure"
+      ],
+      "avoid": [
+        "Orgueil",
+        "Dramatisation"
+      ]
+    },
+    "practicalGuidance": {
+      "pro": [
+        "Présenter un projet avec assurance",
+        "Fédérer autour d'une vision"
+      ],
+      "relationship": [
+        "Montrer son affection",
+        "Éviter les luttes d'ego"
+      ],
+      "wellbeing": [
+        "Activité créative ou ludique",
+        "Soleil et détente"
+      ]
+    },
+    "metadata": {
+      "exactTimeUtc": "2028-08-20T10:44:18Z",
+      "referenceTimezone": "UTC",
+      "degree": "27deg Lion",
+      "source": "astronomy-engine (VSOP87/ELP2000)",
+      "confidence": "high"
+    },
+    "audience": {
+      "sun": [
+        "Lion"
+      ],
+      "moon": [
+        "Lion"
+      ],
+      "rising": [
+        "Lion"
+      ]
+    },
+    "rituals": [
+      "Écrire 3 intentions liées à créativité",
+      "Prendre 10 minutes de calme"
+    ]
+  },
+  {
+    "date": "2028-09-18",
+    "sign": "Vierge",
+    "title": "Nouvelle lune en Vierge",
+    "subtitle": "Ordre, méthode et clarté",
+    "keywords": [
+      "organisation",
+      "discernement",
+      "santé",
+      "précision"
+    ],
+    "energy": {
+      "intensity": 3,
+      "emotional": 3,
+      "mental": 4
+    },
+    "intentions": [
+      "Simplifier son quotidien",
+      "Installer une routine saine"
+    ],
+    "effects": {
+      "general": [
+        "Sens du détail affûté",
+        "Besoin d'efficacité concrète"
+      ],
+      "emotional": [
+        "Tendance à analyser ses émotions",
+        "Besoin de maîtrise"
+      ],
+      "spiritual": [
+        "Service juste et humilité"
+      ]
+    },
+    "advice": {
+      "do": [
+        "Trier et planifier",
+        "Soigner son hygiène de vie"
+      ],
+      "avoid": [
+        "Perfectionnisme bloquant",
+        "Autocritique sévère"
+      ]
+    },
+    "practicalGuidance": {
+      "pro": [
+        "Optimiser un processus",
+        "Corriger les détails critiques"
+      ],
+      "relationship": [
+        "Aider concrètement sans critiquer",
+        "Exprimer ses besoins simplement"
+      ],
+      "wellbeing": [
+        "Routine de sommeil et marche",
+        "Alléger la charge mentale"
+      ]
+    },
+    "metadata": {
+      "exactTimeUtc": "2028-09-18T18:24:12Z",
+      "referenceTimezone": "UTC",
+      "degree": "26deg Vierge",
+      "source": "astronomy-engine (VSOP87/ELP2000)",
+      "confidence": "high"
+    },
+    "audience": {
+      "sun": [
+        "Vierge"
+      ],
+      "moon": [
+        "Vierge"
+      ],
+      "rising": [
+        "Vierge"
+      ]
+    },
+    "rituals": [
+      "Écrire 3 intentions liées à organisation",
+      "Prendre 10 minutes de calme"
+    ]
+  },
+  {
+    "date": "2028-10-18",
+    "sign": "Balance",
+    "title": "Nouvelle lune en Balance",
+    "subtitle": "Nouveaux accords et harmonie",
+    "keywords": [
+      "équilibre",
+      "harmonie",
+      "relations",
+      "justice"
+    ],
+    "energy": {
+      "intensity": 3,
+      "emotional": 3,
+      "mental": 5
+    },
+    "intentions": [
+      "Rétablir l'équilibre dans un lien",
+      "Choisir avec discernement"
+    ],
+    "effects": {
+      "general": [
+        "Recherche de paix et de coopération",
+        "Sens esthétique"
+      ],
+      "emotional": [
+        "Hésitation face aux conflits",
+        "Besoin de réciprocité"
+      ],
+      "spiritual": [
+        "Voie du milieu et justesse"
+      ]
+    },
+    "advice": {
+      "do": [
+        "Dialoguer avec diplomatie",
+        "Clarifier les accords"
+      ],
+      "avoid": [
+        "Indécision prolongée",
+        "Dire oui par peur de déplaire"
+      ]
+    },
+    "practicalGuidance": {
+      "pro": [
+        "Négocier un partenariat gagnant-gagnant",
+        "Soigner la présentation"
+      ],
+      "relationship": [
+        "Écouter l'autre sans s'oublier",
+        "Poser des limites douces"
+      ],
+      "wellbeing": [
+        "Environnement harmonieux",
+        "Moments de calme à deux ou seul"
+      ]
+    },
+    "metadata": {
+      "exactTimeUtc": "2028-10-18T02:57:16Z",
+      "referenceTimezone": "UTC",
+      "degree": "25deg Balance",
+      "source": "astronomy-engine (VSOP87/ELP2000)",
+      "confidence": "high"
+    },
+    "audience": {
+      "sun": [
+        "Balance"
+      ],
+      "moon": [
+        "Balance"
+      ],
+      "rising": [
+        "Balance"
+      ]
+    },
+    "rituals": [
+      "Écrire 3 intentions liées à équilibre",
+      "Prendre 10 minutes de calme"
+    ]
+  },
+  {
+    "date": "2028-11-16",
+    "sign": "Scorpion",
+    "title": "Nouvelle lune en Scorpion",
+    "subtitle": "Régénération et vérité intérieure",
+    "keywords": [
+      "transformation",
+      "vérité",
+      "profondeur",
+      "lucidité"
+    ],
+    "energy": {
+      "intensity": 3,
+      "emotional": 5,
+      "mental": 3
+    },
+    "intentions": [
+      "Laisser partir ce qui est obsolète",
+      "Aller à l'essentiel"
+    ],
+    "effects": {
+      "general": [
+        "Intensité psychologique",
+        "Besoin d'authenticité absolue"
+      ],
+      "emotional": [
+        "Émotions profondes",
+        "Intuition perçante"
+      ],
+      "spiritual": [
+        "Alchimie intérieure et lâcher-prise"
+      ]
+    },
+    "advice": {
+      "do": [
+        "Faire le tri en profondeur",
+        "Honorer sa vérité"
+      ],
+      "avoid": [
+        "Contrôle excessif",
+        "Rancune"
+      ]
+    },
+    "practicalGuidance": {
+      "pro": [
+        "Auditer un projet en profondeur",
+        "Couper les engagements stériles"
+      ],
+      "relationship": [
+        "Parler vrai avec respect",
+        "Éviter les non-dits"
+      ],
+      "wellbeing": [
+        "Déconnexion et introspection",
+        "Évacuer les tensions"
+      ]
+    },
+    "metadata": {
+      "exactTimeUtc": "2028-11-16T13:18:29Z",
+      "referenceTimezone": "UTC",
+      "degree": "24deg Scorpion",
+      "source": "astronomy-engine (VSOP87/ELP2000)",
+      "confidence": "high"
+    },
+    "audience": {
+      "sun": [
+        "Scorpion"
+      ],
+      "moon": [
+        "Scorpion"
+      ],
+      "rising": [
+        "Scorpion"
+      ]
+    },
+    "rituals": [
+      "Écrire 3 intentions liées à transformation",
+      "Prendre 10 minutes de calme"
+    ]
+  },
+  {
+    "date": "2028-12-16",
+    "sign": "Sagittaire",
+    "title": "Nouvelle lune en Sagittaire",
+    "subtitle": "Horizon élargi et optimisme",
+    "keywords": [
+      "vision",
+      "expansion",
+      "sens",
+      "liberté"
+    ],
+    "energy": {
+      "intensity": 3,
+      "emotional": 4,
+      "mental": 3
+    },
+    "intentions": [
+      "Ouvrir un nouveau chapitre",
+      "Clarifier sa vision à long terme"
+    ],
+    "effects": {
+      "general": [
+        "Élan d'exploration",
+        "Besoin de liberté et de cohérence"
+      ],
+      "emotional": [
+        "Enthousiasme communicatif",
+        "Impatience face aux contraintes"
+      ],
+      "spiritual": [
+        "Confiance dans le chemin"
+      ]
+    },
+    "advice": {
+      "do": [
+        "Planifier un apprentissage ou voyage",
+        "Prendre de la hauteur"
+      ],
+      "avoid": [
+        "Promesses excessives",
+        "Négliger les détails pratiques"
+      ]
+    },
+    "practicalGuidance": {
+      "pro": [
+        "Définir une stratégie d'expansion",
+        "Partager une vision inspirante"
+      ],
+      "relationship": [
+        "Rester sincère et bienveillant",
+        "Respecter l'espace de chacun"
+      ],
+      "wellbeing": [
+        "Grand air et mouvement",
+        "Lecture ou inspiration"
+      ]
+    },
+    "metadata": {
+      "exactTimeUtc": "2028-12-16T02:06:48Z",
+      "referenceTimezone": "UTC",
+      "degree": "24deg Sagittaire",
+      "source": "astronomy-engine (VSOP87/ELP2000)",
+      "confidence": "high"
+    },
+    "audience": {
+      "sun": [
+        "Sagittaire"
+      ],
+      "moon": [
+        "Sagittaire"
+      ],
+      "rising": [
+        "Sagittaire"
+      ]
+    },
+    "rituals": [
+      "Écrire 3 intentions liées à vision",
+      "Prendre 10 minutes de calme"
+    ]
   }
 ]

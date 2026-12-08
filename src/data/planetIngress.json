@@ -1,15 +1,15 @@
 [
-    {
-      "planet": "Neptune",
-      "sign": "Bélier",
-      "start": "2026-01-26",
-      "end": "2039-03-23",
-      "duration": {
-        "years": 13,
-        "months": 158
-      },
-      "title": "Neptune entre en Bélier",
-      "subtitle": "Naissance d’une vision audacieuse",
+  {
+    "planet": "Neptune",
+    "sign": "Bélier",
+    "start": "2026-01-26",
+    "end": "2039-03-23",
+    "duration": {
+      "years": 13,
+      "months": 158
+    },
+    "title": "Neptune entre en Bélier",
+    "subtitle": "Naissance d’une vision audacieuse",
     "keywords": [
       "intuition",
       "idéalisme",
@@ -21,29 +21,29 @@
       "emotional": 4,
       "mental": 3
     },
-      "effects": {
-        "general": [
-          "Nouvelle impulsion collective",
-          "Idéaux mis en action"
-        ],
-        "emotional": [
-          "Éveil du courage émotionnel"
-        ],
-        "spiritual": [
-          "Foi active",
-          "Vision incarnée"
-        ]
-      },
-      "advice": {
-        "do": [
-          "Suivre son intuition",
-          "Oser initier"
-        ],
-        "avoid": [
-          "Agir sans vision claire",
-          "Fuite dans l’illusion"
-        ]
-      },
+    "effects": {
+      "general": [
+        "Nouvelle impulsion collective",
+        "Idéaux mis en action"
+      ],
+      "emotional": [
+        "Éveil du courage émotionnel"
+      ],
+      "spiritual": [
+        "Foi active",
+        "Vision incarnée"
+      ]
+    },
+    "advice": {
+      "do": [
+        "Suivre son intuition",
+        "Oser initier"
+      ],
+      "avoid": [
+        "Agir sans vision claire",
+        "Fuite dans l’illusion"
+      ]
+    },
     "practicalGuidance": {
       "pro": [
         "Aligner les projets long terme avec une vision claire",
@@ -85,25 +85,25 @@
         "Capricorne"
       ]
     },
-      "rituals": [
-        "Rituel de vision",
-        "Méditation créative"
-      ],
-      "affirmations": [
-        "J’ose incarner ma vision intérieure"
-      ]
+    "rituals": [
+      "Rituel de vision",
+      "Méditation créative"
+    ],
+    "affirmations": [
+      "J’ose incarner ma vision intérieure"
+    ]
+  },
+  {
+    "planet": "Saturne",
+    "sign": "Bélier",
+    "start": "2026-02-13",
+    "end": "2028-04-12",
+    "duration": {
+      "years": 2,
+      "months": 26
     },
-    {
-      "planet": "Saturne",
-      "sign": "Bélier",
-      "start": "2026-02-13",
-      "end": "2028-04-12",
-      "duration": {
-        "years": 2,
-        "months": 26
-      },
-      "title": "Saturne entre en Bélier",
-      "subtitle": "Responsabilité et affirmation de soi",
+    "title": "Saturne entre en Bélier",
+    "subtitle": "Responsabilité et affirmation de soi",
     "keywords": [
       "discipline",
       "leadership",
@@ -115,28 +115,28 @@
       "emotional": 3,
       "mental": 5
     },
-      "effects": {
-        "general": [
-          "Construction de l’autonomie",
-          "Responsabilité personnelle accrue"
-        ],
-        "emotional": [
-          "Canalisation des impulsions"
-        ],
-        "spiritual": [
-          "Alignement entre volonté et devoir"
-        ]
-      },
-      "advice": {
-        "do": [
-          "Construire sur le long terme",
-          "Assumer ses choix"
-        ],
-        "avoid": [
-          "Impulsivité",
-          "Rigidité excessive"
-        ]
-      },
+    "effects": {
+      "general": [
+        "Construction de l’autonomie",
+        "Responsabilité personnelle accrue"
+      ],
+      "emotional": [
+        "Canalisation des impulsions"
+      ],
+      "spiritual": [
+        "Alignement entre volonté et devoir"
+      ]
+    },
+    "advice": {
+      "do": [
+        "Construire sur le long terme",
+        "Assumer ses choix"
+      ],
+      "avoid": [
+        "Impulsivité",
+        "Rigidité excessive"
+      ]
+    },
     "practicalGuidance": {
       "pro": [
         "Structurer les responsabilités avant d'accélérer",
@@ -178,25 +178,25 @@
         "Capricorne"
       ]
     },
-      "rituals": [
-        "Rituel d’engagement",
-        "Planification consciente"
-      ],
-      "affirmations": [
-        "Je construis ma force intérieure avec patience"
-      ]
+    "rituals": [
+      "Rituel d’engagement",
+      "Planification consciente"
+    ],
+    "affirmations": [
+      "Je construis ma force intérieure avec patience"
+    ]
+  },
+  {
+    "planet": "Jupiter",
+    "sign": "Lion",
+    "start": "2026-04-15",
+    "end": "2027-06-30",
+    "duration": {
+      "years": 1,
+      "months": 14
     },
-    {
-      "planet": "Jupiter",
-      "sign": "Lion",
-      "start": "2026-04-15",
-      "end": "2027-06-30",
-      "duration": {
-        "years": 1,
-        "months": 14
-      },
-      "title": "Jupiter entre en Lion",
-      "subtitle": "Expansion créative et rayonnement",
+    "title": "Jupiter entre en Lion",
+    "subtitle": "Expansion créative et rayonnement",
     "keywords": [
       "expansion",
       "confiance",
@@ -208,30 +208,30 @@
       "emotional": 4,
       "mental": 4
     },
-      "effects": {
-        "general": [
-          "Croissance par l’expression personnelle",
-          "Rayonnement naturel"
-        ],
-        "emotional": [
-          "Cœur ouvert",
-          "Joie expressive"
-        ],
-        "spiritual": [
-          "Foi en soi",
-          "Vision amplifiée"
-        ]
-      },
-      "advice": {
-        "do": [
-          "Partager sa lumière",
-          "Créer sans retenue"
-        ],
-        "avoid": [
-          "Excès",
-          "Égo surdimensionné"
-        ]
-      },
+    "effects": {
+      "general": [
+        "Croissance par l’expression personnelle",
+        "Rayonnement naturel"
+      ],
+      "emotional": [
+        "Cœur ouvert",
+        "Joie expressive"
+      ],
+      "spiritual": [
+        "Foi en soi",
+        "Vision amplifiée"
+      ]
+    },
+    "advice": {
+      "do": [
+        "Partager sa lumière",
+        "Créer sans retenue"
+      ],
+      "avoid": [
+        "Excès",
+        "Égo surdimensionné"
+      ]
+    },
     "practicalGuidance": {
       "pro": [
         "Mettre en avant un projet créatif avec plan d'exécution",
@@ -273,25 +273,25 @@
         "Scorpion"
       ]
     },
-      "rituals": [
-        "Rituel d’abondance",
-        "Visualisation créative"
-      ],
-      "affirmations": [
-        "Je rayonne pleinement et généreusement"
-      ]
+    "rituals": [
+      "Rituel d’abondance",
+      "Visualisation créative"
+    ],
+    "affirmations": [
+      "Je rayonne pleinement et généreusement"
+    ]
+  },
+  {
+    "planet": "Jupiter",
+    "sign": "Vierge",
+    "start": "2027-06-30",
+    "end": "2028-07-26",
+    "duration": {
+      "years": 1,
+      "months": 13
     },
-    {
-      "planet": "Jupiter",
-      "sign": "Vierge",
-      "start": "2027-06-30",
-      "end": "2028-07-26",
-      "duration": {
-        "years": 1,
-        "months": 13
-      },
-      "title": "Jupiter entre en Vierge",
-      "subtitle": "Croissance par le service",
+    "title": "Jupiter entre en Vierge",
+    "subtitle": "Croissance par le service",
     "keywords": [
       "organisation",
       "santé",
@@ -303,27 +303,27 @@
       "emotional": 3,
       "mental": 5
     },
-      "effects": {
-        "general": [
-          "Expansion dans le quotidien",
-          "Recherche d’efficacité"
-        ],
-        "emotional": [
-          "Satisfaction par l’utilité"
-        ],
-        "spiritual": [
-          "Alignement par la simplicité"
-        ]
-      },
-      "advice": {
-        "do": [
-          "Améliorer ses routines",
-          "Prendre soin du corps"
-        ],
-        "avoid": [
-          "Perfectionnisme excessif"
-        ]
-      },
+    "effects": {
+      "general": [
+        "Expansion dans le quotidien",
+        "Recherche d’efficacité"
+      ],
+      "emotional": [
+        "Satisfaction par l’utilité"
+      ],
+      "spiritual": [
+        "Alignement par la simplicité"
+      ]
+    },
+    "advice": {
+      "do": [
+        "Améliorer ses routines",
+        "Prendre soin du corps"
+      ],
+      "avoid": [
+        "Perfectionnisme excessif"
+      ]
+    },
     "practicalGuidance": {
       "pro": [
         "Optimiser les méthodes de travail avec des indicateurs simples",
@@ -365,25 +365,25 @@
         "Sagittaire"
       ]
     },
-      "rituals": [
-        "Rituel d’ancrage",
-        "Planification quotidienne"
-      ],
-      "affirmations": [
-        "Je progresse chaque jour avec conscience"
-      ]
+    "rituals": [
+      "Rituel d’ancrage",
+      "Planification quotidienne"
+    ],
+    "affirmations": [
+      "Je progresse chaque jour avec conscience"
+    ]
+  },
+  {
+    "planet": "Mars",
+    "sign": "Scorpion",
+    "start": "2026-08-22",
+    "end": "2026-10-07",
+    "duration": {
+      "weeks": 6,
+      "days": 46
     },
-    {
-      "planet": "Mars",
-      "sign": "Scorpion",
-      "start": "2026-08-22",
-      "end": "2026-10-07",
-      "duration": {
-        "weeks": 6,
-        "days": 46
-      },
-      "title": "Mars entre en Scorpion",
-      "subtitle": "Action intense et transformation",
+    "title": "Mars entre en Scorpion",
+    "subtitle": "Action intense et transformation",
     "keywords": [
       "action",
       "intensité",
@@ -395,28 +395,28 @@
       "emotional": 4,
       "mental": 4
     },
-      "effects": {
-        "general": [
-          "Volonté concentrée",
-          "Action stratégique"
-        ],
-        "emotional": [
-          "Passion profonde"
-        ],
-        "spiritual": [
-          "Puissance intérieure"
-        ]
-      },
-      "advice": {
-        "do": [
-          "Canaliser son énergie",
-          "Agir avec intention"
-        ],
-        "avoid": [
-          "Conflits inutiles",
-          "Destruction impulsive"
-        ]
-      },
+    "effects": {
+      "general": [
+        "Volonté concentrée",
+        "Action stratégique"
+      ],
+      "emotional": [
+        "Passion profonde"
+      ],
+      "spiritual": [
+        "Puissance intérieure"
+      ]
+    },
+    "advice": {
+      "do": [
+        "Canaliser son énergie",
+        "Agir avec intention"
+      ],
+      "avoid": [
+        "Conflits inutiles",
+        "Destruction impulsive"
+      ]
+    },
     "practicalGuidance": {
       "pro": [
         "Concentrer l'énergie sur un objectif stratégique unique",
@@ -458,13 +458,13 @@
         "Verseau"
       ]
     },
-      "rituals": [
-        "Rituel de courage",
-        "Méditation de centrage"
-      ],
-      "affirmations": [
-        "J’agis avec puissance et maîtrise"
-      ]
+    "rituals": [
+      "Rituel de courage",
+      "Méditation de centrage"
+    ],
+    "affirmations": [
+      "J’agis avec puissance et maîtrise"
+    ]
   },
   {
     "planet": "Uranus",
@@ -5370,6 +5370,3163 @@
     ],
     "affirmations": [
       "Je vis des liens libres et évolutifs"
+    ]
+  },
+  {
+    "planet": "Mercure",
+    "sign": "Verseau",
+    "start": "2028-01-06",
+    "end": "2028-02-05",
+    "duration": {
+      "years": 0,
+      "months": 1
+    },
+    "title": "Mercure entre en Verseau",
+    "subtitle": "Nouvelle dynamique Mercure en Verseau",
+    "keywords": [
+      "mercure",
+      "verseau",
+      "transit",
+      "évolution"
+    ],
+    "energy": {
+      "intensity": 3,
+      "emotional": 2,
+      "mental": 5
+    },
+    "effects": {
+      "general": [
+        "Influence de Mercure colorée par l'énergie Verseau"
+      ],
+      "emotional": [
+        "Adaptation progressive à cette nouvelle tonalité"
+      ],
+      "spiritual": [
+        "Intégration des qualités du signe"
+      ]
+    },
+    "advice": {
+      "do": [
+        "Observer comment Mercure active le domaine Verseau"
+      ],
+      "avoid": [
+        "Résister aux ajustements nécessaires"
+      ]
+    },
+    "practicalGuidance": {
+      "pro": [
+        "Aligner ses projets avec l'énergie Verseau"
+      ],
+      "relationship": [
+        "Communiquer avec clarté pendant la transition"
+      ],
+      "wellbeing": [
+        "Prendre le temps d'intégrer le changement de rythme"
+      ]
+    },
+    "metadata": {
+      "exactTimeUtc": "2028-01-06T05:58:35Z",
+      "referenceTimezone": "UTC",
+      "degree": "0deg Verseau",
+      "source": "astronomy-engine (VSOP87)",
+      "confidence": "high"
+    },
+    "audience": {
+      "sun": [
+        "Verseau"
+      ],
+      "moon": [
+        "Verseau"
+      ],
+      "rising": [
+        "Verseau"
+      ]
+    },
+    "rituals": [
+      "Noter ses intentions pour Mercure en Verseau"
+    ],
+    "affirmations": [
+      "J'accueille l'énergie de Mercure en Verseau avec confiance"
+    ]
+  },
+  {
+    "planet": "Mercure",
+    "sign": "Poissons",
+    "start": "2028-03-13",
+    "end": "2028-04-12",
+    "duration": {
+      "years": 0,
+      "months": 1
+    },
+    "title": "Mercure entre en Poissons",
+    "subtitle": "Nouvelle dynamique Mercure en Poissons",
+    "keywords": [
+      "mercure",
+      "poissons",
+      "transit",
+      "évolution"
+    ],
+    "energy": {
+      "intensity": 3,
+      "emotional": 2,
+      "mental": 5
+    },
+    "effects": {
+      "general": [
+        "Influence de Mercure colorée par l'énergie Poissons"
+      ],
+      "emotional": [
+        "Adaptation progressive à cette nouvelle tonalité"
+      ],
+      "spiritual": [
+        "Intégration des qualités du signe"
+      ]
+    },
+    "advice": {
+      "do": [
+        "Observer comment Mercure active le domaine Poissons"
+      ],
+      "avoid": [
+        "Résister aux ajustements nécessaires"
+      ]
+    },
+    "practicalGuidance": {
+      "pro": [
+        "Aligner ses projets avec l'énergie Poissons"
+      ],
+      "relationship": [
+        "Communiquer avec clarté pendant la transition"
+      ],
+      "wellbeing": [
+        "Prendre le temps d'intégrer le changement de rythme"
+      ]
+    },
+    "metadata": {
+      "exactTimeUtc": "2028-03-13T07:07:30Z",
+      "referenceTimezone": "UTC",
+      "degree": "0deg Poissons",
+      "source": "astronomy-engine (VSOP87)",
+      "confidence": "high"
+    },
+    "audience": {
+      "sun": [
+        "Poissons"
+      ],
+      "moon": [
+        "Poissons"
+      ],
+      "rising": [
+        "Poissons"
+      ]
+    },
+    "rituals": [
+      "Noter ses intentions pour Mercure en Poissons"
+    ],
+    "affirmations": [
+      "J'accueille l'énergie de Mercure en Poissons avec confiance"
+    ]
+  },
+  {
+    "planet": "Mercure",
+    "sign": "Bélier",
+    "start": "2028-03-31",
+    "end": "2028-04-30",
+    "duration": {
+      "years": 0,
+      "months": 1
+    },
+    "title": "Mercure entre en Bélier",
+    "subtitle": "Nouvelle dynamique Mercure en Bélier",
+    "keywords": [
+      "mercure",
+      "bélier",
+      "transit",
+      "évolution"
+    ],
+    "energy": {
+      "intensity": 3,
+      "emotional": 2,
+      "mental": 5
+    },
+    "effects": {
+      "general": [
+        "Influence de Mercure colorée par l'énergie Bélier"
+      ],
+      "emotional": [
+        "Adaptation progressive à cette nouvelle tonalité"
+      ],
+      "spiritual": [
+        "Intégration des qualités du signe"
+      ]
+    },
+    "advice": {
+      "do": [
+        "Observer comment Mercure active le domaine Bélier"
+      ],
+      "avoid": [
+        "Résister aux ajustements nécessaires"
+      ]
+    },
+    "practicalGuidance": {
+      "pro": [
+        "Aligner ses projets avec l'énergie Bélier"
+      ],
+      "relationship": [
+        "Communiquer avec clarté pendant la transition"
+      ],
+      "wellbeing": [
+        "Prendre le temps d'intégrer le changement de rythme"
+      ]
+    },
+    "metadata": {
+      "exactTimeUtc": "2028-03-31T12:28:49Z",
+      "referenceTimezone": "UTC",
+      "degree": "0deg Bélier",
+      "source": "astronomy-engine (VSOP87)",
+      "confidence": "high"
+    },
+    "audience": {
+      "sun": [
+        "Bélier"
+      ],
+      "moon": [
+        "Bélier"
+      ],
+      "rising": [
+        "Bélier"
+      ]
+    },
+    "rituals": [
+      "Noter ses intentions pour Mercure en Bélier"
+    ],
+    "affirmations": [
+      "J'accueille l'énergie de Mercure en Bélier avec confiance"
+    ]
+  },
+  {
+    "planet": "Mercure",
+    "sign": "Taureau",
+    "start": "2028-04-15",
+    "end": "2028-05-15",
+    "duration": {
+      "years": 0,
+      "months": 1
+    },
+    "title": "Mercure entre en Taureau",
+    "subtitle": "Nouvelle dynamique Mercure en Taureau",
+    "keywords": [
+      "mercure",
+      "taureau",
+      "transit",
+      "évolution"
+    ],
+    "energy": {
+      "intensity": 3,
+      "emotional": 2,
+      "mental": 5
+    },
+    "effects": {
+      "general": [
+        "Influence de Mercure colorée par l'énergie Taureau"
+      ],
+      "emotional": [
+        "Adaptation progressive à cette nouvelle tonalité"
+      ],
+      "spiritual": [
+        "Intégration des qualités du signe"
+      ]
+    },
+    "advice": {
+      "do": [
+        "Observer comment Mercure active le domaine Taureau"
+      ],
+      "avoid": [
+        "Résister aux ajustements nécessaires"
+      ]
+    },
+    "practicalGuidance": {
+      "pro": [
+        "Aligner ses projets avec l'énergie Taureau"
+      ],
+      "relationship": [
+        "Communiquer avec clarté pendant la transition"
+      ],
+      "wellbeing": [
+        "Prendre le temps d'intégrer le changement de rythme"
+      ]
+    },
+    "metadata": {
+      "exactTimeUtc": "2028-04-15T11:49:27Z",
+      "referenceTimezone": "UTC",
+      "degree": "0deg Taureau",
+      "source": "astronomy-engine (VSOP87)",
+      "confidence": "high"
+    },
+    "audience": {
+      "sun": [
+        "Taureau"
+      ],
+      "moon": [
+        "Taureau"
+      ],
+      "rising": [
+        "Taureau"
+      ]
+    },
+    "rituals": [
+      "Noter ses intentions pour Mercure en Taureau"
+    ],
+    "affirmations": [
+      "J'accueille l'énergie de Mercure en Taureau avec confiance"
+    ]
+  },
+  {
+    "planet": "Mercure",
+    "sign": "Gémeaux",
+    "start": "2028-05-01",
+    "end": "2028-05-31",
+    "duration": {
+      "years": 0,
+      "months": 1
+    },
+    "title": "Mercure entre en Gémeaux",
+    "subtitle": "Nouvelle dynamique Mercure en Gémeaux",
+    "keywords": [
+      "mercure",
+      "gémeaux",
+      "transit",
+      "évolution"
+    ],
+    "energy": {
+      "intensity": 3,
+      "emotional": 2,
+      "mental": 5
+    },
+    "effects": {
+      "general": [
+        "Influence de Mercure colorée par l'énergie Gémeaux"
+      ],
+      "emotional": [
+        "Adaptation progressive à cette nouvelle tonalité"
+      ],
+      "spiritual": [
+        "Intégration des qualités du signe"
+      ]
+    },
+    "advice": {
+      "do": [
+        "Observer comment Mercure active le domaine Gémeaux"
+      ],
+      "avoid": [
+        "Résister aux ajustements nécessaires"
+      ]
+    },
+    "practicalGuidance": {
+      "pro": [
+        "Aligner ses projets avec l'énergie Gémeaux"
+      ],
+      "relationship": [
+        "Communiquer avec clarté pendant la transition"
+      ],
+      "wellbeing": [
+        "Prendre le temps d'intégrer le changement de rythme"
+      ]
+    },
+    "metadata": {
+      "exactTimeUtc": "2028-05-01T01:42:39Z",
+      "referenceTimezone": "UTC",
+      "degree": "0deg Gémeaux",
+      "source": "astronomy-engine (VSOP87)",
+      "confidence": "high"
+    },
+    "audience": {
+      "sun": [
+        "Gémeaux"
+      ],
+      "moon": [
+        "Gémeaux"
+      ],
+      "rising": [
+        "Gémeaux"
+      ]
+    },
+    "rituals": [
+      "Noter ses intentions pour Mercure en Gémeaux"
+    ],
+    "affirmations": [
+      "J'accueille l'énergie de Mercure en Gémeaux avec confiance"
+    ]
+  },
+  {
+    "planet": "Mercure",
+    "sign": "Cancer",
+    "start": "2028-07-09",
+    "end": "2028-08-08",
+    "duration": {
+      "years": 0,
+      "months": 1
+    },
+    "title": "Mercure entre en Cancer",
+    "subtitle": "Nouvelle dynamique Mercure en Cancer",
+    "keywords": [
+      "mercure",
+      "cancer",
+      "transit",
+      "évolution"
+    ],
+    "energy": {
+      "intensity": 3,
+      "emotional": 2,
+      "mental": 5
+    },
+    "effects": {
+      "general": [
+        "Influence de Mercure colorée par l'énergie Cancer"
+      ],
+      "emotional": [
+        "Adaptation progressive à cette nouvelle tonalité"
+      ],
+      "spiritual": [
+        "Intégration des qualités du signe"
+      ]
+    },
+    "advice": {
+      "do": [
+        "Observer comment Mercure active le domaine Cancer"
+      ],
+      "avoid": [
+        "Résister aux ajustements nécessaires"
+      ]
+    },
+    "practicalGuidance": {
+      "pro": [
+        "Aligner ses projets avec l'énergie Cancer"
+      ],
+      "relationship": [
+        "Communiquer avec clarté pendant la transition"
+      ],
+      "wellbeing": [
+        "Prendre le temps d'intégrer le changement de rythme"
+      ]
+    },
+    "metadata": {
+      "exactTimeUtc": "2028-07-09T01:37:01Z",
+      "referenceTimezone": "UTC",
+      "degree": "0deg Cancer",
+      "source": "astronomy-engine (VSOP87)",
+      "confidence": "high"
+    },
+    "audience": {
+      "sun": [
+        "Cancer"
+      ],
+      "moon": [
+        "Cancer"
+      ],
+      "rising": [
+        "Cancer"
+      ]
+    },
+    "rituals": [
+      "Noter ses intentions pour Mercure en Cancer"
+    ],
+    "affirmations": [
+      "J'accueille l'énergie de Mercure en Cancer avec confiance"
+    ]
+  },
+  {
+    "planet": "Mercure",
+    "sign": "Lion",
+    "start": "2028-07-24",
+    "end": "2028-08-23",
+    "duration": {
+      "years": 0,
+      "months": 1
+    },
+    "title": "Mercure entre en Lion",
+    "subtitle": "Nouvelle dynamique Mercure en Lion",
+    "keywords": [
+      "mercure",
+      "lion",
+      "transit",
+      "évolution"
+    ],
+    "energy": {
+      "intensity": 3,
+      "emotional": 2,
+      "mental": 5
+    },
+    "effects": {
+      "general": [
+        "Influence de Mercure colorée par l'énergie Lion"
+      ],
+      "emotional": [
+        "Adaptation progressive à cette nouvelle tonalité"
+      ],
+      "spiritual": [
+        "Intégration des qualités du signe"
+      ]
+    },
+    "advice": {
+      "do": [
+        "Observer comment Mercure active le domaine Lion"
+      ],
+      "avoid": [
+        "Résister aux ajustements nécessaires"
+      ]
+    },
+    "practicalGuidance": {
+      "pro": [
+        "Aligner ses projets avec l'énergie Lion"
+      ],
+      "relationship": [
+        "Communiquer avec clarté pendant la transition"
+      ],
+      "wellbeing": [
+        "Prendre le temps d'intégrer le changement de rythme"
+      ]
+    },
+    "metadata": {
+      "exactTimeUtc": "2028-07-24T01:50:23Z",
+      "referenceTimezone": "UTC",
+      "degree": "0deg Lion",
+      "source": "astronomy-engine (VSOP87)",
+      "confidence": "high"
+    },
+    "audience": {
+      "sun": [
+        "Lion"
+      ],
+      "moon": [
+        "Lion"
+      ],
+      "rising": [
+        "Lion"
+      ]
+    },
+    "rituals": [
+      "Noter ses intentions pour Mercure en Lion"
+    ],
+    "affirmations": [
+      "J'accueille l'énergie de Mercure en Lion avec confiance"
+    ]
+  },
+  {
+    "planet": "Mercure",
+    "sign": "Vierge",
+    "start": "2028-08-08",
+    "end": "2028-09-07",
+    "duration": {
+      "years": 0,
+      "months": 1
+    },
+    "title": "Mercure entre en Vierge",
+    "subtitle": "Nouvelle dynamique Mercure en Vierge",
+    "keywords": [
+      "mercure",
+      "vierge",
+      "transit",
+      "évolution"
+    ],
+    "energy": {
+      "intensity": 3,
+      "emotional": 2,
+      "mental": 5
+    },
+    "effects": {
+      "general": [
+        "Influence de Mercure colorée par l'énergie Vierge"
+      ],
+      "emotional": [
+        "Adaptation progressive à cette nouvelle tonalité"
+      ],
+      "spiritual": [
+        "Intégration des qualités du signe"
+      ]
+    },
+    "advice": {
+      "do": [
+        "Observer comment Mercure active le domaine Vierge"
+      ],
+      "avoid": [
+        "Résister aux ajustements nécessaires"
+      ]
+    },
+    "practicalGuidance": {
+      "pro": [
+        "Aligner ses projets avec l'énergie Vierge"
+      ],
+      "relationship": [
+        "Communiquer avec clarté pendant la transition"
+      ],
+      "wellbeing": [
+        "Prendre le temps d'intégrer le changement de rythme"
+      ]
+    },
+    "metadata": {
+      "exactTimeUtc": "2028-08-08T05:09:22Z",
+      "referenceTimezone": "UTC",
+      "degree": "0deg Vierge",
+      "source": "astronomy-engine (VSOP87)",
+      "confidence": "high"
+    },
+    "audience": {
+      "sun": [
+        "Vierge"
+      ],
+      "moon": [
+        "Vierge"
+      ],
+      "rising": [
+        "Vierge"
+      ]
+    },
+    "rituals": [
+      "Noter ses intentions pour Mercure en Vierge"
+    ],
+    "affirmations": [
+      "J'accueille l'énergie de Mercure en Vierge avec confiance"
+    ]
+  },
+  {
+    "planet": "Mercure",
+    "sign": "Balance",
+    "start": "2028-08-27",
+    "end": "2028-09-26",
+    "duration": {
+      "years": 0,
+      "months": 1
+    },
+    "title": "Mercure entre en Balance",
+    "subtitle": "Nouvelle dynamique Mercure en Balance",
+    "keywords": [
+      "mercure",
+      "balance",
+      "transit",
+      "évolution"
+    ],
+    "energy": {
+      "intensity": 3,
+      "emotional": 2,
+      "mental": 5
+    },
+    "effects": {
+      "general": [
+        "Influence de Mercure colorée par l'énergie Balance"
+      ],
+      "emotional": [
+        "Adaptation progressive à cette nouvelle tonalité"
+      ],
+      "spiritual": [
+        "Intégration des qualités du signe"
+      ]
+    },
+    "advice": {
+      "do": [
+        "Observer comment Mercure active le domaine Balance"
+      ],
+      "avoid": [
+        "Résister aux ajustements nécessaires"
+      ]
+    },
+    "practicalGuidance": {
+      "pro": [
+        "Aligner ses projets avec l'énergie Balance"
+      ],
+      "relationship": [
+        "Communiquer avec clarté pendant la transition"
+      ],
+      "wellbeing": [
+        "Prendre le temps d'intégrer le changement de rythme"
+      ]
+    },
+    "metadata": {
+      "exactTimeUtc": "2028-08-27T13:08:12Z",
+      "referenceTimezone": "UTC",
+      "degree": "0deg Balance",
+      "source": "astronomy-engine (VSOP87)",
+      "confidence": "high"
+    },
+    "audience": {
+      "sun": [
+        "Balance"
+      ],
+      "moon": [
+        "Balance"
+      ],
+      "rising": [
+        "Balance"
+      ]
+    },
+    "rituals": [
+      "Noter ses intentions pour Mercure en Balance"
+    ],
+    "affirmations": [
+      "J'accueille l'énergie de Mercure en Balance avec confiance"
+    ]
+  },
+  {
+    "planet": "Mercure",
+    "sign": "Scorpion",
+    "start": "2028-11-02",
+    "end": "2028-12-02",
+    "duration": {
+      "years": 0,
+      "months": 1
+    },
+    "title": "Mercure entre en Scorpion",
+    "subtitle": "Nouvelle dynamique Mercure en Scorpion",
+    "keywords": [
+      "mercure",
+      "scorpion",
+      "transit",
+      "évolution"
+    ],
+    "energy": {
+      "intensity": 3,
+      "emotional": 2,
+      "mental": 5
+    },
+    "effects": {
+      "general": [
+        "Influence de Mercure colorée par l'énergie Scorpion"
+      ],
+      "emotional": [
+        "Adaptation progressive à cette nouvelle tonalité"
+      ],
+      "spiritual": [
+        "Intégration des qualités du signe"
+      ]
+    },
+    "advice": {
+      "do": [
+        "Observer comment Mercure active le domaine Scorpion"
+      ],
+      "avoid": [
+        "Résister aux ajustements nécessaires"
+      ]
+    },
+    "practicalGuidance": {
+      "pro": [
+        "Aligner ses projets avec l'énergie Scorpion"
+      ],
+      "relationship": [
+        "Communiquer avec clarté pendant la transition"
+      ],
+      "wellbeing": [
+        "Prendre le temps d'intégrer le changement de rythme"
+      ]
+    },
+    "metadata": {
+      "exactTimeUtc": "2028-11-02T15:03:30Z",
+      "referenceTimezone": "UTC",
+      "degree": "0deg Scorpion",
+      "source": "astronomy-engine (VSOP87)",
+      "confidence": "high"
+    },
+    "audience": {
+      "sun": [
+        "Scorpion"
+      ],
+      "moon": [
+        "Scorpion"
+      ],
+      "rising": [
+        "Scorpion"
+      ]
+    },
+    "rituals": [
+      "Noter ses intentions pour Mercure en Scorpion"
+    ],
+    "affirmations": [
+      "J'accueille l'énergie de Mercure en Scorpion avec confiance"
+    ]
+  },
+  {
+    "planet": "Mercure",
+    "sign": "Sagittaire",
+    "start": "2028-11-21",
+    "end": "2028-12-21",
+    "duration": {
+      "years": 0,
+      "months": 1
+    },
+    "title": "Mercure entre en Sagittaire",
+    "subtitle": "Nouvelle dynamique Mercure en Sagittaire",
+    "keywords": [
+      "mercure",
+      "sagittaire",
+      "transit",
+      "évolution"
+    ],
+    "energy": {
+      "intensity": 3,
+      "emotional": 2,
+      "mental": 5
+    },
+    "effects": {
+      "general": [
+        "Influence de Mercure colorée par l'énergie Sagittaire"
+      ],
+      "emotional": [
+        "Adaptation progressive à cette nouvelle tonalité"
+      ],
+      "spiritual": [
+        "Intégration des qualités du signe"
+      ]
+    },
+    "advice": {
+      "do": [
+        "Observer comment Mercure active le domaine Sagittaire"
+      ],
+      "avoid": [
+        "Résister aux ajustements nécessaires"
+      ]
+    },
+    "practicalGuidance": {
+      "pro": [
+        "Aligner ses projets avec l'énergie Sagittaire"
+      ],
+      "relationship": [
+        "Communiquer avec clarté pendant la transition"
+      ],
+      "wellbeing": [
+        "Prendre le temps d'intégrer le changement de rythme"
+      ]
+    },
+    "metadata": {
+      "exactTimeUtc": "2028-11-21T03:59:45Z",
+      "referenceTimezone": "UTC",
+      "degree": "0deg Sagittaire",
+      "source": "astronomy-engine (VSOP87)",
+      "confidence": "high"
+    },
+    "audience": {
+      "sun": [
+        "Sagittaire"
+      ],
+      "moon": [
+        "Sagittaire"
+      ],
+      "rising": [
+        "Sagittaire"
+      ]
+    },
+    "rituals": [
+      "Noter ses intentions pour Mercure en Sagittaire"
+    ],
+    "affirmations": [
+      "J'accueille l'énergie de Mercure en Sagittaire avec confiance"
+    ]
+  },
+  {
+    "planet": "Mercure",
+    "sign": "Capricorne",
+    "start": "2028-12-10",
+    "end": "2029-01-09",
+    "duration": {
+      "years": 0,
+      "months": 1
+    },
+    "title": "Mercure entre en Capricorne",
+    "subtitle": "Nouvelle dynamique Mercure en Capricorne",
+    "keywords": [
+      "mercure",
+      "capricorne",
+      "transit",
+      "évolution"
+    ],
+    "energy": {
+      "intensity": 3,
+      "emotional": 2,
+      "mental": 5
+    },
+    "effects": {
+      "general": [
+        "Influence de Mercure colorée par l'énergie Capricorne"
+      ],
+      "emotional": [
+        "Adaptation progressive à cette nouvelle tonalité"
+      ],
+      "spiritual": [
+        "Intégration des qualités du signe"
+      ]
+    },
+    "advice": {
+      "do": [
+        "Observer comment Mercure active le domaine Capricorne"
+      ],
+      "avoid": [
+        "Résister aux ajustements nécessaires"
+      ]
+    },
+    "practicalGuidance": {
+      "pro": [
+        "Aligner ses projets avec l'énergie Capricorne"
+      ],
+      "relationship": [
+        "Communiquer avec clarté pendant la transition"
+      ],
+      "wellbeing": [
+        "Prendre le temps d'intégrer le changement de rythme"
+      ]
+    },
+    "metadata": {
+      "exactTimeUtc": "2028-12-10T09:11:57Z",
+      "referenceTimezone": "UTC",
+      "degree": "0deg Capricorne",
+      "source": "astronomy-engine (VSOP87)",
+      "confidence": "high"
+    },
+    "audience": {
+      "sun": [
+        "Capricorne"
+      ],
+      "moon": [
+        "Capricorne"
+      ],
+      "rising": [
+        "Capricorne"
+      ]
+    },
+    "rituals": [
+      "Noter ses intentions pour Mercure en Capricorne"
+    ],
+    "affirmations": [
+      "J'accueille l'énergie de Mercure en Capricorne avec confiance"
+    ]
+  },
+  {
+    "planet": "Mercure",
+    "sign": "Verseau",
+    "start": "2028-12-31",
+    "end": "2029-01-30",
+    "duration": {
+      "years": 0,
+      "months": 1
+    },
+    "title": "Mercure entre en Verseau",
+    "subtitle": "Nouvelle dynamique Mercure en Verseau",
+    "keywords": [
+      "mercure",
+      "verseau",
+      "transit",
+      "évolution"
+    ],
+    "energy": {
+      "intensity": 3,
+      "emotional": 2,
+      "mental": 5
+    },
+    "effects": {
+      "general": [
+        "Influence de Mercure colorée par l'énergie Verseau"
+      ],
+      "emotional": [
+        "Adaptation progressive à cette nouvelle tonalité"
+      ],
+      "spiritual": [
+        "Intégration des qualités du signe"
+      ]
+    },
+    "advice": {
+      "do": [
+        "Observer comment Mercure active le domaine Verseau"
+      ],
+      "avoid": [
+        "Résister aux ajustements nécessaires"
+      ]
+    },
+    "practicalGuidance": {
+      "pro": [
+        "Aligner ses projets avec l'énergie Verseau"
+      ],
+      "relationship": [
+        "Communiquer avec clarté pendant la transition"
+      ],
+      "wellbeing": [
+        "Prendre le temps d'intégrer le changement de rythme"
+      ]
+    },
+    "metadata": {
+      "exactTimeUtc": "2028-12-31T14:50:51Z",
+      "referenceTimezone": "UTC",
+      "degree": "0deg Verseau",
+      "source": "astronomy-engine (VSOP87)",
+      "confidence": "high"
+    },
+    "audience": {
+      "sun": [
+        "Verseau"
+      ],
+      "moon": [
+        "Verseau"
+      ],
+      "rising": [
+        "Verseau"
+      ]
+    },
+    "rituals": [
+      "Noter ses intentions pour Mercure en Verseau"
+    ],
+    "affirmations": [
+      "J'accueille l'énergie de Mercure en Verseau avec confiance"
+    ]
+  },
+  {
+    "planet": "Vénus",
+    "sign": "Poissons",
+    "start": "2028-01-13",
+    "end": "2028-02-12",
+    "duration": {
+      "years": 0,
+      "months": 1
+    },
+    "title": "Vénus entre en Poissons",
+    "subtitle": "Nouvelle dynamique Vénus en Poissons",
+    "keywords": [
+      "vénus",
+      "poissons",
+      "transit",
+      "évolution"
+    ],
+    "energy": {
+      "intensity": 3,
+      "emotional": 4,
+      "mental": 3
+    },
+    "effects": {
+      "general": [
+        "Influence de Vénus colorée par l'énergie Poissons"
+      ],
+      "emotional": [
+        "Adaptation progressive à cette nouvelle tonalité"
+      ],
+      "spiritual": [
+        "Intégration des qualités du signe"
+      ]
+    },
+    "advice": {
+      "do": [
+        "Observer comment Vénus active le domaine Poissons"
+      ],
+      "avoid": [
+        "Résister aux ajustements nécessaires"
+      ]
+    },
+    "practicalGuidance": {
+      "pro": [
+        "Aligner ses projets avec l'énergie Poissons"
+      ],
+      "relationship": [
+        "Communiquer avec clarté pendant la transition"
+      ],
+      "wellbeing": [
+        "Prendre le temps d'intégrer le changement de rythme"
+      ]
+    },
+    "metadata": {
+      "exactTimeUtc": "2028-01-13T07:20:09Z",
+      "referenceTimezone": "UTC",
+      "degree": "0deg Poissons",
+      "source": "astronomy-engine (VSOP87)",
+      "confidence": "high"
+    },
+    "audience": {
+      "sun": [
+        "Poissons"
+      ],
+      "moon": [
+        "Poissons"
+      ],
+      "rising": [
+        "Poissons"
+      ]
+    },
+    "rituals": [
+      "Noter ses intentions pour Vénus en Poissons"
+    ],
+    "affirmations": [
+      "J'accueille l'énergie de Vénus en Poissons avec confiance"
+    ]
+  },
+  {
+    "planet": "Vénus",
+    "sign": "Bélier",
+    "start": "2028-02-07",
+    "end": "2028-03-08",
+    "duration": {
+      "years": 0,
+      "months": 1
+    },
+    "title": "Vénus entre en Bélier",
+    "subtitle": "Nouvelle dynamique Vénus en Bélier",
+    "keywords": [
+      "vénus",
+      "bélier",
+      "transit",
+      "évolution"
+    ],
+    "energy": {
+      "intensity": 3,
+      "emotional": 4,
+      "mental": 3
+    },
+    "effects": {
+      "general": [
+        "Influence de Vénus colorée par l'énergie Bélier"
+      ],
+      "emotional": [
+        "Adaptation progressive à cette nouvelle tonalité"
+      ],
+      "spiritual": [
+        "Intégration des qualités du signe"
+      ]
+    },
+    "advice": {
+      "do": [
+        "Observer comment Vénus active le domaine Bélier"
+      ],
+      "avoid": [
+        "Résister aux ajustements nécessaires"
+      ]
+    },
+    "practicalGuidance": {
+      "pro": [
+        "Aligner ses projets avec l'énergie Bélier"
+      ],
+      "relationship": [
+        "Communiquer avec clarté pendant la transition"
+      ],
+      "wellbeing": [
+        "Prendre le temps d'intégrer le changement de rythme"
+      ]
+    },
+    "metadata": {
+      "exactTimeUtc": "2028-02-07T10:01:10Z",
+      "referenceTimezone": "UTC",
+      "degree": "0deg Bélier",
+      "source": "astronomy-engine (VSOP87)",
+      "confidence": "high"
+    },
+    "audience": {
+      "sun": [
+        "Bélier"
+      ],
+      "moon": [
+        "Bélier"
+      ],
+      "rising": [
+        "Bélier"
+      ]
+    },
+    "rituals": [
+      "Noter ses intentions pour Vénus en Bélier"
+    ],
+    "affirmations": [
+      "J'accueille l'énergie de Vénus en Bélier avec confiance"
+    ]
+  },
+  {
+    "planet": "Vénus",
+    "sign": "Taureau",
+    "start": "2028-03-04",
+    "end": "2028-04-03",
+    "duration": {
+      "years": 0,
+      "months": 1
+    },
+    "title": "Vénus entre en Taureau",
+    "subtitle": "Nouvelle dynamique Vénus en Taureau",
+    "keywords": [
+      "vénus",
+      "taureau",
+      "transit",
+      "évolution"
+    ],
+    "energy": {
+      "intensity": 3,
+      "emotional": 4,
+      "mental": 3
+    },
+    "effects": {
+      "general": [
+        "Influence de Vénus colorée par l'énergie Taureau"
+      ],
+      "emotional": [
+        "Adaptation progressive à cette nouvelle tonalité"
+      ],
+      "spiritual": [
+        "Intégration des qualités du signe"
+      ]
+    },
+    "advice": {
+      "do": [
+        "Observer comment Vénus active le domaine Taureau"
+      ],
+      "avoid": [
+        "Résister aux ajustements nécessaires"
+      ]
+    },
+    "practicalGuidance": {
+      "pro": [
+        "Aligner ses projets avec l'énergie Taureau"
+      ],
+      "relationship": [
+        "Communiquer avec clarté pendant la transition"
+      ],
+      "wellbeing": [
+        "Prendre le temps d'intégrer le changement de rythme"
+      ]
+    },
+    "metadata": {
+      "exactTimeUtc": "2028-03-04T20:00:14Z",
+      "referenceTimezone": "UTC",
+      "degree": "0deg Taureau",
+      "source": "astronomy-engine (VSOP87)",
+      "confidence": "high"
+    },
+    "audience": {
+      "sun": [
+        "Taureau"
+      ],
+      "moon": [
+        "Taureau"
+      ],
+      "rising": [
+        "Taureau"
+      ]
+    },
+    "rituals": [
+      "Noter ses intentions pour Vénus en Taureau"
+    ],
+    "affirmations": [
+      "J'accueille l'énergie de Vénus en Taureau avec confiance"
+    ]
+  },
+  {
+    "planet": "Vénus",
+    "sign": "Gémeaux",
+    "start": "2028-04-03",
+    "end": "2028-05-03",
+    "duration": {
+      "years": 0,
+      "months": 1
+    },
+    "title": "Vénus entre en Gémeaux",
+    "subtitle": "Nouvelle dynamique Vénus en Gémeaux",
+    "keywords": [
+      "vénus",
+      "gémeaux",
+      "transit",
+      "évolution"
+    ],
+    "energy": {
+      "intensity": 3,
+      "emotional": 4,
+      "mental": 3
+    },
+    "effects": {
+      "general": [
+        "Influence de Vénus colorée par l'énergie Gémeaux"
+      ],
+      "emotional": [
+        "Adaptation progressive à cette nouvelle tonalité"
+      ],
+      "spiritual": [
+        "Intégration des qualités du signe"
+      ]
+    },
+    "advice": {
+      "do": [
+        "Observer comment Vénus active le domaine Gémeaux"
+      ],
+      "avoid": [
+        "Résister aux ajustements nécessaires"
+      ]
+    },
+    "practicalGuidance": {
+      "pro": [
+        "Aligner ses projets avec l'énergie Gémeaux"
+      ],
+      "relationship": [
+        "Communiquer avec clarté pendant la transition"
+      ],
+      "wellbeing": [
+        "Prendre le temps d'intégrer le changement de rythme"
+      ]
+    },
+    "metadata": {
+      "exactTimeUtc": "2028-04-03T20:28:21Z",
+      "referenceTimezone": "UTC",
+      "degree": "0deg Gémeaux",
+      "source": "astronomy-engine (VSOP87)",
+      "confidence": "high"
+    },
+    "audience": {
+      "sun": [
+        "Gémeaux"
+      ],
+      "moon": [
+        "Gémeaux"
+      ],
+      "rising": [
+        "Gémeaux"
+      ]
+    },
+    "rituals": [
+      "Noter ses intentions pour Vénus en Gémeaux"
+    ],
+    "affirmations": [
+      "J'accueille l'énergie de Vénus en Gémeaux avec confiance"
+    ]
+  },
+  {
+    "planet": "Vénus",
+    "sign": "Cancer",
+    "start": "2028-08-07",
+    "end": "2028-09-06",
+    "duration": {
+      "years": 0,
+      "months": 1
+    },
+    "title": "Vénus entre en Cancer",
+    "subtitle": "Nouvelle dynamique Vénus en Cancer",
+    "keywords": [
+      "vénus",
+      "cancer",
+      "transit",
+      "évolution"
+    ],
+    "energy": {
+      "intensity": 3,
+      "emotional": 4,
+      "mental": 3
+    },
+    "effects": {
+      "general": [
+        "Influence de Vénus colorée par l'énergie Cancer"
+      ],
+      "emotional": [
+        "Adaptation progressive à cette nouvelle tonalité"
+      ],
+      "spiritual": [
+        "Intégration des qualités du signe"
+      ]
+    },
+    "advice": {
+      "do": [
+        "Observer comment Vénus active le domaine Cancer"
+      ],
+      "avoid": [
+        "Résister aux ajustements nécessaires"
+      ]
+    },
+    "practicalGuidance": {
+      "pro": [
+        "Aligner ses projets avec l'énergie Cancer"
+      ],
+      "relationship": [
+        "Communiquer avec clarté pendant la transition"
+      ],
+      "wellbeing": [
+        "Prendre le temps d'intégrer le changement de rythme"
+      ]
+    },
+    "metadata": {
+      "exactTimeUtc": "2028-08-07T15:26:00Z",
+      "referenceTimezone": "UTC",
+      "degree": "0deg Cancer",
+      "source": "astronomy-engine (VSOP87)",
+      "confidence": "high"
+    },
+    "audience": {
+      "sun": [
+        "Cancer"
+      ],
+      "moon": [
+        "Cancer"
+      ],
+      "rising": [
+        "Cancer"
+      ]
+    },
+    "rituals": [
+      "Noter ses intentions pour Vénus en Cancer"
+    ],
+    "affirmations": [
+      "J'accueille l'énergie de Vénus en Cancer avec confiance"
+    ]
+  },
+  {
+    "planet": "Vénus",
+    "sign": "Lion",
+    "start": "2028-09-05",
+    "end": "2028-10-05",
+    "duration": {
+      "years": 0,
+      "months": 1
+    },
+    "title": "Vénus entre en Lion",
+    "subtitle": "Nouvelle dynamique Vénus en Lion",
+    "keywords": [
+      "vénus",
+      "lion",
+      "transit",
+      "évolution"
+    ],
+    "energy": {
+      "intensity": 3,
+      "emotional": 4,
+      "mental": 3
+    },
+    "effects": {
+      "general": [
+        "Influence de Vénus colorée par l'énergie Lion"
+      ],
+      "emotional": [
+        "Adaptation progressive à cette nouvelle tonalité"
+      ],
+      "spiritual": [
+        "Intégration des qualités du signe"
+      ]
+    },
+    "advice": {
+      "do": [
+        "Observer comment Vénus active le domaine Lion"
+      ],
+      "avoid": [
+        "Résister aux ajustements nécessaires"
+      ]
+    },
+    "practicalGuidance": {
+      "pro": [
+        "Aligner ses projets avec l'énergie Lion"
+      ],
+      "relationship": [
+        "Communiquer avec clarté pendant la transition"
+      ],
+      "wellbeing": [
+        "Prendre le temps d'intégrer le changement de rythme"
+      ]
+    },
+    "metadata": {
+      "exactTimeUtc": "2028-09-05T23:17:48Z",
+      "referenceTimezone": "UTC",
+      "degree": "0deg Lion",
+      "source": "astronomy-engine (VSOP87)",
+      "confidence": "high"
+    },
+    "audience": {
+      "sun": [
+        "Lion"
+      ],
+      "moon": [
+        "Lion"
+      ],
+      "rising": [
+        "Lion"
+      ]
+    },
+    "rituals": [
+      "Noter ses intentions pour Vénus en Lion"
+    ],
+    "affirmations": [
+      "J'accueille l'énergie de Vénus en Lion avec confiance"
+    ]
+  },
+  {
+    "planet": "Vénus",
+    "sign": "Vierge",
+    "start": "2028-10-02",
+    "end": "2028-11-01",
+    "duration": {
+      "years": 0,
+      "months": 1
+    },
+    "title": "Vénus entre en Vierge",
+    "subtitle": "Nouvelle dynamique Vénus en Vierge",
+    "keywords": [
+      "vénus",
+      "vierge",
+      "transit",
+      "évolution"
+    ],
+    "energy": {
+      "intensity": 3,
+      "emotional": 4,
+      "mental": 3
+    },
+    "effects": {
+      "general": [
+        "Influence de Vénus colorée par l'énergie Vierge"
+      ],
+      "emotional": [
+        "Adaptation progressive à cette nouvelle tonalité"
+      ],
+      "spiritual": [
+        "Intégration des qualités du signe"
+      ]
+    },
+    "advice": {
+      "do": [
+        "Observer comment Vénus active le domaine Vierge"
+      ],
+      "avoid": [
+        "Résister aux ajustements nécessaires"
+      ]
+    },
+    "practicalGuidance": {
+      "pro": [
+        "Aligner ses projets avec l'énergie Vierge"
+      ],
+      "relationship": [
+        "Communiquer avec clarté pendant la transition"
+      ],
+      "wellbeing": [
+        "Prendre le temps d'intégrer le changement de rythme"
+      ]
+    },
+    "metadata": {
+      "exactTimeUtc": "2028-10-02T10:08:12Z",
+      "referenceTimezone": "UTC",
+      "degree": "0deg Vierge",
+      "source": "astronomy-engine (VSOP87)",
+      "confidence": "high"
+    },
+    "audience": {
+      "sun": [
+        "Vierge"
+      ],
+      "moon": [
+        "Vierge"
+      ],
+      "rising": [
+        "Vierge"
+      ]
+    },
+    "rituals": [
+      "Noter ses intentions pour Vénus en Vierge"
+    ],
+    "affirmations": [
+      "J'accueille l'énergie de Vénus en Vierge avec confiance"
+    ]
+  },
+  {
+    "planet": "Vénus",
+    "sign": "Balance",
+    "start": "2028-10-27",
+    "end": "2028-11-26",
+    "duration": {
+      "years": 0,
+      "months": 1
+    },
+    "title": "Vénus entre en Balance",
+    "subtitle": "Nouvelle dynamique Vénus en Balance",
+    "keywords": [
+      "vénus",
+      "balance",
+      "transit",
+      "évolution"
+    ],
+    "energy": {
+      "intensity": 3,
+      "emotional": 4,
+      "mental": 3
+    },
+    "effects": {
+      "general": [
+        "Influence de Vénus colorée par l'énergie Balance"
+      ],
+      "emotional": [
+        "Adaptation progressive à cette nouvelle tonalité"
+      ],
+      "spiritual": [
+        "Intégration des qualités du signe"
+      ]
+    },
+    "advice": {
+      "do": [
+        "Observer comment Vénus active le domaine Balance"
+      ],
+      "avoid": [
+        "Résister aux ajustements nécessaires"
+      ]
+    },
+    "practicalGuidance": {
+      "pro": [
+        "Aligner ses projets avec l'énergie Balance"
+      ],
+      "relationship": [
+        "Communiquer avec clarté pendant la transition"
+      ],
+      "wellbeing": [
+        "Prendre le temps d'intégrer le changement de rythme"
+      ]
+    },
+    "metadata": {
+      "exactTimeUtc": "2028-10-27T13:51:47Z",
+      "referenceTimezone": "UTC",
+      "degree": "0deg Balance",
+      "source": "astronomy-engine (VSOP87)",
+      "confidence": "high"
+    },
+    "audience": {
+      "sun": [
+        "Balance"
+      ],
+      "moon": [
+        "Balance"
+      ],
+      "rising": [
+        "Balance"
+      ]
+    },
+    "rituals": [
+      "Noter ses intentions pour Vénus en Balance"
+    ],
+    "affirmations": [
+      "J'accueille l'énergie de Vénus en Balance avec confiance"
+    ]
+  },
+  {
+    "planet": "Vénus",
+    "sign": "Scorpion",
+    "start": "2028-11-21",
+    "end": "2028-12-21",
+    "duration": {
+      "years": 0,
+      "months": 1
+    },
+    "title": "Vénus entre en Scorpion",
+    "subtitle": "Nouvelle dynamique Vénus en Scorpion",
+    "keywords": [
+      "vénus",
+      "scorpion",
+      "transit",
+      "évolution"
+    ],
+    "energy": {
+      "intensity": 3,
+      "emotional": 4,
+      "mental": 3
+    },
+    "effects": {
+      "general": [
+        "Influence de Vénus colorée par l'énergie Scorpion"
+      ],
+      "emotional": [
+        "Adaptation progressive à cette nouvelle tonalité"
+      ],
+      "spiritual": [
+        "Intégration des qualités du signe"
+      ]
+    },
+    "advice": {
+      "do": [
+        "Observer comment Vénus active le domaine Scorpion"
+      ],
+      "avoid": [
+        "Résister aux ajustements nécessaires"
+      ]
+    },
+    "practicalGuidance": {
+      "pro": [
+        "Aligner ses projets avec l'énergie Scorpion"
+      ],
+      "relationship": [
+        "Communiquer avec clarté pendant la transition"
+      ],
+      "wellbeing": [
+        "Prendre le temps d'intégrer le changement de rythme"
+      ]
+    },
+    "metadata": {
+      "exactTimeUtc": "2028-11-21T00:58:21Z",
+      "referenceTimezone": "UTC",
+      "degree": "0deg Scorpion",
+      "source": "astronomy-engine (VSOP87)",
+      "confidence": "high"
+    },
+    "audience": {
+      "sun": [
+        "Scorpion"
+      ],
+      "moon": [
+        "Scorpion"
+      ],
+      "rising": [
+        "Scorpion"
+      ]
+    },
+    "rituals": [
+      "Noter ses intentions pour Vénus en Scorpion"
+    ],
+    "affirmations": [
+      "J'accueille l'énergie de Vénus en Scorpion avec confiance"
+    ]
+  },
+  {
+    "planet": "Vénus",
+    "sign": "Sagittaire",
+    "start": "2028-12-15",
+    "end": "2029-01-14",
+    "duration": {
+      "years": 0,
+      "months": 1
+    },
+    "title": "Vénus entre en Sagittaire",
+    "subtitle": "Nouvelle dynamique Vénus en Sagittaire",
+    "keywords": [
+      "vénus",
+      "sagittaire",
+      "transit",
+      "évolution"
+    ],
+    "energy": {
+      "intensity": 3,
+      "emotional": 4,
+      "mental": 3
+    },
+    "effects": {
+      "general": [
+        "Influence de Vénus colorée par l'énergie Sagittaire"
+      ],
+      "emotional": [
+        "Adaptation progressive à cette nouvelle tonalité"
+      ],
+      "spiritual": [
+        "Intégration des qualités du signe"
+      ]
+    },
+    "advice": {
+      "do": [
+        "Observer comment Vénus active le domaine Sagittaire"
+      ],
+      "avoid": [
+        "Résister aux ajustements nécessaires"
+      ]
+    },
+    "practicalGuidance": {
+      "pro": [
+        "Aligner ses projets avec l'énergie Sagittaire"
+      ],
+      "relationship": [
+        "Communiquer avec clarté pendant la transition"
+      ],
+      "wellbeing": [
+        "Prendre le temps d'intégrer le changement de rythme"
+      ]
+    },
+    "metadata": {
+      "exactTimeUtc": "2028-12-15T03:39:22Z",
+      "referenceTimezone": "UTC",
+      "degree": "0deg Sagittaire",
+      "source": "astronomy-engine (VSOP87)",
+      "confidence": "high"
+    },
+    "audience": {
+      "sun": [
+        "Sagittaire"
+      ],
+      "moon": [
+        "Sagittaire"
+      ],
+      "rising": [
+        "Sagittaire"
+      ]
+    },
+    "rituals": [
+      "Noter ses intentions pour Vénus en Sagittaire"
+    ],
+    "affirmations": [
+      "J'accueille l'énergie de Vénus en Sagittaire avec confiance"
+    ]
+  },
+  {
+    "planet": "Mars",
+    "sign": "Lion",
+    "start": "2027-02-21",
+    "end": "2027-04-22",
+    "duration": {
+      "years": 0,
+      "months": 2
+    },
+    "title": "Mars entre en Lion",
+    "subtitle": "Nouvelle dynamique Mars en Lion",
+    "keywords": [
+      "mars",
+      "lion",
+      "transit",
+      "évolution"
+    ],
+    "energy": {
+      "intensity": 4,
+      "emotional": 3,
+      "mental": 4
+    },
+    "effects": {
+      "general": [
+        "Influence de Mars colorée par l'énergie Lion"
+      ],
+      "emotional": [
+        "Adaptation progressive à cette nouvelle tonalité"
+      ],
+      "spiritual": [
+        "Intégration des qualités du signe"
+      ]
+    },
+    "advice": {
+      "do": [
+        "Observer comment Mars active le domaine Lion"
+      ],
+      "avoid": [
+        "Résister aux ajustements nécessaires"
+      ]
+    },
+    "practicalGuidance": {
+      "pro": [
+        "Aligner ses projets avec l'énergie Lion"
+      ],
+      "relationship": [
+        "Communiquer avec clarté pendant la transition"
+      ],
+      "wellbeing": [
+        "Prendre le temps d'intégrer le changement de rythme"
+      ]
+    },
+    "metadata": {
+      "exactTimeUtc": "2027-02-21T14:16:24Z",
+      "referenceTimezone": "UTC",
+      "degree": "0deg Lion",
+      "source": "astronomy-engine (VSOP87)",
+      "confidence": "high"
+    },
+    "audience": {
+      "sun": [
+        "Lion"
+      ],
+      "moon": [
+        "Lion"
+      ],
+      "rising": [
+        "Lion"
+      ]
+    },
+    "rituals": [
+      "Noter ses intentions pour Mars en Lion"
+    ],
+    "affirmations": [
+      "J'accueille l'énergie de Mars en Lion avec confiance"
+    ]
+  },
+  {
+    "planet": "Mars",
+    "sign": "Vierge",
+    "start": "2027-05-14",
+    "end": "2027-07-13",
+    "duration": {
+      "years": 0,
+      "months": 2
+    },
+    "title": "Mars entre en Vierge",
+    "subtitle": "Nouvelle dynamique Mars en Vierge",
+    "keywords": [
+      "mars",
+      "vierge",
+      "transit",
+      "évolution"
+    ],
+    "energy": {
+      "intensity": 4,
+      "emotional": 3,
+      "mental": 4
+    },
+    "effects": {
+      "general": [
+        "Influence de Mars colorée par l'énergie Vierge"
+      ],
+      "emotional": [
+        "Adaptation progressive à cette nouvelle tonalité"
+      ],
+      "spiritual": [
+        "Intégration des qualités du signe"
+      ]
+    },
+    "advice": {
+      "do": [
+        "Observer comment Mars active le domaine Vierge"
+      ],
+      "avoid": [
+        "Résister aux ajustements nécessaires"
+      ]
+    },
+    "practicalGuidance": {
+      "pro": [
+        "Aligner ses projets avec l'énergie Vierge"
+      ],
+      "relationship": [
+        "Communiquer avec clarté pendant la transition"
+      ],
+      "wellbeing": [
+        "Prendre le temps d'intégrer le changement de rythme"
+      ]
+    },
+    "metadata": {
+      "exactTimeUtc": "2027-05-14T14:48:02Z",
+      "referenceTimezone": "UTC",
+      "degree": "0deg Vierge",
+      "source": "astronomy-engine (VSOP87)",
+      "confidence": "high"
+    },
+    "audience": {
+      "sun": [
+        "Vierge"
+      ],
+      "moon": [
+        "Vierge"
+      ],
+      "rising": [
+        "Vierge"
+      ]
+    },
+    "rituals": [
+      "Noter ses intentions pour Mars en Vierge"
+    ],
+    "affirmations": [
+      "J'accueille l'énergie de Mars en Vierge avec confiance"
+    ]
+  },
+  {
+    "planet": "Mars",
+    "sign": "Balance",
+    "start": "2027-07-15",
+    "end": "2027-09-13",
+    "duration": {
+      "years": 0,
+      "months": 2
+    },
+    "title": "Mars entre en Balance",
+    "subtitle": "Nouvelle dynamique Mars en Balance",
+    "keywords": [
+      "mars",
+      "balance",
+      "transit",
+      "évolution"
+    ],
+    "energy": {
+      "intensity": 4,
+      "emotional": 3,
+      "mental": 4
+    },
+    "effects": {
+      "general": [
+        "Influence de Mars colorée par l'énergie Balance"
+      ],
+      "emotional": [
+        "Adaptation progressive à cette nouvelle tonalité"
+      ],
+      "spiritual": [
+        "Intégration des qualités du signe"
+      ]
+    },
+    "advice": {
+      "do": [
+        "Observer comment Mars active le domaine Balance"
+      ],
+      "avoid": [
+        "Résister aux ajustements nécessaires"
+      ]
+    },
+    "practicalGuidance": {
+      "pro": [
+        "Aligner ses projets avec l'énergie Balance"
+      ],
+      "relationship": [
+        "Communiquer avec clarté pendant la transition"
+      ],
+      "wellbeing": [
+        "Prendre le temps d'intégrer le changement de rythme"
+      ]
+    },
+    "metadata": {
+      "exactTimeUtc": "2027-07-15T05:40:18Z",
+      "referenceTimezone": "UTC",
+      "degree": "0deg Balance",
+      "source": "astronomy-engine (VSOP87)",
+      "confidence": "high"
+    },
+    "audience": {
+      "sun": [
+        "Balance"
+      ],
+      "moon": [
+        "Balance"
+      ],
+      "rising": [
+        "Balance"
+      ]
+    },
+    "rituals": [
+      "Noter ses intentions pour Mars en Balance"
+    ],
+    "affirmations": [
+      "J'accueille l'énergie de Mars en Balance avec confiance"
+    ]
+  },
+  {
+    "planet": "Mars",
+    "sign": "Scorpion",
+    "start": "2027-09-02",
+    "end": "2027-11-01",
+    "duration": {
+      "years": 0,
+      "months": 2
+    },
+    "title": "Mars entre en Scorpion",
+    "subtitle": "Nouvelle dynamique Mars en Scorpion",
+    "keywords": [
+      "mars",
+      "scorpion",
+      "transit",
+      "évolution"
+    ],
+    "energy": {
+      "intensity": 4,
+      "emotional": 3,
+      "mental": 4
+    },
+    "effects": {
+      "general": [
+        "Influence de Mars colorée par l'énergie Scorpion"
+      ],
+      "emotional": [
+        "Adaptation progressive à cette nouvelle tonalité"
+      ],
+      "spiritual": [
+        "Intégration des qualités du signe"
+      ]
+    },
+    "advice": {
+      "do": [
+        "Observer comment Mars active le domaine Scorpion"
+      ],
+      "avoid": [
+        "Résister aux ajustements nécessaires"
+      ]
+    },
+    "practicalGuidance": {
+      "pro": [
+        "Aligner ses projets avec l'énergie Scorpion"
+      ],
+      "relationship": [
+        "Communiquer avec clarté pendant la transition"
+      ],
+      "wellbeing": [
+        "Prendre le temps d'intégrer le changement de rythme"
+      ]
+    },
+    "metadata": {
+      "exactTimeUtc": "2027-09-02T01:51:47Z",
+      "referenceTimezone": "UTC",
+      "degree": "0deg Scorpion",
+      "source": "astronomy-engine (VSOP87)",
+      "confidence": "high"
+    },
+    "audience": {
+      "sun": [
+        "Scorpion"
+      ],
+      "moon": [
+        "Scorpion"
+      ],
+      "rising": [
+        "Scorpion"
+      ]
+    },
+    "rituals": [
+      "Noter ses intentions pour Mars en Scorpion"
+    ],
+    "affirmations": [
+      "J'accueille l'énergie de Mars en Scorpion avec confiance"
+    ]
+  },
+  {
+    "planet": "Mars",
+    "sign": "Sagittaire",
+    "start": "2027-10-15",
+    "end": "2027-12-14",
+    "duration": {
+      "years": 0,
+      "months": 2
+    },
+    "title": "Mars entre en Sagittaire",
+    "subtitle": "Nouvelle dynamique Mars en Sagittaire",
+    "keywords": [
+      "mars",
+      "sagittaire",
+      "transit",
+      "évolution"
+    ],
+    "energy": {
+      "intensity": 4,
+      "emotional": 3,
+      "mental": 4
+    },
+    "effects": {
+      "general": [
+        "Influence de Mars colorée par l'énergie Sagittaire"
+      ],
+      "emotional": [
+        "Adaptation progressive à cette nouvelle tonalité"
+      ],
+      "spiritual": [
+        "Intégration des qualités du signe"
+      ]
+    },
+    "advice": {
+      "do": [
+        "Observer comment Mars active le domaine Sagittaire"
+      ],
+      "avoid": [
+        "Résister aux ajustements nécessaires"
+      ]
+    },
+    "practicalGuidance": {
+      "pro": [
+        "Aligner ses projets avec l'énergie Sagittaire"
+      ],
+      "relationship": [
+        "Communiquer avec clarté pendant la transition"
+      ],
+      "wellbeing": [
+        "Prendre le temps d'intégrer le changement de rythme"
+      ]
+    },
+    "metadata": {
+      "exactTimeUtc": "2027-10-15T23:13:35Z",
+      "referenceTimezone": "UTC",
+      "degree": "0deg Sagittaire",
+      "source": "astronomy-engine (VSOP87)",
+      "confidence": "high"
+    },
+    "audience": {
+      "sun": [
+        "Sagittaire"
+      ],
+      "moon": [
+        "Sagittaire"
+      ],
+      "rising": [
+        "Sagittaire"
+      ]
+    },
+    "rituals": [
+      "Noter ses intentions pour Mars en Sagittaire"
+    ],
+    "affirmations": [
+      "J'accueille l'énergie de Mars en Sagittaire avec confiance"
+    ]
+  },
+  {
+    "planet": "Mars",
+    "sign": "Capricorne",
+    "start": "2027-11-25",
+    "end": "2028-01-24",
+    "duration": {
+      "years": 0,
+      "months": 2
+    },
+    "title": "Mars entre en Capricorne",
+    "subtitle": "Nouvelle dynamique Mars en Capricorne",
+    "keywords": [
+      "mars",
+      "capricorne",
+      "transit",
+      "évolution"
+    ],
+    "energy": {
+      "intensity": 4,
+      "emotional": 3,
+      "mental": 4
+    },
+    "effects": {
+      "general": [
+        "Influence de Mars colorée par l'énergie Capricorne"
+      ],
+      "emotional": [
+        "Adaptation progressive à cette nouvelle tonalité"
+      ],
+      "spiritual": [
+        "Intégration des qualités du signe"
+      ]
+    },
+    "advice": {
+      "do": [
+        "Observer comment Mars active le domaine Capricorne"
+      ],
+      "avoid": [
+        "Résister aux ajustements nécessaires"
+      ]
+    },
+    "practicalGuidance": {
+      "pro": [
+        "Aligner ses projets avec l'énergie Capricorne"
+      ],
+      "relationship": [
+        "Communiquer avec clarté pendant la transition"
+      ],
+      "wellbeing": [
+        "Prendre le temps d'intégrer le changement de rythme"
+      ]
+    },
+    "metadata": {
+      "exactTimeUtc": "2027-11-25T18:37:58Z",
+      "referenceTimezone": "UTC",
+      "degree": "0deg Capricorne",
+      "source": "astronomy-engine (VSOP87)",
+      "confidence": "high"
+    },
+    "audience": {
+      "sun": [
+        "Capricorne"
+      ],
+      "moon": [
+        "Capricorne"
+      ],
+      "rising": [
+        "Capricorne"
+      ]
+    },
+    "rituals": [
+      "Noter ses intentions pour Mars en Capricorne"
+    ],
+    "affirmations": [
+      "J'accueille l'énergie de Mars en Capricorne avec confiance"
+    ]
+  },
+  {
+    "planet": "Mars",
+    "sign": "Verseau",
+    "start": "2028-01-03",
+    "end": "2028-03-03",
+    "duration": {
+      "years": 0,
+      "months": 2
+    },
+    "title": "Mars entre en Verseau",
+    "subtitle": "Nouvelle dynamique Mars en Verseau",
+    "keywords": [
+      "mars",
+      "verseau",
+      "transit",
+      "évolution"
+    ],
+    "energy": {
+      "intensity": 4,
+      "emotional": 3,
+      "mental": 4
+    },
+    "effects": {
+      "general": [
+        "Influence de Mars colorée par l'énergie Verseau"
+      ],
+      "emotional": [
+        "Adaptation progressive à cette nouvelle tonalité"
+      ],
+      "spiritual": [
+        "Intégration des qualités du signe"
+      ]
+    },
+    "advice": {
+      "do": [
+        "Observer comment Mars active le domaine Verseau"
+      ],
+      "avoid": [
+        "Résister aux ajustements nécessaires"
+      ]
+    },
+    "practicalGuidance": {
+      "pro": [
+        "Aligner ses projets avec l'énergie Verseau"
+      ],
+      "relationship": [
+        "Communiquer avec clarté pendant la transition"
+      ],
+      "wellbeing": [
+        "Prendre le temps d'intégrer le changement de rythme"
+      ]
+    },
+    "metadata": {
+      "exactTimeUtc": "2028-01-03T16:01:10Z",
+      "referenceTimezone": "UTC",
+      "degree": "0deg Verseau",
+      "source": "astronomy-engine (VSOP87)",
+      "confidence": "high"
+    },
+    "audience": {
+      "sun": [
+        "Verseau"
+      ],
+      "moon": [
+        "Verseau"
+      ],
+      "rising": [
+        "Verseau"
+      ]
+    },
+    "rituals": [
+      "Noter ses intentions pour Mars en Verseau"
+    ],
+    "affirmations": [
+      "J'accueille l'énergie de Mars en Verseau avec confiance"
+    ]
+  },
+  {
+    "planet": "Mars",
+    "sign": "Poissons",
+    "start": "2028-02-10",
+    "end": "2028-04-10",
+    "duration": {
+      "years": 0,
+      "months": 2
+    },
+    "title": "Mars entre en Poissons",
+    "subtitle": "Nouvelle dynamique Mars en Poissons",
+    "keywords": [
+      "mars",
+      "poissons",
+      "transit",
+      "évolution"
+    ],
+    "energy": {
+      "intensity": 4,
+      "emotional": 3,
+      "mental": 4
+    },
+    "effects": {
+      "general": [
+        "Influence de Mars colorée par l'énergie Poissons"
+      ],
+      "emotional": [
+        "Adaptation progressive à cette nouvelle tonalité"
+      ],
+      "spiritual": [
+        "Intégration des qualités du signe"
+      ]
+    },
+    "advice": {
+      "do": [
+        "Observer comment Mars active le domaine Poissons"
+      ],
+      "avoid": [
+        "Résister aux ajustements nécessaires"
+      ]
+    },
+    "practicalGuidance": {
+      "pro": [
+        "Aligner ses projets avec l'énergie Poissons"
+      ],
+      "relationship": [
+        "Communiquer avec clarté pendant la transition"
+      ],
+      "wellbeing": [
+        "Prendre le temps d'intégrer le changement de rythme"
+      ]
+    },
+    "metadata": {
+      "exactTimeUtc": "2028-02-10T16:31:24Z",
+      "referenceTimezone": "UTC",
+      "degree": "0deg Poissons",
+      "source": "astronomy-engine (VSOP87)",
+      "confidence": "high"
+    },
+    "audience": {
+      "sun": [
+        "Poissons"
+      ],
+      "moon": [
+        "Poissons"
+      ],
+      "rising": [
+        "Poissons"
+      ]
+    },
+    "rituals": [
+      "Noter ses intentions pour Mars en Poissons"
+    ],
+    "affirmations": [
+      "J'accueille l'énergie de Mars en Poissons avec confiance"
+    ]
+  },
+  {
+    "planet": "Mars",
+    "sign": "Bélier",
+    "start": "2028-03-19",
+    "end": "2028-05-18",
+    "duration": {
+      "years": 0,
+      "months": 2
+    },
+    "title": "Mars entre en Bélier",
+    "subtitle": "Nouvelle dynamique Mars en Bélier",
+    "keywords": [
+      "mars",
+      "bélier",
+      "transit",
+      "évolution"
+    ],
+    "energy": {
+      "intensity": 4,
+      "emotional": 3,
+      "mental": 4
+    },
+    "effects": {
+      "general": [
+        "Influence de Mars colorée par l'énergie Bélier"
+      ],
+      "emotional": [
+        "Adaptation progressive à cette nouvelle tonalité"
+      ],
+      "spiritual": [
+        "Intégration des qualités du signe"
+      ]
+    },
+    "advice": {
+      "do": [
+        "Observer comment Mars active le domaine Bélier"
+      ],
+      "avoid": [
+        "Résister aux ajustements nécessaires"
+      ]
+    },
+    "practicalGuidance": {
+      "pro": [
+        "Aligner ses projets avec l'énergie Bélier"
+      ],
+      "relationship": [
+        "Communiquer avec clarté pendant la transition"
+      ],
+      "wellbeing": [
+        "Prendre le temps d'intégrer le changement de rythme"
+      ]
+    },
+    "metadata": {
+      "exactTimeUtc": "2028-03-19T19:36:19Z",
+      "referenceTimezone": "UTC",
+      "degree": "0deg Bélier",
+      "source": "astronomy-engine (VSOP87)",
+      "confidence": "high"
+    },
+    "audience": {
+      "sun": [
+        "Bélier"
+      ],
+      "moon": [
+        "Bélier"
+      ],
+      "rising": [
+        "Bélier"
+      ]
+    },
+    "rituals": [
+      "Noter ses intentions pour Mars en Bélier"
+    ],
+    "affirmations": [
+      "J'accueille l'énergie de Mars en Bélier avec confiance"
+    ]
+  },
+  {
+    "planet": "Mars",
+    "sign": "Taureau",
+    "start": "2028-04-27",
+    "end": "2028-06-26",
+    "duration": {
+      "years": 0,
+      "months": 2
+    },
+    "title": "Mars entre en Taureau",
+    "subtitle": "Nouvelle dynamique Mars en Taureau",
+    "keywords": [
+      "mars",
+      "taureau",
+      "transit",
+      "évolution"
+    ],
+    "energy": {
+      "intensity": 4,
+      "emotional": 3,
+      "mental": 4
+    },
+    "effects": {
+      "general": [
+        "Influence de Mars colorée par l'énergie Taureau"
+      ],
+      "emotional": [
+        "Adaptation progressive à cette nouvelle tonalité"
+      ],
+      "spiritual": [
+        "Intégration des qualités du signe"
+      ]
+    },
+    "advice": {
+      "do": [
+        "Observer comment Mars active le domaine Taureau"
+      ],
+      "avoid": [
+        "Résister aux ajustements nécessaires"
+      ]
+    },
+    "practicalGuidance": {
+      "pro": [
+        "Aligner ses projets avec l'énergie Taureau"
+      ],
+      "relationship": [
+        "Communiquer avec clarté pendant la transition"
+      ],
+      "wellbeing": [
+        "Prendre le temps d'intégrer le changement de rythme"
+      ]
+    },
+    "metadata": {
+      "exactTimeUtc": "2028-04-27T22:21:33Z",
+      "referenceTimezone": "UTC",
+      "degree": "0deg Taureau",
+      "source": "astronomy-engine (VSOP87)",
+      "confidence": "high"
+    },
+    "audience": {
+      "sun": [
+        "Taureau"
+      ],
+      "moon": [
+        "Taureau"
+      ],
+      "rising": [
+        "Taureau"
+      ]
+    },
+    "rituals": [
+      "Noter ses intentions pour Mars en Taureau"
+    ],
+    "affirmations": [
+      "J'accueille l'énergie de Mars en Taureau avec confiance"
+    ]
+  },
+  {
+    "planet": "Mars",
+    "sign": "Gémeaux",
+    "start": "2028-06-07",
+    "end": "2028-08-06",
+    "duration": {
+      "years": 0,
+      "months": 2
+    },
+    "title": "Mars entre en Gémeaux",
+    "subtitle": "Nouvelle dynamique Mars en Gémeaux",
+    "keywords": [
+      "mars",
+      "gémeaux",
+      "transit",
+      "évolution"
+    ],
+    "energy": {
+      "intensity": 4,
+      "emotional": 3,
+      "mental": 4
+    },
+    "effects": {
+      "general": [
+        "Influence de Mars colorée par l'énergie Gémeaux"
+      ],
+      "emotional": [
+        "Adaptation progressive à cette nouvelle tonalité"
+      ],
+      "spiritual": [
+        "Intégration des qualités du signe"
+      ]
+    },
+    "advice": {
+      "do": [
+        "Observer comment Mars active le domaine Gémeaux"
+      ],
+      "avoid": [
+        "Résister aux ajustements nécessaires"
+      ]
+    },
+    "practicalGuidance": {
+      "pro": [
+        "Aligner ses projets avec l'énergie Gémeaux"
+      ],
+      "relationship": [
+        "Communiquer avec clarté pendant la transition"
+      ],
+      "wellbeing": [
+        "Prendre le temps d'intégrer le changement de rythme"
+      ]
+    },
+    "metadata": {
+      "exactTimeUtc": "2028-06-07T18:20:23Z",
+      "referenceTimezone": "UTC",
+      "degree": "0deg Gémeaux",
+      "source": "astronomy-engine (VSOP87)",
+      "confidence": "high"
+    },
+    "audience": {
+      "sun": [
+        "Gémeaux"
+      ],
+      "moon": [
+        "Gémeaux"
+      ],
+      "rising": [
+        "Gémeaux"
+      ]
+    },
+    "rituals": [
+      "Noter ses intentions pour Mars en Gémeaux"
+    ],
+    "affirmations": [
+      "J'accueille l'énergie de Mars en Gémeaux avec confiance"
+    ]
+  },
+  {
+    "planet": "Mars",
+    "sign": "Cancer",
+    "start": "2028-07-20",
+    "end": "2028-09-18",
+    "duration": {
+      "years": 0,
+      "months": 2
+    },
+    "title": "Mars entre en Cancer",
+    "subtitle": "Nouvelle dynamique Mars en Cancer",
+    "keywords": [
+      "mars",
+      "cancer",
+      "transit",
+      "évolution"
+    ],
+    "energy": {
+      "intensity": 4,
+      "emotional": 3,
+      "mental": 4
+    },
+    "effects": {
+      "general": [
+        "Influence de Mars colorée par l'énergie Cancer"
+      ],
+      "emotional": [
+        "Adaptation progressive à cette nouvelle tonalité"
+      ],
+      "spiritual": [
+        "Intégration des qualités du signe"
+      ]
+    },
+    "advice": {
+      "do": [
+        "Observer comment Mars active le domaine Cancer"
+      ],
+      "avoid": [
+        "Résister aux ajustements nécessaires"
+      ]
+    },
+    "practicalGuidance": {
+      "pro": [
+        "Aligner ses projets avec l'énergie Cancer"
+      ],
+      "relationship": [
+        "Communiquer avec clarté pendant la transition"
+      ],
+      "wellbeing": [
+        "Prendre le temps d'intégrer le changement de rythme"
+      ]
+    },
+    "metadata": {
+      "exactTimeUtc": "2028-07-20T20:10:04Z",
+      "referenceTimezone": "UTC",
+      "degree": "0deg Cancer",
+      "source": "astronomy-engine (VSOP87)",
+      "confidence": "high"
+    },
+    "audience": {
+      "sun": [
+        "Cancer"
+      ],
+      "moon": [
+        "Cancer"
+      ],
+      "rising": [
+        "Cancer"
+      ]
+    },
+    "rituals": [
+      "Noter ses intentions pour Mars en Cancer"
+    ],
+    "affirmations": [
+      "J'accueille l'énergie de Mars en Cancer avec confiance"
+    ]
+  },
+  {
+    "planet": "Mars",
+    "sign": "Lion",
+    "start": "2028-09-04",
+    "end": "2028-11-03",
+    "duration": {
+      "years": 0,
+      "months": 2
+    },
+    "title": "Mars entre en Lion",
+    "subtitle": "Nouvelle dynamique Mars en Lion",
+    "keywords": [
+      "mars",
+      "lion",
+      "transit",
+      "évolution"
+    ],
+    "energy": {
+      "intensity": 4,
+      "emotional": 3,
+      "mental": 4
+    },
+    "effects": {
+      "general": [
+        "Influence de Mars colorée par l'énergie Lion"
+      ],
+      "emotional": [
+        "Adaptation progressive à cette nouvelle tonalité"
+      ],
+      "spiritual": [
+        "Intégration des qualités du signe"
+      ]
+    },
+    "advice": {
+      "do": [
+        "Observer comment Mars active le domaine Lion"
+      ],
+      "avoid": [
+        "Résister aux ajustements nécessaires"
+      ]
+    },
+    "practicalGuidance": {
+      "pro": [
+        "Aligner ses projets avec l'énergie Lion"
+      ],
+      "relationship": [
+        "Communiquer avec clarté pendant la transition"
+      ],
+      "wellbeing": [
+        "Prendre le temps d'intégrer le changement de rythme"
+      ]
+    },
+    "metadata": {
+      "exactTimeUtc": "2028-09-04T14:36:05Z",
+      "referenceTimezone": "UTC",
+      "degree": "0deg Lion",
+      "source": "astronomy-engine (VSOP87)",
+      "confidence": "high"
+    },
+    "audience": {
+      "sun": [
+        "Lion"
+      ],
+      "moon": [
+        "Lion"
+      ],
+      "rising": [
+        "Lion"
+      ]
+    },
+    "rituals": [
+      "Noter ses intentions pour Mars en Lion"
+    ],
+    "affirmations": [
+      "J'accueille l'énergie de Mars en Lion avec confiance"
+    ]
+  },
+  {
+    "planet": "Mars",
+    "sign": "Vierge",
+    "start": "2028-10-24",
+    "end": "2028-12-23",
+    "duration": {
+      "years": 0,
+      "months": 2
+    },
+    "title": "Mars entre en Vierge",
+    "subtitle": "Nouvelle dynamique Mars en Vierge",
+    "keywords": [
+      "mars",
+      "vierge",
+      "transit",
+      "évolution"
+    ],
+    "energy": {
+      "intensity": 4,
+      "emotional": 3,
+      "mental": 4
+    },
+    "effects": {
+      "general": [
+        "Influence de Mars colorée par l'énergie Vierge"
+      ],
+      "emotional": [
+        "Adaptation progressive à cette nouvelle tonalité"
+      ],
+      "spiritual": [
+        "Intégration des qualités du signe"
+      ]
+    },
+    "advice": {
+      "do": [
+        "Observer comment Mars active le domaine Vierge"
+      ],
+      "avoid": [
+        "Résister aux ajustements nécessaires"
+      ]
+    },
+    "practicalGuidance": {
+      "pro": [
+        "Aligner ses projets avec l'énergie Vierge"
+      ],
+      "relationship": [
+        "Communiquer avec clarté pendant la transition"
+      ],
+      "wellbeing": [
+        "Prendre le temps d'intégrer le changement de rythme"
+      ]
+    },
+    "metadata": {
+      "exactTimeUtc": "2028-10-24T01:11:43Z",
+      "referenceTimezone": "UTC",
+      "degree": "0deg Vierge",
+      "source": "astronomy-engine (VSOP87)",
+      "confidence": "high"
+    },
+    "audience": {
+      "sun": [
+        "Vierge"
+      ],
+      "moon": [
+        "Vierge"
+      ],
+      "rising": [
+        "Vierge"
+      ]
+    },
+    "rituals": [
+      "Noter ses intentions pour Mars en Vierge"
+    ],
+    "affirmations": [
+      "J'accueille l'énergie de Mars en Vierge avec confiance"
+    ]
+  },
+  {
+    "planet": "Mars",
+    "sign": "Balance",
+    "start": "2028-12-21",
+    "end": "2029-02-19",
+    "duration": {
+      "years": 0,
+      "months": 2
+    },
+    "title": "Mars entre en Balance",
+    "subtitle": "Nouvelle dynamique Mars en Balance",
+    "keywords": [
+      "mars",
+      "balance",
+      "transit",
+      "évolution"
+    ],
+    "energy": {
+      "intensity": 4,
+      "emotional": 3,
+      "mental": 4
+    },
+    "effects": {
+      "general": [
+        "Influence de Mars colorée par l'énergie Balance"
+      ],
+      "emotional": [
+        "Adaptation progressive à cette nouvelle tonalité"
+      ],
+      "spiritual": [
+        "Intégration des qualités du signe"
+      ]
+    },
+    "advice": {
+      "do": [
+        "Observer comment Mars active le domaine Balance"
+      ],
+      "avoid": [
+        "Résister aux ajustements nécessaires"
+      ]
+    },
+    "practicalGuidance": {
+      "pro": [
+        "Aligner ses projets avec l'énergie Balance"
+      ],
+      "relationship": [
+        "Communiquer avec clarté pendant la transition"
+      ],
+      "wellbeing": [
+        "Prendre le temps d'intégrer le changement de rythme"
+      ]
+    },
+    "metadata": {
+      "exactTimeUtc": "2028-12-21T08:46:38Z",
+      "referenceTimezone": "UTC",
+      "degree": "0deg Balance",
+      "source": "astronomy-engine (VSOP87)",
+      "confidence": "high"
+    },
+    "audience": {
+      "sun": [
+        "Balance"
+      ],
+      "moon": [
+        "Balance"
+      ],
+      "rising": [
+        "Balance"
+      ]
+    },
+    "rituals": [
+      "Noter ses intentions pour Mars en Balance"
+    ],
+    "affirmations": [
+      "J'accueille l'énergie de Mars en Balance avec confiance"
+    ]
+  },
+  {
+    "planet": "Jupiter",
+    "sign": "Vierge",
+    "start": "2027-07-26",
+    "end": "2028-07-20",
+    "duration": {
+      "years": 1,
+      "months": 12
+    },
+    "title": "Jupiter entre en Vierge",
+    "subtitle": "Nouvelle dynamique Jupiter en Vierge",
+    "keywords": [
+      "jupiter",
+      "vierge",
+      "transit",
+      "évolution"
+    ],
+    "energy": {
+      "intensity": 4,
+      "emotional": 3,
+      "mental": 4
+    },
+    "effects": {
+      "general": [
+        "Influence de Jupiter colorée par l'énergie Vierge"
+      ],
+      "emotional": [
+        "Adaptation progressive à cette nouvelle tonalité"
+      ],
+      "spiritual": [
+        "Intégration des qualités du signe"
+      ]
+    },
+    "advice": {
+      "do": [
+        "Observer comment Jupiter active le domaine Vierge"
+      ],
+      "avoid": [
+        "Résister aux ajustements nécessaires"
+      ]
+    },
+    "practicalGuidance": {
+      "pro": [
+        "Aligner ses projets avec l'énergie Vierge"
+      ],
+      "relationship": [
+        "Communiquer avec clarté pendant la transition"
+      ],
+      "wellbeing": [
+        "Prendre le temps d'intégrer le changement de rythme"
+      ]
+    },
+    "metadata": {
+      "exactTimeUtc": "2027-07-26T04:45:28Z",
+      "referenceTimezone": "UTC",
+      "degree": "0deg Vierge",
+      "source": "astronomy-engine (VSOP87)",
+      "confidence": "high"
+    },
+    "audience": {
+      "sun": [
+        "Vierge"
+      ],
+      "moon": [
+        "Vierge"
+      ],
+      "rising": [
+        "Vierge"
+      ]
+    },
+    "rituals": [
+      "Noter ses intentions pour Jupiter en Vierge"
+    ],
+    "affirmations": [
+      "J'accueille l'énergie de Jupiter en Vierge avec confiance"
+    ]
+  },
+  {
+    "planet": "Jupiter",
+    "sign": "Balance",
+    "start": "2028-08-24",
+    "end": "2029-08-19",
+    "duration": {
+      "years": 1,
+      "months": 12
+    },
+    "title": "Jupiter entre en Balance",
+    "subtitle": "Nouvelle dynamique Jupiter en Balance",
+    "keywords": [
+      "jupiter",
+      "balance",
+      "transit",
+      "évolution"
+    ],
+    "energy": {
+      "intensity": 4,
+      "emotional": 3,
+      "mental": 4
+    },
+    "effects": {
+      "general": [
+        "Influence de Jupiter colorée par l'énergie Balance"
+      ],
+      "emotional": [
+        "Adaptation progressive à cette nouvelle tonalité"
+      ],
+      "spiritual": [
+        "Intégration des qualités du signe"
+      ]
+    },
+    "advice": {
+      "do": [
+        "Observer comment Jupiter active le domaine Balance"
+      ],
+      "avoid": [
+        "Résister aux ajustements nécessaires"
+      ]
+    },
+    "practicalGuidance": {
+      "pro": [
+        "Aligner ses projets avec l'énergie Balance"
+      ],
+      "relationship": [
+        "Communiquer avec clarté pendant la transition"
+      ],
+      "wellbeing": [
+        "Prendre le temps d'intégrer le changement de rythme"
+      ]
+    },
+    "metadata": {
+      "exactTimeUtc": "2028-08-24T05:04:27Z",
+      "referenceTimezone": "UTC",
+      "degree": "0deg Balance",
+      "source": "astronomy-engine (VSOP87)",
+      "confidence": "high"
+    },
+    "audience": {
+      "sun": [
+        "Balance"
+      ],
+      "moon": [
+        "Balance"
+      ],
+      "rising": [
+        "Balance"
+      ]
+    },
+    "rituals": [
+      "Noter ses intentions pour Jupiter en Balance"
+    ],
+    "affirmations": [
+      "J'accueille l'énergie de Jupiter en Balance avec confiance"
+    ]
+  },
+  {
+    "planet": "Saturne",
+    "sign": "Taureau",
+    "start": "2028-04-13",
+    "end": "2030-09-30",
+    "duration": {
+      "years": 2,
+      "months": 30
+    },
+    "title": "Saturne entre en Taureau",
+    "subtitle": "Nouvelle dynamique Saturne en Taureau",
+    "keywords": [
+      "saturne",
+      "taureau",
+      "transit",
+      "évolution"
+    ],
+    "energy": {
+      "intensity": 4,
+      "emotional": 3,
+      "mental": 4
+    },
+    "effects": {
+      "general": [
+        "Influence de Saturne colorée par l'énergie Taureau"
+      ],
+      "emotional": [
+        "Adaptation progressive à cette nouvelle tonalité"
+      ],
+      "spiritual": [
+        "Intégration des qualités du signe"
+      ]
+    },
+    "advice": {
+      "do": [
+        "Observer comment Saturne active le domaine Taureau"
+      ],
+      "avoid": [
+        "Résister aux ajustements nécessaires"
+      ]
+    },
+    "practicalGuidance": {
+      "pro": [
+        "Aligner ses projets avec l'énergie Taureau"
+      ],
+      "relationship": [
+        "Communiquer avec clarté pendant la transition"
+      ],
+      "wellbeing": [
+        "Prendre le temps d'intégrer le changement de rythme"
+      ]
+    },
+    "metadata": {
+      "exactTimeUtc": "2028-04-13T04:05:23Z",
+      "referenceTimezone": "UTC",
+      "degree": "0deg Taureau",
+      "source": "astronomy-engine (VSOP87)",
+      "confidence": "high"
+    },
+    "audience": {
+      "sun": [
+        "Taureau"
+      ],
+      "moon": [
+        "Taureau"
+      ],
+      "rising": [
+        "Taureau"
+      ]
+    },
+    "rituals": [
+      "Noter ses intentions pour Saturne en Taureau"
+    ],
+    "affirmations": [
+      "J'accueille l'énergie de Saturne en Taureau avec confiance"
     ]
   }
 ]
