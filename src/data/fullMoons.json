@@ -1120,5 +1120,1907 @@
       "Rituel de gratitude",
       "Cercle intime"
     ]
+  },
+  {
+    "date": "2027-01-22",
+    "sign": "Lion",
+    "title": "Pleine lune en Lion",
+    "subtitle": "Expression personnelle et visibilité",
+    "keywords": [
+      "créativité",
+      "rayonnement",
+      "cœur",
+      "confiance"
+    ],
+    "energy": {
+      "intensity": 4,
+      "emotional": 4,
+      "mental": 3
+    },
+    "effects": {
+      "general": [
+        "Besoin de reconnaissance et de joie",
+        "Générosité naturelle"
+      ],
+      "emotional": [
+        "Fierté sensible",
+        "Chaleur affective"
+      ],
+      "spiritual": [
+        "Rayonner sans chercher à dominer"
+      ]
+    },
+    "advice": {
+      "do": [
+        "Valoriser ses réussites",
+        "Créer sans autocensure"
+      ],
+      "avoid": [
+        "Orgueil",
+        "Dramatisation"
+      ]
+    },
+    "practicalGuidance": {
+      "pro": [
+        "Présenter un projet avec assurance",
+        "Fédérer autour d'une vision"
+      ],
+      "relationship": [
+        "Montrer son affection",
+        "Éviter les luttes d'ego"
+      ],
+      "wellbeing": [
+        "Activité créative ou ludique",
+        "Soleil et détente"
+      ]
+    },
+    "metadata": {
+      "exactTimeUtc": "2027-01-22T12:17:50Z",
+      "referenceTimezone": "UTC",
+      "degree": "2deg Lion",
+      "source": "astronomy-engine (VSOP87/ELP2000)",
+      "confidence": "high"
+    },
+    "audience": {
+      "sun": [
+        "Lion"
+      ],
+      "moon": [
+        "Lion"
+      ],
+      "rising": [
+        "Lion"
+      ]
+    },
+    "rituals": [
+      "Faire le bilan du cycle écoulé",
+      "Noter ce dont on souhaite se libérer"
+    ]
+  },
+  {
+    "date": "2027-02-20",
+    "sign": "Vierge",
+    "title": "Pleine lune en Vierge",
+    "subtitle": "Bilan pratique et ajustement",
+    "keywords": [
+      "organisation",
+      "discernement",
+      "santé",
+      "précision"
+    ],
+    "energy": {
+      "intensity": 4,
+      "emotional": 3,
+      "mental": 4
+    },
+    "effects": {
+      "general": [
+        "Sens du détail affûté",
+        "Besoin d'efficacité concrète"
+      ],
+      "emotional": [
+        "Tendance à analyser ses émotions",
+        "Besoin de maîtrise"
+      ],
+      "spiritual": [
+        "Service juste et humilité"
+      ]
+    },
+    "advice": {
+      "do": [
+        "Trier et planifier",
+        "Soigner son hygiène de vie"
+      ],
+      "avoid": [
+        "Perfectionnisme bloquant",
+        "Autocritique sévère"
+      ]
+    },
+    "practicalGuidance": {
+      "pro": [
+        "Optimiser un processus",
+        "Corriger les détails critiques"
+      ],
+      "relationship": [
+        "Aider concrètement sans critiquer",
+        "Exprimer ses besoins simplement"
+      ],
+      "wellbeing": [
+        "Routine de sommeil et marche",
+        "Alléger la charge mentale"
+      ]
+    },
+    "metadata": {
+      "exactTimeUtc": "2027-02-20T23:24:07Z",
+      "referenceTimezone": "UTC",
+      "degree": "2deg Vierge",
+      "source": "astronomy-engine (VSOP87/ELP2000)",
+      "confidence": "high"
+    },
+    "audience": {
+      "sun": [
+        "Vierge"
+      ],
+      "moon": [
+        "Vierge"
+      ],
+      "rising": [
+        "Vierge"
+      ]
+    },
+    "rituals": [
+      "Faire le bilan du cycle écoulé",
+      "Noter ce dont on souhaite se libérer"
+    ]
+  },
+  {
+    "date": "2027-03-22",
+    "sign": "Balance",
+    "title": "Pleine lune en Balance",
+    "subtitle": "Équilibre relationnel et choix",
+    "keywords": [
+      "équilibre",
+      "harmonie",
+      "relations",
+      "justice"
+    ],
+    "energy": {
+      "intensity": 4,
+      "emotional": 3,
+      "mental": 5
+    },
+    "effects": {
+      "general": [
+        "Recherche de paix et de coopération",
+        "Sens esthétique"
+      ],
+      "emotional": [
+        "Hésitation face aux conflits",
+        "Besoin de réciprocité"
+      ],
+      "spiritual": [
+        "Voie du milieu et justesse"
+      ]
+    },
+    "advice": {
+      "do": [
+        "Dialoguer avec diplomatie",
+        "Clarifier les accords"
+      ],
+      "avoid": [
+        "Indécision prolongée",
+        "Dire oui par peur de déplaire"
+      ]
+    },
+    "practicalGuidance": {
+      "pro": [
+        "Négocier un partenariat gagnant-gagnant",
+        "Soigner la présentation"
+      ],
+      "relationship": [
+        "Écouter l'autre sans s'oublier",
+        "Poser des limites douces"
+      ],
+      "wellbeing": [
+        "Environnement harmonieux",
+        "Moments de calme à deux ou seul"
+      ]
+    },
+    "metadata": {
+      "exactTimeUtc": "2027-03-22T10:44:19Z",
+      "referenceTimezone": "UTC",
+      "degree": "1deg Balance",
+      "source": "astronomy-engine (VSOP87/ELP2000)",
+      "confidence": "high"
+    },
+    "audience": {
+      "sun": [
+        "Balance"
+      ],
+      "moon": [
+        "Balance"
+      ],
+      "rising": [
+        "Balance"
+      ]
+    },
+    "rituals": [
+      "Faire le bilan du cycle écoulé",
+      "Noter ce dont on souhaite se libérer"
+    ]
+  },
+  {
+    "date": "2027-04-20",
+    "sign": "Scorpion",
+    "title": "Pleine lune en Scorpion",
+    "subtitle": "Libération profonde et lucidité",
+    "keywords": [
+      "transformation",
+      "vérité",
+      "profondeur",
+      "lucidité"
+    ],
+    "energy": {
+      "intensity": 4,
+      "emotional": 5,
+      "mental": 3
+    },
+    "effects": {
+      "general": [
+        "Intensité psychologique",
+        "Besoin d'authenticité absolue"
+      ],
+      "emotional": [
+        "Émotions profondes",
+        "Intuition perçante"
+      ],
+      "spiritual": [
+        "Alchimie intérieure et lâcher-prise"
+      ]
+    },
+    "advice": {
+      "do": [
+        "Faire le tri en profondeur",
+        "Honorer sa vérité"
+      ],
+      "avoid": [
+        "Contrôle excessif",
+        "Rancune"
+      ]
+    },
+    "practicalGuidance": {
+      "pro": [
+        "Auditer un projet en profondeur",
+        "Couper les engagements stériles"
+      ],
+      "relationship": [
+        "Parler vrai avec respect",
+        "Éviter les non-dits"
+      ],
+      "wellbeing": [
+        "Déconnexion et introspection",
+        "Évacuer les tensions"
+      ]
+    },
+    "metadata": {
+      "exactTimeUtc": "2027-04-20T22:27:44Z",
+      "referenceTimezone": "UTC",
+      "degree": "0deg Scorpion",
+      "source": "astronomy-engine (VSOP87/ELP2000)",
+      "confidence": "high"
+    },
+    "audience": {
+      "sun": [
+        "Scorpion"
+      ],
+      "moon": [
+        "Scorpion"
+      ],
+      "rising": [
+        "Scorpion"
+      ]
+    },
+    "rituals": [
+      "Faire le bilan du cycle écoulé",
+      "Noter ce dont on souhaite se libérer"
+    ]
+  },
+  {
+    "date": "2027-05-20",
+    "sign": "Scorpion",
+    "title": "Pleine lune en Scorpion",
+    "subtitle": "Libération profonde et lucidité",
+    "keywords": [
+      "transformation",
+      "vérité",
+      "profondeur",
+      "lucidité"
+    ],
+    "energy": {
+      "intensity": 4,
+      "emotional": 5,
+      "mental": 3
+    },
+    "effects": {
+      "general": [
+        "Intensité psychologique",
+        "Besoin d'authenticité absolue"
+      ],
+      "emotional": [
+        "Émotions profondes",
+        "Intuition perçante"
+      ],
+      "spiritual": [
+        "Alchimie intérieure et lâcher-prise"
+      ]
+    },
+    "advice": {
+      "do": [
+        "Faire le tri en profondeur",
+        "Honorer sa vérité"
+      ],
+      "avoid": [
+        "Contrôle excessif",
+        "Rancune"
+      ]
+    },
+    "practicalGuidance": {
+      "pro": [
+        "Auditer un projet en profondeur",
+        "Couper les engagements stériles"
+      ],
+      "relationship": [
+        "Parler vrai avec respect",
+        "Éviter les non-dits"
+      ],
+      "wellbeing": [
+        "Déconnexion et introspection",
+        "Évacuer les tensions"
+      ]
+    },
+    "metadata": {
+      "exactTimeUtc": "2027-05-20T10:59:39Z",
+      "referenceTimezone": "UTC",
+      "degree": "29deg Scorpion",
+      "source": "astronomy-engine (VSOP87/ELP2000)",
+      "confidence": "high"
+    },
+    "audience": {
+      "sun": [
+        "Scorpion"
+      ],
+      "moon": [
+        "Scorpion"
+      ],
+      "rising": [
+        "Scorpion"
+      ]
+    },
+    "rituals": [
+      "Faire le bilan du cycle écoulé",
+      "Noter ce dont on souhaite se libérer"
+    ]
+  },
+  {
+    "date": "2027-06-19",
+    "sign": "Sagittaire",
+    "title": "Pleine lune en Sagittaire",
+    "subtitle": "Quête de sens et vérité",
+    "keywords": [
+      "vision",
+      "expansion",
+      "sens",
+      "liberté"
+    ],
+    "energy": {
+      "intensity": 4,
+      "emotional": 4,
+      "mental": 3
+    },
+    "effects": {
+      "general": [
+        "Élan d'exploration",
+        "Besoin de liberté et de cohérence"
+      ],
+      "emotional": [
+        "Enthousiasme communicatif",
+        "Impatience face aux contraintes"
+      ],
+      "spiritual": [
+        "Confiance dans le chemin"
+      ]
+    },
+    "advice": {
+      "do": [
+        "Planifier un apprentissage ou voyage",
+        "Prendre de la hauteur"
+      ],
+      "avoid": [
+        "Promesses excessives",
+        "Négliger les détails pratiques"
+      ]
+    },
+    "practicalGuidance": {
+      "pro": [
+        "Définir une stratégie d'expansion",
+        "Partager une vision inspirante"
+      ],
+      "relationship": [
+        "Rester sincère et bienveillant",
+        "Respecter l'espace de chacun"
+      ],
+      "wellbeing": [
+        "Grand air et mouvement",
+        "Lecture ou inspiration"
+      ]
+    },
+    "metadata": {
+      "exactTimeUtc": "2027-06-19T00:45:01Z",
+      "referenceTimezone": "UTC",
+      "degree": "27deg Sagittaire",
+      "source": "astronomy-engine (VSOP87/ELP2000)",
+      "confidence": "high"
+    },
+    "audience": {
+      "sun": [
+        "Sagittaire"
+      ],
+      "moon": [
+        "Sagittaire"
+      ],
+      "rising": [
+        "Sagittaire"
+      ]
+    },
+    "rituals": [
+      "Faire le bilan du cycle écoulé",
+      "Noter ce dont on souhaite se libérer"
+    ]
+  },
+  {
+    "date": "2027-07-18",
+    "sign": "Capricorne",
+    "title": "Pleine lune en Capricorne",
+    "subtitle": "Responsabilité et accomplissement",
+    "keywords": [
+      "structure",
+      "ambition",
+      "discipline",
+      "durée"
+    ],
+    "energy": {
+      "intensity": 4,
+      "emotional": 3,
+      "mental": 4
+    },
+    "effects": {
+      "general": [
+        "Sérieux et pragmatisme",
+        "Sens des responsabilités"
+      ],
+      "emotional": [
+        "Pudeur émotionnelle",
+        "Besoin de contrôle"
+      ],
+      "spiritual": [
+        "Maîtrise patiente de soi"
+      ]
+    },
+    "advice": {
+      "do": [
+        "Établir un plan d'action",
+        "Respecter ses engagements"
+      ],
+      "avoid": [
+        "Rigidité",
+        "Surcharge de travail"
+      ]
+    },
+    "practicalGuidance": {
+      "pro": [
+        "Consolider sa position",
+        "Prioriser les objectifs à long terme"
+      ],
+      "relationship": [
+        "Montrer sa fiabilité",
+        "S'autoriser de la douceur"
+      ],
+      "wellbeing": [
+        "Repos structuré",
+        "Prendre soin des articulations et du dos"
+      ]
+    },
+    "metadata": {
+      "exactTimeUtc": "2027-07-18T15:45:36Z",
+      "referenceTimezone": "UTC",
+      "degree": "25deg Capricorne",
+      "source": "astronomy-engine (VSOP87/ELP2000)",
+      "confidence": "high"
+    },
+    "audience": {
+      "sun": [
+        "Capricorne"
+      ],
+      "moon": [
+        "Capricorne"
+      ],
+      "rising": [
+        "Capricorne"
+      ]
+    },
+    "rituals": [
+      "Faire le bilan du cycle écoulé",
+      "Noter ce dont on souhaite se libérer"
+    ]
+  },
+  {
+    "date": "2027-08-17",
+    "sign": "Verseau",
+    "title": "Pleine lune en Verseau",
+    "subtitle": "Lucidité collective et détachement",
+    "keywords": [
+      "innovation",
+      "liberté",
+      "collectif",
+      "éveil"
+    ],
+    "energy": {
+      "intensity": 4,
+      "emotional": 3,
+      "mental": 5
+    },
+    "effects": {
+      "general": [
+        "Besoin d'originalité",
+        "Ouverture aux projets collectifs"
+      ],
+      "emotional": [
+        "Détachement analytique",
+        "Besoin d'espace"
+      ],
+      "spiritual": [
+        "Vision fraternelle et conscience"
+      ]
+    },
+    "advice": {
+      "do": [
+        "Tester une approche nouvelle",
+        "Échanger avec un réseau"
+      ],
+      "avoid": [
+        "Rébellion gratuite",
+        "Froideur relationnelle"
+      ]
+    },
+    "practicalGuidance": {
+      "pro": [
+        "Moderniser un outil ou une méthode",
+        "Collaborer en réseau"
+      ],
+      "relationship": [
+        "Respecter l'indépendance mutuelle",
+        "Rester à l'écoute"
+      ],
+      "wellbeing": [
+        "Aérer son esprit",
+        "Pause numérique"
+      ]
+    },
+    "metadata": {
+      "exactTimeUtc": "2027-08-17T07:29:19Z",
+      "referenceTimezone": "UTC",
+      "degree": "24deg Verseau",
+      "source": "astronomy-engine (VSOP87/ELP2000)",
+      "confidence": "high"
+    },
+    "audience": {
+      "sun": [
+        "Verseau"
+      ],
+      "moon": [
+        "Verseau"
+      ],
+      "rising": [
+        "Verseau"
+      ]
+    },
+    "rituals": [
+      "Faire le bilan du cycle écoulé",
+      "Noter ce dont on souhaite se libérer"
+    ]
+  },
+  {
+    "date": "2027-09-15",
+    "sign": "Poissons",
+    "title": "Pleine lune en Poissons",
+    "subtitle": "Clôture, pardon et intuition",
+    "keywords": [
+      "intuition",
+      "compassion",
+      "rêve",
+      "lâcher-prise"
+    ],
+    "energy": {
+      "intensity": 4,
+      "emotional": 5,
+      "mental": 3
+    },
+    "effects": {
+      "general": [
+        "Sensibilité artistique et spirituelle",
+        "Perméabilité à l'ambiance"
+      ],
+      "emotional": [
+        "Empathie forte",
+        "Besoin de calme"
+      ],
+      "spiritual": [
+        "Connexion subtile et confiance"
+      ]
+    },
+    "advice": {
+      "do": [
+        "Méditer ou créer",
+        "Se reposer suffisamment"
+      ],
+      "avoid": [
+        "Fuite de la réalité",
+        "Flou dans les engagements"
+      ]
+    },
+    "practicalGuidance": {
+      "pro": [
+        "Faire confiance à son flair créatif",
+        "Clarifier les délais par écrit"
+      ],
+      "relationship": [
+        "Pratiquer l'écoute compatissante",
+        "Poser des limites saines"
+      ],
+      "wellbeing": [
+        "Sommeil réparateur",
+        "Bain, musique ou nature"
+      ]
+    },
+    "metadata": {
+      "exactTimeUtc": "2027-09-15T23:04:09Z",
+      "referenceTimezone": "UTC",
+      "degree": "22deg Poissons",
+      "source": "astronomy-engine (VSOP87/ELP2000)",
+      "confidence": "high"
+    },
+    "audience": {
+      "sun": [
+        "Poissons"
+      ],
+      "moon": [
+        "Poissons"
+      ],
+      "rising": [
+        "Poissons"
+      ]
+    },
+    "rituals": [
+      "Faire le bilan du cycle écoulé",
+      "Noter ce dont on souhaite se libérer"
+    ]
+  },
+  {
+    "date": "2027-10-15",
+    "sign": "Bélier",
+    "title": "Pleine lune en Bélier",
+    "subtitle": "Affirmation de soi et clarté d'action",
+    "keywords": [
+      "initiative",
+      "courage",
+      "action",
+      "élan"
+    ],
+    "energy": {
+      "intensity": 4,
+      "emotional": 4,
+      "mental": 3
+    },
+    "effects": {
+      "general": [
+        "Énergie directe et entreprenante",
+        "Besoin d'autonomie et de mouvement"
+      ],
+      "emotional": [
+        "Impatience possible",
+        "Franchise émotionnelle"
+      ],
+      "spiritual": [
+        "Alignement avec la volonté intérieure"
+      ]
+    },
+    "advice": {
+      "do": [
+        "Passer à l'action sur une priorité",
+        "Canaliser son énergie par le mouvement"
+      ],
+      "avoid": [
+        "Précipitation",
+        "Réactions impulsives"
+      ]
+    },
+    "practicalGuidance": {
+      "pro": [
+        "Prendre une initiative claire",
+        "Trancher sur un dossier en attente"
+      ],
+      "relationship": [
+        "Exprimer ses attentes sans détour",
+        "Éviter les rapports de force"
+      ],
+      "wellbeing": [
+        "Activité physique dynamique",
+        "Hydratation et repos actif"
+      ]
+    },
+    "metadata": {
+      "exactTimeUtc": "2027-10-15T13:47:34Z",
+      "referenceTimezone": "UTC",
+      "degree": "21deg Bélier",
+      "source": "astronomy-engine (VSOP87/ELP2000)",
+      "confidence": "high"
+    },
+    "audience": {
+      "sun": [
+        "Bélier"
+      ],
+      "moon": [
+        "Bélier"
+      ],
+      "rising": [
+        "Bélier"
+      ]
+    },
+    "rituals": [
+      "Faire le bilan du cycle écoulé",
+      "Noter ce dont on souhaite se libérer"
+    ]
+  },
+  {
+    "date": "2027-11-14",
+    "sign": "Taureau",
+    "title": "Pleine lune en Taureau",
+    "subtitle": "Récolte concrète et sécurité",
+    "keywords": [
+      "stabilité",
+      "ancrage",
+      "valeurs",
+      "patience"
+    ],
+    "energy": {
+      "intensity": 4,
+      "emotional": 3,
+      "mental": 4
+    },
+    "effects": {
+      "general": [
+        "Besoin de confort et de continuité",
+        "Rythme posé et pragmatique"
+      ],
+      "emotional": [
+        "Recherche de sécurité affective",
+        "Attachement aux repères"
+      ],
+      "spiritual": [
+        "Gratitude pour le présent",
+        "Connexion au corps"
+      ]
+    },
+    "advice": {
+      "do": [
+        "Vérifier son budget",
+        "Prendre du temps au calme"
+      ],
+      "avoid": [
+        "Entêtement",
+        "Dépenses impulsives"
+      ]
+    },
+    "practicalGuidance": {
+      "pro": [
+        "Sécuriser un engagement durable",
+        "Structurer les ressources"
+      ],
+      "relationship": [
+        "Privilégier la fiabilité et la douceur",
+        "Éviter la possessivité"
+      ],
+      "wellbeing": [
+        "Sommeil régulier",
+        "Alimentation simple et nourrissante"
+      ]
+    },
+    "metadata": {
+      "exactTimeUtc": "2027-11-14T03:26:25Z",
+      "referenceTimezone": "UTC",
+      "degree": "21deg Taureau",
+      "source": "astronomy-engine (VSOP87/ELP2000)",
+      "confidence": "high"
+    },
+    "audience": {
+      "sun": [
+        "Taureau"
+      ],
+      "moon": [
+        "Taureau"
+      ],
+      "rising": [
+        "Taureau"
+      ]
+    },
+    "rituals": [
+      "Faire le bilan du cycle écoulé",
+      "Noter ce dont on souhaite se libérer"
+    ]
+  },
+  {
+    "date": "2027-12-13",
+    "sign": "Gémeaux",
+    "title": "Pleine lune en Gémeaux",
+    "subtitle": "Synthèse mentale et révélation",
+    "keywords": [
+      "communication",
+      "curiosité",
+      "échanges",
+      "clarté"
+    ],
+    "energy": {
+      "intensity": 4,
+      "emotional": 3,
+      "mental": 5
+    },
+    "effects": {
+      "general": [
+        "Multiplication des échanges",
+        "Esprit vif et adaptable"
+      ],
+      "emotional": [
+        "Besoin de verbaliser",
+        "Dispersion mentale possible"
+      ],
+      "spiritual": [
+        "Écoute active et ouverture d'esprit"
+      ]
+    },
+    "advice": {
+      "do": [
+        "Écrire et structurer ses idées",
+        "Poser des questions précises"
+      ],
+      "avoid": [
+        "Rumeurs et dispersion",
+        "Promesses hâtives"
+      ]
+    },
+    "practicalGuidance": {
+      "pro": [
+        "Rédiger, négocier ou présenter",
+        "Trier ses priorités de communication"
+      ],
+      "relationship": [
+        "Favoriser l'écoute mutuelle",
+        "Éviter les sous-entendus"
+      ],
+      "wellbeing": [
+        "Limiter les écrans le soir",
+        "Respiration lente"
+      ]
+    },
+    "metadata": {
+      "exactTimeUtc": "2027-12-13T16:09:18Z",
+      "referenceTimezone": "UTC",
+      "degree": "21deg Gémeaux",
+      "source": "astronomy-engine (VSOP87/ELP2000)",
+      "confidence": "high"
+    },
+    "audience": {
+      "sun": [
+        "Gémeaux"
+      ],
+      "moon": [
+        "Gémeaux"
+      ],
+      "rising": [
+        "Gémeaux"
+      ]
+    },
+    "rituals": [
+      "Faire le bilan du cycle écoulé",
+      "Noter ce dont on souhaite se libérer"
+    ]
+  },
+  {
+    "date": "2028-01-12",
+    "sign": "Cancer",
+    "title": "Pleine lune en Cancer",
+    "subtitle": "Émotions et sécurité intérieure",
+    "keywords": [
+      "émotions",
+      "foyer",
+      "intuition",
+      "protection"
+    ],
+    "energy": {
+      "intensity": 4,
+      "emotional": 5,
+      "mental": 3
+    },
+    "effects": {
+      "general": [
+        "Sensibilité accrue",
+        "Importance des proches et des racines"
+      ],
+      "emotional": [
+        "Besoin de réconfort",
+        "Mémoire affective vive"
+      ],
+      "spiritual": [
+        "Écoute de l'intuition profonde"
+      ]
+    },
+    "advice": {
+      "do": [
+        "Créer un espace apaisant",
+        "Écouter ses ressentis"
+      ],
+      "avoid": [
+        "Repli sur soi",
+        "Susceptibilité excessive"
+      ]
+    },
+    "practicalGuidance": {
+      "pro": [
+        "Protéger son énergie et son rythme",
+        "Travailler dans un cadre serein"
+      ],
+      "relationship": [
+        "Exprimer sa vulnérabilité avec confiance",
+        "Prendre soin des liens familiaux"
+      ],
+      "wellbeing": [
+        "Temps calme à la maison",
+        "Hydratation et repos"
+      ]
+    },
+    "metadata": {
+      "exactTimeUtc": "2028-01-12T04:03:35Z",
+      "referenceTimezone": "UTC",
+      "degree": "21deg Cancer",
+      "source": "astronomy-engine (VSOP87/ELP2000)",
+      "confidence": "high"
+    },
+    "audience": {
+      "sun": [
+        "Cancer"
+      ],
+      "moon": [
+        "Cancer"
+      ],
+      "rising": [
+        "Cancer"
+      ]
+    },
+    "rituals": [
+      "Faire le bilan du cycle écoulé",
+      "Noter ce dont on souhaite se libérer"
+    ]
+  },
+  {
+    "date": "2028-02-10",
+    "sign": "Lion",
+    "title": "Pleine lune en Lion",
+    "subtitle": "Expression personnelle et visibilité",
+    "keywords": [
+      "créativité",
+      "rayonnement",
+      "cœur",
+      "confiance"
+    ],
+    "energy": {
+      "intensity": 4,
+      "emotional": 4,
+      "mental": 3
+    },
+    "effects": {
+      "general": [
+        "Besoin de reconnaissance et de joie",
+        "Générosité naturelle"
+      ],
+      "emotional": [
+        "Fierté sensible",
+        "Chaleur affective"
+      ],
+      "spiritual": [
+        "Rayonner sans chercher à dominer"
+      ]
+    },
+    "advice": {
+      "do": [
+        "Valoriser ses réussites",
+        "Créer sans autocensure"
+      ],
+      "avoid": [
+        "Orgueil",
+        "Dramatisation"
+      ]
+    },
+    "practicalGuidance": {
+      "pro": [
+        "Présenter un projet avec assurance",
+        "Fédérer autour d'une vision"
+      ],
+      "relationship": [
+        "Montrer son affection",
+        "Éviter les luttes d'ego"
+      ],
+      "wellbeing": [
+        "Activité créative ou ludique",
+        "Soleil et détente"
+      ]
+    },
+    "metadata": {
+      "exactTimeUtc": "2028-02-10T15:04:13Z",
+      "referenceTimezone": "UTC",
+      "degree": "21deg Lion",
+      "source": "astronomy-engine (VSOP87/ELP2000)",
+      "confidence": "high"
+    },
+    "audience": {
+      "sun": [
+        "Lion"
+      ],
+      "moon": [
+        "Lion"
+      ],
+      "rising": [
+        "Lion"
+      ]
+    },
+    "rituals": [
+      "Faire le bilan du cycle écoulé",
+      "Noter ce dont on souhaite se libérer"
+    ]
+  },
+  {
+    "date": "2028-03-11",
+    "sign": "Vierge",
+    "title": "Pleine lune en Vierge",
+    "subtitle": "Bilan pratique et ajustement",
+    "keywords": [
+      "organisation",
+      "discernement",
+      "santé",
+      "précision"
+    ],
+    "energy": {
+      "intensity": 4,
+      "emotional": 3,
+      "mental": 4
+    },
+    "effects": {
+      "general": [
+        "Sens du détail affûté",
+        "Besoin d'efficacité concrète"
+      ],
+      "emotional": [
+        "Tendance à analyser ses émotions",
+        "Besoin de maîtrise"
+      ],
+      "spiritual": [
+        "Service juste et humilité"
+      ]
+    },
+    "advice": {
+      "do": [
+        "Trier et planifier",
+        "Soigner son hygiène de vie"
+      ],
+      "avoid": [
+        "Perfectionnisme bloquant",
+        "Autocritique sévère"
+      ]
+    },
+    "practicalGuidance": {
+      "pro": [
+        "Optimiser un processus",
+        "Corriger les détails critiques"
+      ],
+      "relationship": [
+        "Aider concrètement sans critiquer",
+        "Exprimer ses besoins simplement"
+      ],
+      "wellbeing": [
+        "Routine de sommeil et marche",
+        "Alléger la charge mentale"
+      ]
+    },
+    "metadata": {
+      "exactTimeUtc": "2028-03-11T01:06:30Z",
+      "referenceTimezone": "UTC",
+      "degree": "20deg Vierge",
+      "source": "astronomy-engine (VSOP87/ELP2000)",
+      "confidence": "high"
+    },
+    "audience": {
+      "sun": [
+        "Vierge"
+      ],
+      "moon": [
+        "Vierge"
+      ],
+      "rising": [
+        "Vierge"
+      ]
+    },
+    "rituals": [
+      "Faire le bilan du cycle écoulé",
+      "Noter ce dont on souhaite se libérer"
+    ]
+  },
+  {
+    "date": "2028-04-09",
+    "sign": "Balance",
+    "title": "Pleine lune en Balance",
+    "subtitle": "Équilibre relationnel et choix",
+    "keywords": [
+      "équilibre",
+      "harmonie",
+      "relations",
+      "justice"
+    ],
+    "energy": {
+      "intensity": 4,
+      "emotional": 3,
+      "mental": 5
+    },
+    "effects": {
+      "general": [
+        "Recherche de paix et de coopération",
+        "Sens esthétique"
+      ],
+      "emotional": [
+        "Hésitation face aux conflits",
+        "Besoin de réciprocité"
+      ],
+      "spiritual": [
+        "Voie du milieu et justesse"
+      ]
+    },
+    "advice": {
+      "do": [
+        "Dialoguer avec diplomatie",
+        "Clarifier les accords"
+      ],
+      "avoid": [
+        "Indécision prolongée",
+        "Dire oui par peur de déplaire"
+      ]
+    },
+    "practicalGuidance": {
+      "pro": [
+        "Négocier un partenariat gagnant-gagnant",
+        "Soigner la présentation"
+      ],
+      "relationship": [
+        "Écouter l'autre sans s'oublier",
+        "Poser des limites douces"
+      ],
+      "wellbeing": [
+        "Environnement harmonieux",
+        "Moments de calme à deux ou seul"
+      ]
+    },
+    "metadata": {
+      "exactTimeUtc": "2028-04-09T10:27:05Z",
+      "referenceTimezone": "UTC",
+      "degree": "20deg Balance",
+      "source": "astronomy-engine (VSOP87/ELP2000)",
+      "confidence": "high"
+    },
+    "audience": {
+      "sun": [
+        "Balance"
+      ],
+      "moon": [
+        "Balance"
+      ],
+      "rising": [
+        "Balance"
+      ]
+    },
+    "rituals": [
+      "Faire le bilan du cycle écoulé",
+      "Noter ce dont on souhaite se libérer"
+    ]
+  },
+  {
+    "date": "2028-05-08",
+    "sign": "Scorpion",
+    "title": "Pleine lune en Scorpion",
+    "subtitle": "Libération profonde et lucidité",
+    "keywords": [
+      "transformation",
+      "vérité",
+      "profondeur",
+      "lucidité"
+    ],
+    "energy": {
+      "intensity": 4,
+      "emotional": 5,
+      "mental": 3
+    },
+    "effects": {
+      "general": [
+        "Intensité psychologique",
+        "Besoin d'authenticité absolue"
+      ],
+      "emotional": [
+        "Émotions profondes",
+        "Intuition perçante"
+      ],
+      "spiritual": [
+        "Alchimie intérieure et lâcher-prise"
+      ]
+    },
+    "advice": {
+      "do": [
+        "Faire le tri en profondeur",
+        "Honorer sa vérité"
+      ],
+      "avoid": [
+        "Contrôle excessif",
+        "Rancune"
+      ]
+    },
+    "practicalGuidance": {
+      "pro": [
+        "Auditer un projet en profondeur",
+        "Couper les engagements stériles"
+      ],
+      "relationship": [
+        "Parler vrai avec respect",
+        "Éviter les non-dits"
+      ],
+      "wellbeing": [
+        "Déconnexion et introspection",
+        "Évacuer les tensions"
+      ]
+    },
+    "metadata": {
+      "exactTimeUtc": "2028-05-08T19:49:27Z",
+      "referenceTimezone": "UTC",
+      "degree": "18deg Scorpion",
+      "source": "astronomy-engine (VSOP87/ELP2000)",
+      "confidence": "high"
+    },
+    "audience": {
+      "sun": [
+        "Scorpion"
+      ],
+      "moon": [
+        "Scorpion"
+      ],
+      "rising": [
+        "Scorpion"
+      ]
+    },
+    "rituals": [
+      "Faire le bilan du cycle écoulé",
+      "Noter ce dont on souhaite se libérer"
+    ]
+  },
+  {
+    "date": "2028-06-07",
+    "sign": "Sagittaire",
+    "title": "Pleine lune en Sagittaire",
+    "subtitle": "Quête de sens et vérité",
+    "keywords": [
+      "vision",
+      "expansion",
+      "sens",
+      "liberté"
+    ],
+    "energy": {
+      "intensity": 4,
+      "emotional": 4,
+      "mental": 3
+    },
+    "effects": {
+      "general": [
+        "Élan d'exploration",
+        "Besoin de liberté et de cohérence"
+      ],
+      "emotional": [
+        "Enthousiasme communicatif",
+        "Impatience face aux contraintes"
+      ],
+      "spiritual": [
+        "Confiance dans le chemin"
+      ]
+    },
+    "advice": {
+      "do": [
+        "Planifier un apprentissage ou voyage",
+        "Prendre de la hauteur"
+      ],
+      "avoid": [
+        "Promesses excessives",
+        "Négliger les détails pratiques"
+      ]
+    },
+    "practicalGuidance": {
+      "pro": [
+        "Définir une stratégie d'expansion",
+        "Partager une vision inspirante"
+      ],
+      "relationship": [
+        "Rester sincère et bienveillant",
+        "Respecter l'espace de chacun"
+      ],
+      "wellbeing": [
+        "Grand air et mouvement",
+        "Lecture ou inspiration"
+      ]
+    },
+    "metadata": {
+      "exactTimeUtc": "2028-06-07T06:09:21Z",
+      "referenceTimezone": "UTC",
+      "degree": "17deg Sagittaire",
+      "source": "astronomy-engine (VSOP87/ELP2000)",
+      "confidence": "high"
+    },
+    "audience": {
+      "sun": [
+        "Sagittaire"
+      ],
+      "moon": [
+        "Sagittaire"
+      ],
+      "rising": [
+        "Sagittaire"
+      ]
+    },
+    "rituals": [
+      "Faire le bilan du cycle écoulé",
+      "Noter ce dont on souhaite se libérer"
+    ]
+  },
+  {
+    "date": "2028-07-06",
+    "sign": "Capricorne",
+    "title": "Pleine lune en Capricorne",
+    "subtitle": "Responsabilité et accomplissement",
+    "keywords": [
+      "structure",
+      "ambition",
+      "discipline",
+      "durée"
+    ],
+    "energy": {
+      "intensity": 4,
+      "emotional": 3,
+      "mental": 4
+    },
+    "effects": {
+      "general": [
+        "Sérieux et pragmatisme",
+        "Sens des responsabilités"
+      ],
+      "emotional": [
+        "Pudeur émotionnelle",
+        "Besoin de contrôle"
+      ],
+      "spiritual": [
+        "Maîtrise patiente de soi"
+      ]
+    },
+    "advice": {
+      "do": [
+        "Établir un plan d'action",
+        "Respecter ses engagements"
+      ],
+      "avoid": [
+        "Rigidité",
+        "Surcharge de travail"
+      ]
+    },
+    "practicalGuidance": {
+      "pro": [
+        "Consolider sa position",
+        "Prioriser les objectifs à long terme"
+      ],
+      "relationship": [
+        "Montrer sa fiabilité",
+        "S'autoriser de la douceur"
+      ],
+      "wellbeing": [
+        "Repos structuré",
+        "Prendre soin des articulations et du dos"
+      ]
+    },
+    "metadata": {
+      "exactTimeUtc": "2028-07-06T18:11:24Z",
+      "referenceTimezone": "UTC",
+      "degree": "15deg Capricorne",
+      "source": "astronomy-engine (VSOP87/ELP2000)",
+      "confidence": "high"
+    },
+    "audience": {
+      "sun": [
+        "Capricorne"
+      ],
+      "moon": [
+        "Capricorne"
+      ],
+      "rising": [
+        "Capricorne"
+      ]
+    },
+    "rituals": [
+      "Faire le bilan du cycle écoulé",
+      "Noter ce dont on souhaite se libérer"
+    ]
+  },
+  {
+    "date": "2028-08-05",
+    "sign": "Verseau",
+    "title": "Pleine lune en Verseau",
+    "subtitle": "Lucidité collective et détachement",
+    "keywords": [
+      "innovation",
+      "liberté",
+      "collectif",
+      "éveil"
+    ],
+    "energy": {
+      "intensity": 4,
+      "emotional": 3,
+      "mental": 5
+    },
+    "effects": {
+      "general": [
+        "Besoin d'originalité",
+        "Ouverture aux projets collectifs"
+      ],
+      "emotional": [
+        "Détachement analytique",
+        "Besoin d'espace"
+      ],
+      "spiritual": [
+        "Vision fraternelle et conscience"
+      ]
+    },
+    "advice": {
+      "do": [
+        "Tester une approche nouvelle",
+        "Échanger avec un réseau"
+      ],
+      "avoid": [
+        "Rébellion gratuite",
+        "Froideur relationnelle"
+      ]
+    },
+    "practicalGuidance": {
+      "pro": [
+        "Moderniser un outil ou une méthode",
+        "Collaborer en réseau"
+      ],
+      "relationship": [
+        "Respecter l'indépendance mutuelle",
+        "Rester à l'écoute"
+      ],
+      "wellbeing": [
+        "Aérer son esprit",
+        "Pause numérique"
+      ]
+    },
+    "metadata": {
+      "exactTimeUtc": "2028-08-05T08:10:25Z",
+      "referenceTimezone": "UTC",
+      "degree": "13deg Verseau",
+      "source": "astronomy-engine (VSOP87/ELP2000)",
+      "confidence": "high"
+    },
+    "audience": {
+      "sun": [
+        "Verseau"
+      ],
+      "moon": [
+        "Verseau"
+      ],
+      "rising": [
+        "Verseau"
+      ]
+    },
+    "rituals": [
+      "Faire le bilan du cycle écoulé",
+      "Noter ce dont on souhaite se libérer"
+    ]
+  },
+  {
+    "date": "2028-09-03",
+    "sign": "Poissons",
+    "title": "Pleine lune en Poissons",
+    "subtitle": "Clôture, pardon et intuition",
+    "keywords": [
+      "intuition",
+      "compassion",
+      "rêve",
+      "lâcher-prise"
+    ],
+    "energy": {
+      "intensity": 4,
+      "emotional": 5,
+      "mental": 3
+    },
+    "effects": {
+      "general": [
+        "Sensibilité artistique et spirituelle",
+        "Perméabilité à l'ambiance"
+      ],
+      "emotional": [
+        "Empathie forte",
+        "Besoin de calme"
+      ],
+      "spiritual": [
+        "Connexion subtile et confiance"
+      ]
+    },
+    "advice": {
+      "do": [
+        "Méditer ou créer",
+        "Se reposer suffisamment"
+      ],
+      "avoid": [
+        "Fuite de la réalité",
+        "Flou dans les engagements"
+      ]
+    },
+    "practicalGuidance": {
+      "pro": [
+        "Faire confiance à son flair créatif",
+        "Clarifier les délais par écrit"
+      ],
+      "relationship": [
+        "Pratiquer l'écoute compatissante",
+        "Poser des limites saines"
+      ],
+      "wellbeing": [
+        "Sommeil réparateur",
+        "Bain, musique ou nature"
+      ]
+    },
+    "metadata": {
+      "exactTimeUtc": "2028-09-03T23:48:12Z",
+      "referenceTimezone": "UTC",
+      "degree": "11deg Poissons",
+      "source": "astronomy-engine (VSOP87/ELP2000)",
+      "confidence": "high"
+    },
+    "audience": {
+      "sun": [
+        "Poissons"
+      ],
+      "moon": [
+        "Poissons"
+      ],
+      "rising": [
+        "Poissons"
+      ]
+    },
+    "rituals": [
+      "Faire le bilan du cycle écoulé",
+      "Noter ce dont on souhaite se libérer"
+    ]
+  },
+  {
+    "date": "2028-10-03",
+    "sign": "Bélier",
+    "title": "Pleine lune en Bélier",
+    "subtitle": "Affirmation de soi et clarté d'action",
+    "keywords": [
+      "initiative",
+      "courage",
+      "action",
+      "élan"
+    ],
+    "energy": {
+      "intensity": 4,
+      "emotional": 4,
+      "mental": 3
+    },
+    "effects": {
+      "general": [
+        "Énergie directe et entreprenante",
+        "Besoin d'autonomie et de mouvement"
+      ],
+      "emotional": [
+        "Impatience possible",
+        "Franchise émotionnelle"
+      ],
+      "spiritual": [
+        "Alignement avec la volonté intérieure"
+      ]
+    },
+    "advice": {
+      "do": [
+        "Passer à l'action sur une priorité",
+        "Canaliser son énergie par le mouvement"
+      ],
+      "avoid": [
+        "Précipitation",
+        "Réactions impulsives"
+      ]
+    },
+    "practicalGuidance": {
+      "pro": [
+        "Prendre une initiative claire",
+        "Trancher sur un dossier en attente"
+      ],
+      "relationship": [
+        "Exprimer ses attentes sans détour",
+        "Éviter les rapports de force"
+      ],
+      "wellbeing": [
+        "Activité physique dynamique",
+        "Hydratation et repos actif"
+      ]
+    },
+    "metadata": {
+      "exactTimeUtc": "2028-10-03T16:25:38Z",
+      "referenceTimezone": "UTC",
+      "degree": "10deg Bélier",
+      "source": "astronomy-engine (VSOP87/ELP2000)",
+      "confidence": "high"
+    },
+    "audience": {
+      "sun": [
+        "Bélier"
+      ],
+      "moon": [
+        "Bélier"
+      ],
+      "rising": [
+        "Bélier"
+      ]
+    },
+    "rituals": [
+      "Faire le bilan du cycle écoulé",
+      "Noter ce dont on souhaite se libérer"
+    ]
+  },
+  {
+    "date": "2028-11-02",
+    "sign": "Taureau",
+    "title": "Pleine lune en Taureau",
+    "subtitle": "Récolte concrète et sécurité",
+    "keywords": [
+      "stabilité",
+      "ancrage",
+      "valeurs",
+      "patience"
+    ],
+    "energy": {
+      "intensity": 4,
+      "emotional": 3,
+      "mental": 4
+    },
+    "effects": {
+      "general": [
+        "Besoin de confort et de continuité",
+        "Rythme posé et pragmatique"
+      ],
+      "emotional": [
+        "Recherche de sécurité affective",
+        "Attachement aux repères"
+      ],
+      "spiritual": [
+        "Gratitude pour le présent",
+        "Connexion au corps"
+      ]
+    },
+    "advice": {
+      "do": [
+        "Vérifier son budget",
+        "Prendre du temps au calme"
+      ],
+      "avoid": [
+        "Entêtement",
+        "Dépenses impulsives"
+      ]
+    },
+    "practicalGuidance": {
+      "pro": [
+        "Sécuriser un engagement durable",
+        "Structurer les ressources"
+      ],
+      "relationship": [
+        "Privilégier la fiabilité et la douceur",
+        "Éviter la possessivité"
+      ],
+      "wellbeing": [
+        "Sommeil régulier",
+        "Alimentation simple et nourrissante"
+      ]
+    },
+    "metadata": {
+      "exactTimeUtc": "2028-11-02T09:17:57Z",
+      "referenceTimezone": "UTC",
+      "degree": "10deg Taureau",
+      "source": "astronomy-engine (VSOP87/ELP2000)",
+      "confidence": "high"
+    },
+    "audience": {
+      "sun": [
+        "Taureau"
+      ],
+      "moon": [
+        "Taureau"
+      ],
+      "rising": [
+        "Taureau"
+      ]
+    },
+    "rituals": [
+      "Faire le bilan du cycle écoulé",
+      "Noter ce dont on souhaite se libérer"
+    ]
+  },
+  {
+    "date": "2028-12-02",
+    "sign": "Gémeaux",
+    "title": "Pleine lune en Gémeaux",
+    "subtitle": "Synthèse mentale et révélation",
+    "keywords": [
+      "communication",
+      "curiosité",
+      "échanges",
+      "clarté"
+    ],
+    "energy": {
+      "intensity": 4,
+      "emotional": 3,
+      "mental": 5
+    },
+    "effects": {
+      "general": [
+        "Multiplication des échanges",
+        "Esprit vif et adaptable"
+      ],
+      "emotional": [
+        "Besoin de verbaliser",
+        "Dispersion mentale possible"
+      ],
+      "spiritual": [
+        "Écoute active et ouverture d'esprit"
+      ]
+    },
+    "advice": {
+      "do": [
+        "Écrire et structurer ses idées",
+        "Poser des questions précises"
+      ],
+      "avoid": [
+        "Rumeurs et dispersion",
+        "Promesses hâtives"
+      ]
+    },
+    "practicalGuidance": {
+      "pro": [
+        "Rédiger, négocier ou présenter",
+        "Trier ses priorités de communication"
+      ],
+      "relationship": [
+        "Favoriser l'écoute mutuelle",
+        "Éviter les sous-entendus"
+      ],
+      "wellbeing": [
+        "Limiter les écrans le soir",
+        "Respiration lente"
+      ]
+    },
+    "metadata": {
+      "exactTimeUtc": "2028-12-02T01:40:45Z",
+      "referenceTimezone": "UTC",
+      "degree": "10deg Gémeaux",
+      "source": "astronomy-engine (VSOP87/ELP2000)",
+      "confidence": "high"
+    },
+    "audience": {
+      "sun": [
+        "Gémeaux"
+      ],
+      "moon": [
+        "Gémeaux"
+      ],
+      "rising": [
+        "Gémeaux"
+      ]
+    },
+    "rituals": [
+      "Faire le bilan du cycle écoulé",
+      "Noter ce dont on souhaite se libérer"
+    ]
+  },
+  {
+    "date": "2028-12-31",
+    "sign": "Cancer",
+    "title": "Pleine lune en Cancer",
+    "subtitle": "Émotions et sécurité intérieure",
+    "keywords": [
+      "émotions",
+      "foyer",
+      "intuition",
+      "protection"
+    ],
+    "energy": {
+      "intensity": 4,
+      "emotional": 5,
+      "mental": 3
+    },
+    "effects": {
+      "general": [
+        "Sensibilité accrue",
+        "Importance des proches et des racines"
+      ],
+      "emotional": [
+        "Besoin de réconfort",
+        "Mémoire affective vive"
+      ],
+      "spiritual": [
+        "Écoute de l'intuition profonde"
+      ]
+    },
+    "advice": {
+      "do": [
+        "Créer un espace apaisant",
+        "Écouter ses ressentis"
+      ],
+      "avoid": [
+        "Repli sur soi",
+        "Susceptibilité excessive"
+      ]
+    },
+    "practicalGuidance": {
+      "pro": [
+        "Protéger son énergie et son rythme",
+        "Travailler dans un cadre serein"
+      ],
+      "relationship": [
+        "Exprimer sa vulnérabilité avec confiance",
+        "Prendre soin des liens familiaux"
+      ],
+      "wellbeing": [
+        "Temps calme à la maison",
+        "Hydratation et repos"
+      ]
+    },
+    "metadata": {
+      "exactTimeUtc": "2028-12-31T16:48:59Z",
+      "referenceTimezone": "UTC",
+      "degree": "10deg Cancer",
+      "source": "astronomy-engine (VSOP87/ELP2000)",
+      "confidence": "high"
+    },
+    "audience": {
+      "sun": [
+        "Cancer"
+      ],
+      "moon": [
+        "Cancer"
+      ],
+      "rising": [
+        "Cancer"
+      ]
+    },
+    "rituals": [
+      "Faire le bilan du cycle écoulé",
+      "Noter ce dont on souhaite se libérer"
+    ]
   }
 ]

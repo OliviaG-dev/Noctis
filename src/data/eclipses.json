@@ -475,5 +475,629 @@
       "Journal intime",
       "Méditation calme"
     ]
+  },
+  {
+    "date": "2027-07-18",
+    "eclipseType": "lunar_penumbral",
+    "title": "Éclipse lunaire pénombrale",
+    "subtitle": "Subtile mise en lumière intérieure",
+    "sign": "Capricorne",
+    "keywords": [
+      "libération",
+      "lucidité",
+      "émotions",
+      "clôture"
+    ],
+    "energy": {
+      "intensity": 5,
+      "emotional": 5,
+      "mental": 4
+    },
+    "effects": {
+      "general": [
+        "Période charnière et réévaluation des priorités",
+        "Mise en lumière des thèmes liés au signe Capricorne"
+      ],
+      "emotional": [
+        "Sensibilité accrue",
+        "Besoin de recul"
+      ],
+      "spiritual": [
+        "Alignement profond",
+        "Intuition amplifiée"
+      ]
+    },
+    "advice": {
+      "do": [
+        "Observer avant d'agir",
+        "Noter ses prises de conscience"
+      ],
+      "avoid": [
+        "Décisions impulsives",
+        "Conflits inutiles"
+      ]
+    },
+    "practicalGuidance": {
+      "pro": [
+        "Reporter les décisions majeures de 48h si possible",
+        "Clarifier les objectifs à 90 jours"
+      ],
+      "relationship": [
+        "Écouter sans réagir à chaud",
+        "Respecter le besoin d'espace"
+      ],
+      "wellbeing": [
+        "Privilégier le repos et l'hydratation",
+        "Réduire la surcharge sensorielle"
+      ]
+    },
+    "metadata": {
+      "exactTimeUtc": "2027-07-18T16:02:54Z",
+      "referenceTimezone": "UTC",
+      "degree": "25deg Capricorne",
+      "source": "astronomy-engine (VSOP87/ELP2000)",
+      "confidence": "high"
+    },
+    "audience": {
+      "sun": [
+        "Capricorne"
+      ],
+      "moon": [
+        "Capricorne"
+      ],
+      "rising": [
+        "Capricorne"
+      ]
+    },
+    "rituals": [
+      "Tenir un journal d'observation sur 3 jours",
+      "Prendre un temps de silence"
+    ]
+  },
+  {
+    "date": "2027-08-02",
+    "eclipseType": "solar_total",
+    "title": "Éclipse solaire totale",
+    "subtitle": "Tournant majeur et nouveau cycle",
+    "sign": "Lion",
+    "keywords": [
+      "changement",
+      "éveil",
+      "transformation",
+      "focus"
+    ],
+    "energy": {
+      "intensity": 5,
+      "emotional": 4,
+      "mental": 4
+    },
+    "effects": {
+      "general": [
+        "Période charnière et réévaluation des priorités",
+        "Mise en lumière des thèmes liés au signe Lion"
+      ],
+      "emotional": [
+        "Sensibilité accrue",
+        "Besoin de recul"
+      ],
+      "spiritual": [
+        "Alignement profond",
+        "Intuition amplifiée"
+      ]
+    },
+    "advice": {
+      "do": [
+        "Observer avant d'agir",
+        "Noter ses prises de conscience"
+      ],
+      "avoid": [
+        "Décisions impulsives",
+        "Conflits inutiles"
+      ]
+    },
+    "practicalGuidance": {
+      "pro": [
+        "Reporter les décisions majeures de 48h si possible",
+        "Clarifier les objectifs à 90 jours"
+      ],
+      "relationship": [
+        "Écouter sans réagir à chaud",
+        "Respecter le besoin d'espace"
+      ],
+      "wellbeing": [
+        "Privilégier le repos et l'hydratation",
+        "Réduire la surcharge sensorielle"
+      ]
+    },
+    "metadata": {
+      "exactTimeUtc": "2027-08-02T10:06:34Z",
+      "referenceTimezone": "UTC",
+      "degree": "9deg Lion",
+      "source": "astronomy-engine (VSOP87/ELP2000)",
+      "confidence": "high"
+    },
+    "audience": {
+      "sun": [
+        "Lion"
+      ],
+      "moon": [
+        "Lion"
+      ],
+      "rising": [
+        "Lion"
+      ]
+    },
+    "rituals": [
+      "Tenir un journal d'observation sur 3 jours",
+      "Prendre un temps de silence"
+    ]
+  },
+  {
+    "date": "2027-08-17",
+    "eclipseType": "lunar_penumbral",
+    "title": "Éclipse lunaire pénombrale",
+    "subtitle": "Subtile mise en lumière intérieure",
+    "sign": "Verseau",
+    "keywords": [
+      "libération",
+      "lucidité",
+      "émotions",
+      "clôture"
+    ],
+    "energy": {
+      "intensity": 5,
+      "emotional": 5,
+      "mental": 4
+    },
+    "effects": {
+      "general": [
+        "Période charnière et réévaluation des priorités",
+        "Mise en lumière des thèmes liés au signe Verseau"
+      ],
+      "emotional": [
+        "Sensibilité accrue",
+        "Besoin de recul"
+      ],
+      "spiritual": [
+        "Alignement profond",
+        "Intuition amplifiée"
+      ]
+    },
+    "advice": {
+      "do": [
+        "Observer avant d'agir",
+        "Noter ses prises de conscience"
+      ],
+      "avoid": [
+        "Décisions impulsives",
+        "Conflits inutiles"
+      ]
+    },
+    "practicalGuidance": {
+      "pro": [
+        "Reporter les décisions majeures de 48h si possible",
+        "Clarifier les objectifs à 90 jours"
+      ],
+      "relationship": [
+        "Écouter sans réagir à chaud",
+        "Respecter le besoin d'espace"
+      ],
+      "wellbeing": [
+        "Privilégier le repos et l'hydratation",
+        "Réduire la surcharge sensorielle"
+      ]
+    },
+    "metadata": {
+      "exactTimeUtc": "2027-08-17T07:13:44Z",
+      "referenceTimezone": "UTC",
+      "degree": "24deg Verseau",
+      "source": "astronomy-engine (VSOP87/ELP2000)",
+      "confidence": "high"
+    },
+    "audience": {
+      "sun": [
+        "Verseau"
+      ],
+      "moon": [
+        "Verseau"
+      ],
+      "rising": [
+        "Verseau"
+      ]
+    },
+    "rituals": [
+      "Tenir un journal d'observation sur 3 jours",
+      "Prendre un temps de silence"
+    ]
+  },
+  {
+    "date": "2028-01-12",
+    "eclipseType": "lunar_partial",
+    "title": "Éclipse lunaire partielle",
+    "subtitle": "Prise de conscience émotionnelle",
+    "sign": "Cancer",
+    "keywords": [
+      "libération",
+      "lucidité",
+      "émotions",
+      "clôture"
+    ],
+    "energy": {
+      "intensity": 5,
+      "emotional": 5,
+      "mental": 4
+    },
+    "effects": {
+      "general": [
+        "Période charnière et réévaluation des priorités",
+        "Mise en lumière des thèmes liés au signe Cancer"
+      ],
+      "emotional": [
+        "Sensibilité accrue",
+        "Besoin de recul"
+      ],
+      "spiritual": [
+        "Alignement profond",
+        "Intuition amplifiée"
+      ]
+    },
+    "advice": {
+      "do": [
+        "Observer avant d'agir",
+        "Noter ses prises de conscience"
+      ],
+      "avoid": [
+        "Décisions impulsives",
+        "Conflits inutiles"
+      ]
+    },
+    "practicalGuidance": {
+      "pro": [
+        "Reporter les décisions majeures de 48h si possible",
+        "Clarifier les objectifs à 90 jours"
+      ],
+      "relationship": [
+        "Écouter sans réagir à chaud",
+        "Respecter le besoin d'espace"
+      ],
+      "wellbeing": [
+        "Privilégier le repos et l'hydratation",
+        "Réduire la surcharge sensorielle"
+      ]
+    },
+    "metadata": {
+      "exactTimeUtc": "2028-01-12T04:13:00Z",
+      "referenceTimezone": "UTC",
+      "degree": "21deg Cancer",
+      "source": "astronomy-engine (VSOP87/ELP2000)",
+      "confidence": "high"
+    },
+    "audience": {
+      "sun": [
+        "Cancer"
+      ],
+      "moon": [
+        "Cancer"
+      ],
+      "rising": [
+        "Cancer"
+      ]
+    },
+    "rituals": [
+      "Tenir un journal d'observation sur 3 jours",
+      "Prendre un temps de silence"
+    ]
+  },
+  {
+    "date": "2028-01-26",
+    "eclipseType": "solar_annular",
+    "title": "Éclipse solaire annulaire",
+    "subtitle": "Anneau de feu et réorientation",
+    "sign": "Verseau",
+    "keywords": [
+      "changement",
+      "éveil",
+      "transformation",
+      "focus"
+    ],
+    "energy": {
+      "intensity": 5,
+      "emotional": 4,
+      "mental": 4
+    },
+    "effects": {
+      "general": [
+        "Période charnière et réévaluation des priorités",
+        "Mise en lumière des thèmes liés au signe Verseau"
+      ],
+      "emotional": [
+        "Sensibilité accrue",
+        "Besoin de recul"
+      ],
+      "spiritual": [
+        "Alignement profond",
+        "Intuition amplifiée"
+      ]
+    },
+    "advice": {
+      "do": [
+        "Observer avant d'agir",
+        "Noter ses prises de conscience"
+      ],
+      "avoid": [
+        "Décisions impulsives",
+        "Conflits inutiles"
+      ]
+    },
+    "practicalGuidance": {
+      "pro": [
+        "Reporter les décisions majeures de 48h si possible",
+        "Clarifier les objectifs à 90 jours"
+      ],
+      "relationship": [
+        "Écouter sans réagir à chaud",
+        "Respecter le besoin d'espace"
+      ],
+      "wellbeing": [
+        "Privilégier le repos et l'hydratation",
+        "Réduire la surcharge sensorielle"
+      ]
+    },
+    "metadata": {
+      "exactTimeUtc": "2028-01-26T15:07:42Z",
+      "referenceTimezone": "UTC",
+      "degree": "6deg Verseau",
+      "source": "astronomy-engine (VSOP87/ELP2000)",
+      "confidence": "high"
+    },
+    "audience": {
+      "sun": [
+        "Verseau"
+      ],
+      "moon": [
+        "Verseau"
+      ],
+      "rising": [
+        "Verseau"
+      ]
+    },
+    "rituals": [
+      "Tenir un journal d'observation sur 3 jours",
+      "Prendre un temps de silence"
+    ]
+  },
+  {
+    "date": "2028-07-06",
+    "eclipseType": "lunar_partial",
+    "title": "Éclipse lunaire partielle",
+    "subtitle": "Prise de conscience émotionnelle",
+    "sign": "Capricorne",
+    "keywords": [
+      "libération",
+      "lucidité",
+      "émotions",
+      "clôture"
+    ],
+    "energy": {
+      "intensity": 5,
+      "emotional": 5,
+      "mental": 4
+    },
+    "effects": {
+      "general": [
+        "Période charnière et réévaluation des priorités",
+        "Mise en lumière des thèmes liés au signe Capricorne"
+      ],
+      "emotional": [
+        "Sensibilité accrue",
+        "Besoin de recul"
+      ],
+      "spiritual": [
+        "Alignement profond",
+        "Intuition amplifiée"
+      ]
+    },
+    "advice": {
+      "do": [
+        "Observer avant d'agir",
+        "Noter ses prises de conscience"
+      ],
+      "avoid": [
+        "Décisions impulsives",
+        "Conflits inutiles"
+      ]
+    },
+    "practicalGuidance": {
+      "pro": [
+        "Reporter les décisions majeures de 48h si possible",
+        "Clarifier les objectifs à 90 jours"
+      ],
+      "relationship": [
+        "Écouter sans réagir à chaud",
+        "Respecter le besoin d'espace"
+      ],
+      "wellbeing": [
+        "Privilégier le repos et l'hydratation",
+        "Réduire la surcharge sensorielle"
+      ]
+    },
+    "metadata": {
+      "exactTimeUtc": "2028-07-06T18:19:38Z",
+      "referenceTimezone": "UTC",
+      "degree": "15deg Capricorne",
+      "source": "astronomy-engine (VSOP87/ELP2000)",
+      "confidence": "high"
+    },
+    "audience": {
+      "sun": [
+        "Capricorne"
+      ],
+      "moon": [
+        "Capricorne"
+      ],
+      "rising": [
+        "Capricorne"
+      ]
+    },
+    "rituals": [
+      "Tenir un journal d'observation sur 3 jours",
+      "Prendre un temps de silence"
+    ]
+  },
+  {
+    "date": "2028-07-22",
+    "eclipseType": "solar_total",
+    "title": "Éclipse solaire totale",
+    "subtitle": "Tournant majeur et nouveau cycle",
+    "sign": "Cancer",
+    "keywords": [
+      "changement",
+      "éveil",
+      "transformation",
+      "focus"
+    ],
+    "energy": {
+      "intensity": 5,
+      "emotional": 4,
+      "mental": 4
+    },
+    "effects": {
+      "general": [
+        "Période charnière et réévaluation des priorités",
+        "Mise en lumière des thèmes liés au signe Cancer"
+      ],
+      "emotional": [
+        "Sensibilité accrue",
+        "Besoin de recul"
+      ],
+      "spiritual": [
+        "Alignement profond",
+        "Intuition amplifiée"
+      ]
+    },
+    "advice": {
+      "do": [
+        "Observer avant d'agir",
+        "Noter ses prises de conscience"
+      ],
+      "avoid": [
+        "Décisions impulsives",
+        "Conflits inutiles"
+      ]
+    },
+    "practicalGuidance": {
+      "pro": [
+        "Reporter les décisions majeures de 48h si possible",
+        "Clarifier les objectifs à 90 jours"
+      ],
+      "relationship": [
+        "Écouter sans réagir à chaud",
+        "Respecter le besoin d'espace"
+      ],
+      "wellbeing": [
+        "Privilégier le repos et l'hydratation",
+        "Réduire la surcharge sensorielle"
+      ]
+    },
+    "metadata": {
+      "exactTimeUtc": "2028-07-22T02:55:24Z",
+      "referenceTimezone": "UTC",
+      "degree": "29deg Cancer",
+      "source": "astronomy-engine (VSOP87/ELP2000)",
+      "confidence": "high"
+    },
+    "audience": {
+      "sun": [
+        "Cancer"
+      ],
+      "moon": [
+        "Cancer"
+      ],
+      "rising": [
+        "Cancer"
+      ]
+    },
+    "rituals": [
+      "Tenir un journal d'observation sur 3 jours",
+      "Prendre un temps de silence"
+    ]
+  },
+  {
+    "date": "2028-12-31",
+    "eclipseType": "lunar_total",
+    "title": "Éclipse lunaire totale",
+    "subtitle": "Révélation et libération profonde",
+    "sign": "Cancer",
+    "keywords": [
+      "libération",
+      "lucidité",
+      "émotions",
+      "clôture"
+    ],
+    "energy": {
+      "intensity": 5,
+      "emotional": 5,
+      "mental": 4
+    },
+    "effects": {
+      "general": [
+        "Période charnière et réévaluation des priorités",
+        "Mise en lumière des thèmes liés au signe Cancer"
+      ],
+      "emotional": [
+        "Sensibilité accrue",
+        "Besoin de recul"
+      ],
+      "spiritual": [
+        "Alignement profond",
+        "Intuition amplifiée"
+      ]
+    },
+    "advice": {
+      "do": [
+        "Observer avant d'agir",
+        "Noter ses prises de conscience"
+      ],
+      "avoid": [
+        "Décisions impulsives",
+        "Conflits inutiles"
+      ]
+    },
+    "practicalGuidance": {
+      "pro": [
+        "Reporter les décisions majeures de 48h si possible",
+        "Clarifier les objectifs à 90 jours"
+      ],
+      "relationship": [
+        "Écouter sans réagir à chaud",
+        "Respecter le besoin d'espace"
+      ],
+      "wellbeing": [
+        "Privilégier le repos et l'hydratation",
+        "Réduire la surcharge sensorielle"
+      ]
+    },
+    "metadata": {
+      "exactTimeUtc": "2028-12-31T16:51:54Z",
+      "referenceTimezone": "UTC",
+      "degree": "10deg Cancer",
+      "source": "astronomy-engine (VSOP87/ELP2000)",
+      "confidence": "high"
+    },
+    "audience": {
+      "sun": [
+        "Cancer"
+      ],
+      "moon": [
+        "Cancer"
+      ],
+      "rising": [
+        "Cancer"
+      ]
+    },
+    "rituals": [
+      "Tenir un journal d'observation sur 3 jours",
+      "Prendre un temps de silence"
+    ]
   }
 ]
